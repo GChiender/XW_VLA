@@ -1,35 +1,47 @@
-CPU, Python 3.11, PyTorch 2.7.0+cpu, 2026-12-17
-SHA-256 after recomputation and byte comparison
+CPU only. UTC 2026-12-17. Base Python 3.11, PyTorch 2.7.0+cpu.
+Each OK line lists a recomputed file and the SHA-256 after byte comparison.
 
-python -B -m evidence.replay_multiview (first 11 camera and timing runs)
+python -B -m evidence.replay_multiview --jobs 4
 OK runs/multiview/faults_7020319.json 1e119e391fc233f890131bd19a1f527a265e9e9d3b9ea5f2dbab3e867922840f
 OK runs/multiview/main_7020319.json 932b68a45a04c271275b1a7b12d4db02ba35503a769663e2e9c87c28af7e87d7
-OK runs/multiview/main_17506123.json 1f5ea677d7faeec18497a62a2951f16fc5a3380c42f7242ecd9943ad6c23563e
-OK runs/multiview/main_28139467.json 0de7e1dea4d75172555e52fe5563e1a7cbea797fbdadc16d5408c5b1bfaf8299
 OK runs/multiview/faults_17506123.json c9f1b1f1bcbf7b352cfd4f1de685f0a4fc787facc89ad72f545269784b1be61d
+OK runs/multiview/main_17506123.json 1f5ea677d7faeec18497a62a2951f16fc5a3380c42f7242ecd9943ad6c23563e
 OK runs/multiview/retry_3347519.json 3e6a69f96ffb428847aa4cbd3ea9f1d1e33244272bbea804159f30582dbbc54f
-OK runs/multiview/faults_28139467.json 1f8665288ec2f2f4be4720e657704f3e8359b2fa689c3689893c80283308d2a3
 OK runs/multiview/repeat_17506123_w47.json d52328d6a393289d4fce248784d2920c80cb5d0398699cd880aedb5202673cf6
 OK runs/multiview/repeat_17506123_w79.json a2bdd2fa3e900e50fd2270249ca63560fffeaab5f492deb0a8004b3b23c00147
+OK runs/multiview/main_28139467.json 0de7e1dea4d75172555e52fe5563e1a7cbea797fbdadc16d5408c5b1bfaf8299
+OK runs/multiview/faults_28139467.json 1f8665288ec2f2f4be4720e657704f3e8359b2fa689c3689893c80283308d2a3
 OK runs/multiview/timing_7020319.json fa93ef43c70966eb8c8c64cc388b6901f4acdc6db3d2086dc54a6df9aa687c32
 OK runs/multiview/timing_38055721.json da8754197390bea9dd5c4dc10b26231214841a1af139d1e83b80b0e3c362c28a
-11/11 byte-identical
-python -B -m evidence.replay_multiview --only MULTIVIEW_DEMO.html
 OK MULTIVIEW_DEMO.html 501a3c9a046591fbaceba7f94ec37162e0568c9d0cc7945fa42e63b4d9c9b4ac
-1/1 byte-identical
 OK runs/multiview/cache_loop.json fab7a0d5b11b472b42b97dfccb3358a68db36ddd5975c2e0fe428cd95ddc388b
 OK runs/multiview/step_budget.json 8dbebb6ab670273a1720b11ef58e436b6bcbfec0f98fd97e0d9fdfca7e1195b7
+OK runs/multiview/gates.json bed3dba387939cafbacc94bb5c422ff7d23800fa316711ed520af60ee00b5fd0
+15/15 byte-identical
 
-Earlier policy and mechanism probes
+Original policy, REA and mechanism checks
 OK runs/gqa/evaluation.json fa369c3819e3feb69af07f585601be91f611aac88c015186e58c7dc07a526f25
 OK evidence/mechanisms.json 26224352a992b9de0d5320c15bc194c0d085ef4e28fbfb0739f3c94c7184a9fe
+OK runs/multiview/smol_header.json d9958e5d3cac2fb918fb9d1a6f6973578cee1bc6ae54d1698c46246aeef6d110
 
-OpenArm, DINOv2, matching, model header and reaggregation from saved rows
+Full public video replays. No actuator commands sent.
 OK runs/multiview/openarm.json e911cc40909e7b98935094a608c4020322b8ac983828ce46e16ad339a30d3997
 OK runs/multiview/dino_handover.json 666aad2b3e67883cd72c1677bff639457fe3bd48a438f29c0dc7b9c7562329eb
+OK runs/multiview/dino_block.json 59c80045d3d824dcb9a833cb5c25e17e1f99a4afe10964b737964cc0032a1fa0
 OK runs/multiview/controls.json 3e6972491dfaf3f125c7acfb18c6f7d30960a322b646a3c45f8b10559beed73b
-OK runs/multiview/smol_header.json d9958e5d3cac2fb918fb9d1a6f6973578cee1bc6ae54d1698c46246aeef6d110
+
+Summaries recomputed from demonstration and query records
 OK runs/multiview/statistics.json 79d6a3587755dd19b1ebf9974ea7f4c7bf8d19e3255e92f96855b75276c75bcc
 OK runs/multiview/cache.json 7586d89c96975caacf76511466c8bc8c798df48ccbc5bcdcc6bcc273164c3f19
 
-The statistics and cache summaries are recomputed from stored predictions. The full 315-query policy sweep ran once. Eight mask checks, same task only. No hardware execution.
+Anonymous checkout ef7b68971e2f5ab2b37e0884350813df3945a852
+156 unit tests passed. Browser checks passed at 320, 390, 768, 820, 1024 and 1440 pixels.
+OK runs/gqa/demo.txt 14c94539f528019f0dbafe878f236a8b732db2238c33a68d933d683c30169b13
+OK runs/multiview/batch_12.json 05c433ae8cc5e8f1f88c948065ddf0fc40b9baa51e4dc78ec82f407a7e22f375
+
+SmolVLA used Python 3.12, LeRobot 0.7.1, PyTorch 2.12.1+cpu.
+The full 315-query, seven-condition experiment ran once. Eight masked-pixel checks had zero output difference.
+Repeat from the anonymous checkout used the pinned public input cache, without network or training.
+Episode 10 matched the original protocol and all eight queries across seven conditions.
+Episode 10 action chunk SHA-256 b8caab1566dd32b791e4a7314e543610039f265bf60affcca6707d426119df5d
+Episode 12 batch probes matched at both offsets. These spot checks do not constitute a second full policy sweep.

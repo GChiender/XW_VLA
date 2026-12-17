@@ -6,7 +6,7 @@
 
 ## 最新结果　双机位纠错与公开 OpenArm 示教
 
-先下载 [MULTIVIEW_DEMO.html](MULTIVIEW_DEMO.html) 在浏览器打开。一个文件包含逐帧回放、闭环结果、实录检索和模型诊断。所有图表均可离线使用，原始数据和第三方权重另行获取。
+点击[下载仓库 ZIP](https://github.com/GChiender/XW_VLA/archive/refs/heads/main.zip)，解压后用浏览器打开 [MULTIVIEW_DEMO.html](MULTIVIEW_DEMO.html)，可逐帧回放、查看闭环结果、检索实录并切换模型诊断。所有图表均可离线使用，原始数据和第三方权重另行获取。
 
 | 问题 | 实验结果 | 复查入口 |
 | --- | --- | --- |
@@ -16,6 +16,10 @@
 | 能否从缓存重算动作 | 读取公开 SmolVLA 的 16 层键值，调用原速度场重写积分。80 个观测的整块动作最大差约 0.00001121。直接复用前一秒的缓存，40 条示教各自的平均误差都变大 | [REA 核查、积分与闭环](CACHE.md) |
 
 这些观测来自两套实验。闭环使用二维合成场景。真实示教只做 CPU 离线预测，误差不能当作真机成功率。公开 SmolVLA 用于检验可观察的生成机制，和本地 π₁ 缩小原型分别计分。没有使用私有 π₁ 参数或控制真实机械臂。
+
+下图展示公开 SmolVLA 在双臂交接任务上的输入对照。固定噪声和观测时刻，每次只改变一个条件。柱越短，预测越接近半秒后记录的指令。
+
+![完整输入的误差为 6.27%，屏蔽全部图像后为 12.16%，把状态改为参考均值后为 21.79%](evidence/openarm_diagnosis.png)
 
 [近三年论文和开源项目](RESEARCH.md) · [测试与复核记录](unit_tests/pi1/multiview.md) · [逐项复现摘要](evidence/multiview_replay.txt)
 
@@ -59,6 +63,12 @@ PY=python
 "$PY" -m pi1.demo
 "$PY" -m pi1.evaluate --seed 261216 --episodes 256 --q 0.5
 OMP_NUM_THREADS=2 "$PY" -m unittest discover -v
+```
+
+快速核对附带结果时，在 Linux 上执行以下命令。两份记录共有 40 个文件哈希。要从模型重新生成结果，请使用[合成闭环复算](MULTIVIEW.md)、[实录复算](OPENARM_REPLAY.md)和[缓存复算](CACHE.md)中的命令。
+
+```bash
+awk '$1 == "OK" {print $3 "  " $2}' evidence/multiview_legacy.txt evidence/multiview_replay.txt | sha256sum -c -
 ```
 
 [模型权重](runs/gqa/model.pt) · [评估原始记录](runs/gqa/evaluation.json) · [逐步轨迹](runs/gqa/demo.txt) · [训练日志](runs/gqa/training.jsonl) · [REA 静态分析与复核](evidence/REA.md)
