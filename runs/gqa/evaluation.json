@@ -1,0 +1,250 @@
+{
+  "step": 3200,
+  "seed": 261216,
+  "q": 0.5,
+  "probes": {
+    "action_mse": 0.011478481814265251,
+    "zero_action_mse": 0.15956008434295654,
+    "q0_action_mse": 0.02922850474715233,
+    "blank_images_mse": 0.10467846691608429,
+    "reversed_goal_mse_original_target": 0.2305387556552887,
+    "reversed_goal_mse_new_target": 0.012503226287662983,
+    "keypoint_mse": 0.0003581017954275012,
+    "task_accuracy": 1.0,
+    "motion_accuracy": 0.9921875,
+    "q_good_above_idle_fraction": 1.0,
+    "with_video_max_action_difference": 2.384185791015625e-07,
+    "future_frame_mse": 0.005029348190873861,
+    "repeat_current_frame_mse": 0.005793500225991011
+  },
+  "policy": {
+    "successes": 256,
+    "episodes": 256,
+    "success_rate": 1.0,
+    "mean_progress": 1.0,
+    "mean_ticks_including_failures": 14.9453125
+  },
+  "example": {
+    "goal": 1,
+    "targets": [
+      [
+        -0.37084585428237915,
+        0.043812453746795654
+      ],
+      [
+        0.699999988079071,
+        -0.699999988079071
+      ]
+    ],
+    "start": [
+      -0.4067268967628479,
+      -0.7124056816101074
+    ],
+    "trace": [
+      {
+        "tick": 1,
+        "task": 1,
+        "motion": 1,
+        "position": [
+          -0.10494345426559448,
+          -0.7074244022369385
+        ],
+        "completed": 0
+      },
+      {
+        "tick": 2,
+        "task": 1,
+        "motion": 1,
+        "position": [
+          0.07693682610988617,
+          -0.7396242618560791
+        ],
+        "completed": 0
+      },
+      {
+        "tick": 3,
+        "task": 1,
+        "motion": 1,
+        "position": [
+          0.20950931310653687,
+          -0.7638995051383972
+        ],
+        "completed": 0
+      },
+      {
+        "tick": 4,
+        "task": 1,
+        "motion": 1,
+        "position": [
+          0.27315762639045715,
+          -0.7601450681686401
+        ],
+        "completed": 0
+      },
+      {
+        "tick": 5,
+        "task": 1,
+        "motion": 1,
+        "position": [
+          0.40278732776641846,
+          -0.7776550650596619
+        ],
+        "completed": 0
+      },
+      {
+        "tick": 6,
+        "task": 1,
+        "motion": 1,
+        "position": [
+          0.4494021534919739,
+          -0.8070468902587891
+        ],
+        "completed": 0
+      },
+      {
+        "tick": 7,
+        "task": 1,
+        "motion": 1,
+        "position": [
+          0.5295325517654419,
+          -0.8158973455429077
+        ],
+        "completed": 0
+      },
+      {
+        "tick": 8,
+        "task": 1,
+        "motion": 1,
+        "position": [
+          0.5891537070274353,
+          -0.8242567777633667
+        ],
+        "completed": 1
+      },
+      {
+        "tick": 9,
+        "task": 0,
+        "motion": 0,
+        "position": [
+          0.3647105097770691,
+          -0.6310569047927856
+        ],
+        "completed": 1
+      },
+      {
+        "tick": 10,
+        "task": 0,
+        "motion": 0,
+        "position": [
+          0.18886110186576843,
+          -0.4480540156364441
+        ],
+        "completed": 1
+      },
+      {
+        "tick": 11,
+        "task": 0,
+        "motion": 0,
+        "position": [
+          0.14366573095321655,
+          -0.4176132082939148
+        ],
+        "completed": 1
+      },
+      {
+        "tick": 12,
+        "task": 0,
+        "motion": 0,
+        "position": [
+          0.018187806010246277,
+          -0.2899715304374695
+        ],
+        "completed": 1
+      },
+      {
+        "tick": 13,
+        "task": 0,
+        "motion": 0,
+        "position": [
+          -0.02694021165370941,
+          -0.22926539182662964
+        ],
+        "completed": 1
+      },
+      {
+        "tick": 14,
+        "task": 0,
+        "motion": 0,
+        "position": [
+          -0.04865216463804245,
+          -0.19544890522956848
+        ],
+        "completed": 1
+      },
+      {
+        "tick": 15,
+        "task": 0,
+        "motion": 0,
+        "position": [
+          -0.08772696554660797,
+          -0.12645570933818817
+        ],
+        "completed": 1
+      },
+      {
+        "tick": 16,
+        "task": 0,
+        "motion": 0,
+        "position": [
+          -0.13637158274650574,
+          -0.06980215013027191
+        ],
+        "completed": 1
+      },
+      {
+        "tick": 17,
+        "task": 0,
+        "motion": 0,
+        "position": [
+          -0.12040527909994125,
+          -0.037782810628414154
+        ],
+        "completed": 1
+      },
+      {
+        "tick": 18,
+        "task": 0,
+        "motion": 0,
+        "position": [
+          -0.1687334179878235,
+          -0.018946921452879906
+        ],
+        "completed": 1
+      },
+      {
+        "tick": 19,
+        "task": 0,
+        "motion": 0,
+        "position": [
+          -0.20061618089675903,
+          0.00827413983643055
+        ],
+        "completed": 2
+      }
+    ]
+  },
+  "q0": {
+    "successes": 247,
+    "episodes": 256,
+    "success_rate": 0.96484375,
+    "mean_progress": 0.978515625,
+    "mean_ticks_including_failures": 18.82421875
+  },
+  "blind": {
+    "successes": 0,
+    "episodes": 256,
+    "success_rate": 0.0,
+    "mean_progress": 0.044921875,
+    "mean_ticks_including_failures": 32.0
+  }
+}

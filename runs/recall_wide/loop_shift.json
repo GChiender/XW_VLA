@@ -1,0 +1,1596 @@
+{
+  "seed": 26122411,
+  "pairs": 256,
+  "align": true,
+  "shift": 3.5,
+  "memory_sha256": "6742ec37ea8f1877890920e420d468c402564b195bb060447b0b992b3d6fc2ea",
+  "policy_sha256": "8cb98fe61ee28ffc9ef580a539a79492738087948ab31789518a8bc034bfa566",
+  "first_touch": {
+    "ordinary": {
+      "episodes": 512,
+      "success": 495,
+      "pairs_both": 239,
+      "triggered": 0,
+      "recovered": 0,
+      "stopped_incomplete": 0,
+      "duplicate": 17,
+      "not_stopped": 0,
+      "attempts": [
+        {
+          "active": 512,
+          "wrong_touch": 12,
+          "no_touch": 0,
+          "failed_grasp": 0,
+          "fallen": 0,
+          "stop_after": 495
+        },
+        {
+          "active": 17,
+          "wrong_touch": 0,
+          "no_touch": 0,
+          "failed_grasp": 0,
+          "fallen": 0,
+          "stop_after": 512
+        }
+      ],
+      "examples": {
+        "0": [
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          },
+          {
+            "target": -1,
+            "touch": -1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "5": [
+          {
+            "target": 1,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "24": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "27": [
+          {
+            "target": 1,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "77": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "256": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          },
+          {
+            "target": -1,
+            "touch": -1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ]
+      }
+    },
+    "miss_grasp": {
+      "episodes": 512,
+      "success": 493,
+      "pairs_both": 237,
+      "triggered": 512,
+      "recovered": 493,
+      "stopped_incomplete": 0,
+      "duplicate": 19,
+      "not_stopped": 0,
+      "attempts": [
+        {
+          "active": 512,
+          "wrong_touch": 12,
+          "no_touch": 0,
+          "failed_grasp": 512,
+          "fallen": 0,
+          "stop_after": 0
+        },
+        {
+          "active": 512,
+          "wrong_touch": 14,
+          "no_touch": 1,
+          "failed_grasp": 0,
+          "fallen": 0,
+          "stop_after": 492
+        },
+        {
+          "active": 20,
+          "wrong_touch": 0,
+          "no_touch": 0,
+          "failed_grasp": 0,
+          "fallen": 0,
+          "stop_after": 512
+        }
+      ],
+      "examples": {
+        "0": [
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              0,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          },
+          {
+            "target": -1,
+            "touch": -1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "24": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "70": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "71": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "77": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "256": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ]
+      }
+    },
+    "slip": {
+      "episodes": 512,
+      "success": 481,
+      "pairs_both": 225,
+      "triggered": 512,
+      "recovered": 481,
+      "stopped_incomplete": 0,
+      "duplicate": 31,
+      "not_stopped": 0,
+      "attempts": [
+        {
+          "active": 512,
+          "wrong_touch": 12,
+          "no_touch": 0,
+          "failed_grasp": 0,
+          "fallen": 512,
+          "stop_after": 0
+        },
+        {
+          "active": 512,
+          "wrong_touch": 14,
+          "no_touch": 1,
+          "failed_grasp": 0,
+          "fallen": 0,
+          "stop_after": 480
+        },
+        {
+          "active": 32,
+          "wrong_touch": 0,
+          "no_touch": 0,
+          "failed_grasp": 0,
+          "fallen": 0,
+          "stop_after": 512
+        }
+      ],
+      "examples": {
+        "0": [
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": true,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "3": [
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": true,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "5": [
+          {
+            "target": 1,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": true,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "27": [
+          {
+            "target": 1,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": true,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "256": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": true,
+            "counts": [
+              0,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          },
+          {
+            "target": -1,
+            "touch": -1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "ideal_touch": {
+    "ordinary": {
+      "episodes": 512,
+      "success": 507,
+      "pairs_both": 251,
+      "triggered": 0,
+      "recovered": 0,
+      "stopped_incomplete": 0,
+      "duplicate": 5,
+      "not_stopped": 0,
+      "attempts": [
+        {
+          "active": 512,
+          "wrong_touch": 0,
+          "no_touch": 0,
+          "failed_grasp": 0,
+          "fallen": 0,
+          "stop_after": 507
+        },
+        {
+          "active": 5,
+          "wrong_touch": 0,
+          "no_touch": 0,
+          "failed_grasp": 0,
+          "fallen": 0,
+          "stop_after": 512
+        }
+      ],
+      "examples": {
+        "0": [
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          },
+          {
+            "target": -1,
+            "touch": -1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "24": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "77": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "256": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          },
+          {
+            "target": -1,
+            "touch": -1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "316": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "442": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ]
+      }
+    },
+    "miss_grasp": {
+      "episodes": 512,
+      "success": 507,
+      "pairs_both": 251,
+      "triggered": 512,
+      "recovered": 507,
+      "stopped_incomplete": 0,
+      "duplicate": 5,
+      "not_stopped": 0,
+      "attempts": [
+        {
+          "active": 512,
+          "wrong_touch": 0,
+          "no_touch": 0,
+          "failed_grasp": 512,
+          "fallen": 0,
+          "stop_after": 0
+        },
+        {
+          "active": 512,
+          "wrong_touch": 0,
+          "no_touch": 0,
+          "failed_grasp": 0,
+          "fallen": 0,
+          "stop_after": 507
+        },
+        {
+          "active": 5,
+          "wrong_touch": 0,
+          "no_touch": 0,
+          "failed_grasp": 0,
+          "fallen": 0,
+          "stop_after": 512
+        }
+      ],
+      "examples": {
+        "0": [
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              0,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          },
+          {
+            "target": -1,
+            "touch": -1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "24": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "77": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "256": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          },
+          {
+            "target": -1,
+            "touch": -1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "316": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "442": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ]
+      }
+    },
+    "slip": {
+      "episodes": 512,
+      "success": 507,
+      "pairs_both": 251,
+      "triggered": 512,
+      "recovered": 507,
+      "stopped_incomplete": 0,
+      "duplicate": 5,
+      "not_stopped": 0,
+      "attempts": [
+        {
+          "active": 512,
+          "wrong_touch": 0,
+          "no_touch": 0,
+          "failed_grasp": 0,
+          "fallen": 512,
+          "stop_after": 0
+        },
+        {
+          "active": 512,
+          "wrong_touch": 0,
+          "no_touch": 0,
+          "failed_grasp": 0,
+          "fallen": 0,
+          "stop_after": 507
+        },
+        {
+          "active": 5,
+          "wrong_touch": 0,
+          "no_touch": 0,
+          "failed_grasp": 0,
+          "fallen": 0,
+          "stop_after": 512
+        }
+      ],
+      "examples": {
+        "0": [
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": true,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          },
+          {
+            "target": -1,
+            "touch": -1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "60": [
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": true,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "186": [
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": true,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "196": [
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": true,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "256": [
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": true,
+            "counts": [
+              0,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          },
+          {
+            "target": -1,
+            "touch": -1,
+            "drawn": -1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ],
+        "280": [
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": true,
+            "counts": [
+              1,
+              0
+            ],
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "target": 1,
+            "touch": 1,
+            "drawn": 1,
+            "fallen": false,
+            "counts": [
+              1,
+              1
+            ],
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "target": 0,
+            "touch": 0,
+            "drawn": 0,
+            "fallen": false,
+            "counts": [
+              2,
+              1
+            ],
+            "bits": [
+              true,
+              true
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

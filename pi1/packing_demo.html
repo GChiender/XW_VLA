@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>π₁ 原理重建 · 同一条轨迹，为什么要做不同的动作</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#193339;--muted:#526973;--fine:#d3dfe0;--paper:#fff;--teal:#075d56;--red:#bc382f;--blue:#20559d}
+body{margin:0 auto;padding:34px 4vw 60px;max-width:1140px;background:#f3f6f5;color:var(--ink);font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+header,.line,nav,.tabs,.totals,.label{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.line,.label{justify-content:space-between}
+header{border-bottom:1px solid var(--fine);padding-bottom:12px;margin-bottom:26px;color:var(--muted);font-size:14px}
+nav{gap:18px}a{color:var(--teal);text-underline-offset:4px}
+h1,h2,p{margin:0}h1{font-size:clamp(25px,3.5vw,38px);letter-spacing:-.04em;line-height:1.3}
+p{margin:8px 0;color:var(--muted)}h2{font-size:clamp(19px,2.3vw,24px);letter-spacing:-.03em}
+section{margin:26px 0 36px}
+small,.note,footer{font-size:14px;color:var(--muted)}
+button,select{font:inherit;font-size:15px;cursor:pointer;border:1px solid #b8cbcd;border-radius:7px;background:white;color:var(--ink);padding:7px 13px}
+button:hover{border-color:var(--teal)}
+button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:white}
+:focus-visible{outline:3px solid #ed933e;outline-offset:3px}
+.tabs{gap:6px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+article,.panel{border:1px solid var(--fine);border-radius:14px;background:var(--paper);padding:20px;min-width:0}
+article h3{margin:0;font-size:19px}
+.verdict{background:#dcf3e9;color:#04594d;font-weight:650;padding:2px 10px;font-size:14px;border-radius:4px}
+.fail{background:#fce8df;color:#923521}
+.actions{margin:14px 0;display:grid;grid-template-columns:1.4fr 1fr 1fr;align-items:stretch}
+.actions>div{padding:10px 2px;border-top:1px solid #e7eeee;display:flex;flex-direction:column;justify-content:center}
+.actions>.col{font-size:13px;color:var(--muted);border-top:none}
+.actions small{font-size:13px}
+.qty{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-weight:650}
+.qty span{white-space:nowrap;font-size:14px}
+.red{color:var(--red)}.blue{color:var(--blue)}
+.actions .diff{background:#ffefe3;border-radius:6px;padding-left:6px}
+.summary{background:#edf5f2;border-radius:6px;padding:12px;font-size:15px;color:#1f4440}
+.totals{font-size:14px;color:var(--muted);margin-bottom:10px}
+#views{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+#frames{display:grid;gap:10px}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+canvas{width:100%;height:auto;display:block;image-rendering:pixelated;border-radius:5px}
+.strip button{padding:6px 1px;font-size:14px}
+.strip button[aria-pressed=true]{background:#f8e5ce;color:#7b3706;border-color:#d8a56e}
+.panel{margin-top:16px}.metrics{font-size:15px}.metric{display:grid;grid-template-columns:1fr auto;gap:4px;padding:9px 0;border-bottom:1px solid #e6ecec}
+.metric b{font-size:20px}.sub{color:var(--muted);font-size:14px}
+#insight{margin:16px 0 0}
+#same{font-weight:700;color:var(--teal)}
+.controls{margin-top:16px}label{display:flex;align-items:center;gap:8px}
+footer{border-top:1px solid var(--fine);padding-top:16px}
+@media(max-width:820px){.grid,#views{grid-template-columns:1fr}body{padding:22px 4vw 40px}article,.panel{padding:16px}.actions>div{padding:8px 0}}
+@media(max-width:460px){.qty{gap:4px}.qty span{font-size:13px}button,select{font-size:14px;padding:7px 9px}article,.panel{padding:12px}.actions{grid-template-columns:1.3fr 1fr 1fr}.actions>div{font-size:14px}.actions .diff{padding-left:2px}}
+</style>
+<header><strong>π₁ 原理重建　 /　离线实验</strong><nav><a href="QUANTITY.md">实验记录</a><a href="RESEARCH.md">研究来源</a><a href="RECALL_DEMO.html">上阶段回放</a></nav></header>
+<main>
+<h1>多装了一件蓝件，应该取回吗？</h1>
+<p>目标是红蓝各一件。比较同一次误触后，箱中原有的蓝件是否滑落。策略看不到箱中真实件数。</p>
+<section>
+<div class="line"><h2>01　同一起点的两种结局</h2><div class="tabs" id="method" role="group" aria-label="选择控制方法">
+<button data-id="binary">旧版有无记录</button><button data-id="return" aria-pressed="true">计数与取回</button><button data-id="combined">绕行与核验</button></div></div>
+<div id="branches" class="grid" aria-live="polite"></div>
+<div class="note">开发样本 12，固定二维动作策略。每行展示一次尝试结束后的状态。橙色表示记忆和真实数量不一致。控制步数不含渲染与计算耗时。</div>
+</section>
+<section>
+<h2>02　遮住哪几帧，才会看不出滑落？</h2>
+<p>点击帧号切换遮挡。上排物体离开箱子，下排没有离开。两个分支开始时都已经装好红蓝各一件。</p>
+<div class="line controls">
+<label>图像干预<select id="camera"><option value="black">整帧置黑</option><option value="object">只隐藏物体</option><option value="hold">保持上一帧</option></select></label>
+<label>判断规则<select id="reader"><option value="black">只跨黑帧</option><option value="adjacent">仅相邻帧</option><option value="carry">跨任意短空白</option></select></label>
+<div class="tabs" id="presets"><button data-key="clear">全可见</button><button data-key="23">遮中间</button><button data-key="12">遮一侧</button><button data-key="1234">全遮</button></div>
+</div>
+<div class="panel">
+<div id="views">
+<div id="frames">
+<div class="strip" id="mask"></div>
+<div class="label"><strong>发生滑落</strong><small>下一步应补件</small></div><div class="strip" id="real"></div>
+<div class="label"><strong>没有滑落</strong><small>下一步应停机</small></div><div class="strip" id="control"></div>
+</div>
+<div class="metrics" aria-live="polite"><div class="label"><span id="same"></span><small id="group"></small></div>
+<div id="stats"></div><p id="insight" class="summary"></p></div>
+</div>
+</div>
+<p class="note" id="detail"></p>
+</section>
+</main>
+<footer>数据来自 16×16 合成画面和冻结的小型策略，未使用官方 π₁ 权重或真实机械臂。<br>
+<a href="runs/quantity/development.json">样本原始记录</a>　<a href="runs/visibility/matrix.json">全部掩码</a>　<a href="runs/visibility/feedback.json">闭环复查</a></footer>
+<script>
+const data=__DATA__;
+const $=id=>document.getElementById(id);
+const color=n=>n===0?'红':n===1?'蓝':'空';
+const qty=a=>'<div class="qty"><span class="red">红 '+a[0]+'</span><span class="blue">蓝 '+a[1]+'</span></div>';
+function branch(key,method) {
+ const d=data.traces[key+'_'+method], slip=key==='slip';
+ function cells(label,detail,r){
+  const diff=r.estimated.some((n,i)=>n!==r.actual[i]);
+  return '<div><b>'+label+'</b><small>'+detail+'</small></div><div>'+qty(r.actual)+'</div><div class="'+(diff?'diff':'')+'">'+qty(r.estimated)+'</div>';
+ }
+ let cellsHTML=cells('起点','箱中已有蓝件',d.initial);
+ let ticks=0,rerouted=0;
+ for(const [i,r] of d.trace.entries()){
+  ticks+=r.ticks;rerouted+=r.rerouted_ticks;
+  const picked=r.operation===1?'装':'取回';
+  const action=(i+1)+' · 计划'+picked+color(r.target)+'件';
+  const actual=r.drawn===-1?'未转移':color(r.drawn)+(r.operation===1?'件入箱':'件出箱');
+  cellsHTML+=cells(action,actual+(r.slipped?'，一件蓝件滑出':''),r);
+ }
+ const desc={
+  ordinary_binary:'两蓝被记作一蓝，补红后提前停机，箱中多了一件蓝件。',
+  slip_binary:'滑落后蓝件记录被清零，补红后又多补了一蓝。',
+  ordinary_return:'两蓝都在箱内。先取回一蓝，看到出箱后再补红。',
+  slip_return:'一件蓝件滑出，箱里还剩一件。直接补红即可。',
+  ordinary_combined:'绕开蓝件后直接装红。未发生误装，无需取回。',
+  slip_combined:'绕开蓝件并装红。原有蓝件随后滑出，再补一蓝。'
+ }[key+'_'+method];
+ return '<article><div class="line"><h3>'+(slip?'原有蓝件滑落':'没有滑落')+'</h3><span class="verdict '+(d.success?'':'fail')+'">'+(d.success?'达标停机':'错误停机')+'</span></div><div class="actions"><div class="col">计划与结果</div><div class="col">实际件数</div><div class="col">策略记忆</div>'+cellsHTML+'</div><div class="totals">'+d.trace.length+' 次尝试　'+ticks+' 个控制步　'+rerouted+' 步绕行</div><div class="summary">'+desc+'</div></article>';
+}
+function renderMethod(id){
+ for(const b of $('method').children)b.setAttribute('aria-pressed',String(b.dataset.id===id));
+ $('branches').innerHTML=branch('ordinary',id)+branch('slip',id);
+}
+for(const b of $('method').children)b.onclick=()=>renderMethod(b.dataset.id);
+function strip(id,encoded){
+ const bytes=atob(encoded);$(id).replaceChildren();
+ for(let t=0;t<4;t++){
+  const canvas=document.createElement('canvas');canvas.width=canvas.height=16;canvas.setAttribute('aria-label',(id==='real'?'滑落':'对照')+'第'+(t+1)+'帧');
+  const ctx=canvas.getContext('2d'),im=ctx.createImageData(16,16);
+  for(let p=0;p<256;p++){for(let j=0;j<3;j++)im.data[p*4+j]=bytes.charCodeAt(t*768+3*p+j);im.data[p*4+3]=255}
+  ctx.putImageData(im,0,0);$(id).append(canvas);
+ }
+}
+let hidden='23';
+for(const n of '1234'){
+ const b=document.createElement('button');b.value=n;
+ b.onclick=()=>{hidden=hidden.includes(n)?hidden.replace(n,''):[...hidden,n].sort().join('');renderMask()};$('mask').append(b);
+}
+function renderMask(){
+ const key=hidden||'clear', row=data.masks[key], kind=$('reader').value, cam=$('camera').value;
+ const m=row.camera[cam], r=m.readers[kind], n=data.episodes;
+ for(const b of $('mask').children){const off=hidden.includes(b.value);b.setAttribute('aria-pressed',String(off));b.textContent='帧 '+b.value+(off?' · 遮':' · 显')}
+ for(const b of $('presets').children)b.setAttribute('aria-pressed',String(key===b.dataset.key));
+ strip('real',m.rgb[0]);strip('control',m.rgb[1]);
+ $('same').textContent=m.matched_rgb===n?'两排输入完全相同':'两排输入可区分';
+ $('group').textContent={both:'箱沿两侧可见',one:'仅一侧有新画面',none:'无新物体画面'}[row.support];
+ function metric(label,s){
+  return '<div class="metric"><span>'+label+'</span><b>'+s.correct+' / '+n+'</b><span class="sub">错误 '+s.wrong+'　待确认 '+s.unresolved+'</span></div>';
+ }
+ $('stats').innerHTML=metric('滑落后正确补件',r.slip)+metric('未滑落时正确停机',r.no_slip)+
+  '<div class="metric">滑落后记对数量但仍待确认<b>'+r.slip.exact_unresolved+'</b></div>';
+ let insight=m.matched_rgb===n?'两种真实结果给出相同的画面。只靠这一路输入，无法同时答对。':
+  r.slip.exact_unresolved?'跨越已被记录，但黑屏缺少前后参照。保守规则仍会暂停。':
+  r.slip.correct===n?'当前条件下能够恢复。补记必须假设再次出现的是同一件物体。':'画面保留了两侧线索，当前规则仍会漏记滑落。';
+ if(kind==='carry')insight+=' 连续入箱两件同色物体时，这条规则只记对了 '+data.double_exact.carry+' / '+n+' 条。';
+ if(key==='23'&&cam==='black'&&kind!=='adjacent')insight+=' 换成两件同色物体先后出现，错误要求补件的有 '+data.switch[kind].wrong+' 条。';
+ $('insight').textContent=insight;
+ $('detail').textContent='图示为种子 '+data.seed+' 的第 0 行，画面按原始像素放大。每个分支独立统计 '+n+' 条下一步判断。下排采用同侧折返或空场景，切换遮挡位置会同步选取匹配对照。此处不计后续抓取结果。';
+}
+for(const b of $('presets').children)b.onclick=()=>{hidden=b.dataset.key==='clear'?'':b.dataset.key;renderMask()};
+$('camera').onchange=$('reader').onchange=renderMask;
+renderMethod('return');renderMask();
+</script>
+</html>

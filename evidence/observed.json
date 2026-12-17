@@ -1,0 +1,101 @@
+{
+  "rea": "7.2.0",
+  "qwen3_8b": {
+    "source": "https://huggingface.co/Qwen/Qwen3-8B/resolve/b968826d9c46dd6066d109eabc6255188de91218/",
+    "config_sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+    "config": {
+      "num_hidden_layers": 36,
+      "hidden_size": 4096,
+      "num_attention_heads": 32,
+      "num_key_value_heads": 8,
+      "head_dim": 128
+    },
+    "headers": [
+      {
+        "file": "model-00001-of-00005.safetensors",
+        "remote_bytes": 3996250744,
+        "header_bytes": 9336,
+        "header_sha256": "ed346f107488641acd6f53d38806d2781333953d011dfe0dc94f428694e30ced",
+        "tensor_count": 81
+      },
+      {
+        "file": "model-00002-of-00005.safetensors",
+        "remote_bytes": 3993160032,
+        "header_bytes": 13152,
+        "header_sha256": "2c44d0fa7849265ae98de8ecb61d2ddb3535b50a9828a26276ab2b90f87972b3",
+        "tensor_count": 114
+      },
+      {
+        "file": "model-00003-of-00005.safetensors",
+        "remote_bytes": 3959604768,
+        "header_bytes": 12832,
+        "header_sha256": "3f86da86dba4b3a4896323c3f1f660682ef93e0ed966e5ce72a23bae056f16a9",
+        "tensor_count": 111
+      },
+      {
+        "file": "model-00004-of-00005.safetensors",
+        "remote_bytes": 3187841392,
+        "header_bytes": 10608,
+        "header_sha256": "f6affbde08a5eca2233a6f23b9a3e3ed60e8d985f04c7e962501589304708b83",
+        "tensor_count": 92
+      },
+      {
+        "file": "model-00005-of-00005.safetensors",
+        "remote_bytes": 1244659840,
+        "header_bytes": 128,
+        "header_sha256": "2358f01593ffc5065e2d8ed4d3c0d7edacb36168aca59ac9bba27b226499ede2",
+        "tensor_count": 1
+      }
+    ],
+    "bf16_tensors": 399,
+    "declared_elements": 8190735360,
+    "layer_0": {
+      "model.layers.0.self_attn.k_norm.weight": [
+        128
+      ],
+      "model.layers.0.self_attn.k_proj.weight": [
+        1024,
+        4096
+      ],
+      "model.layers.0.self_attn.o_proj.weight": [
+        4096,
+        4096
+      ],
+      "model.layers.0.self_attn.q_norm.weight": [
+        128
+      ],
+      "model.layers.0.self_attn.q_proj.weight": [
+        4096,
+        4096
+      ],
+      "model.layers.0.self_attn.v_proj.weight": [
+        1024,
+        4096
+      ]
+    }
+  },
+  "pi05_base": {
+    "source": "https://storage.googleapis.com/openpi-assets/checkpoints/pi05_base/params/_METADATA?generation=1757354310086139",
+    "bytes": 21402,
+    "sha256": "250d0ad0f6540a5e4bdd70442d6864cef729724f2d23e2dd2cc669563a668d70",
+    "arrays": 51,
+    "write_shapes": {
+      "params/action_in_proj/kernel": [
+        32,
+        1024
+      ],
+      "params/action_out_proj/kernel": [
+        1024,
+        32
+      ],
+      "params/time_mlp_in/kernel": [
+        1024,
+        1024
+      ],
+      "params/time_mlp_out/kernel": [
+        1024,
+        1024
+      ]
+    }
+  }
+}

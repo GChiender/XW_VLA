@@ -1,0 +1,48 @@
+{
+  "seed": 47,
+  "aux_weight": 0.0,
+  "steps": 600,
+  "batch_size": 64,
+  "torch": "2.7.0+cpu",
+  "sampled_batches_sha256": "6f691e73ffd729123fc9dba108cdfdcc2fae36d1e1f8736c03478bb2f772a55c",
+  "initial_sha256": "52432ed88b33f0462cff0d5832e6a8caa81492e6f30e9a71da20c7eae418a02b",
+  "parameters": 34728,
+  "vertical_range": 0.65,
+  "log": [
+    {
+      "step": 1,
+      "memory_bce": 0.46635985374450684,
+      "motion_l1": 0.40165629982948303
+    },
+    {
+      "step": 100,
+      "memory_bce": 0.21415528655052185,
+      "motion_l1": 0.44393104314804077
+    },
+    {
+      "step": 200,
+      "memory_bce": 0.0012614292791113257,
+      "motion_l1": 1.8762035369873047
+    },
+    {
+      "step": 300,
+      "memory_bce": 0.00010535168985370547,
+      "motion_l1": 2.3556716442108154
+    },
+    {
+      "step": 400,
+      "memory_bce": 0.0017334134317934513,
+      "motion_l1": 2.2926318645477295
+    },
+    {
+      "step": 500,
+      "memory_bce": 2.5937031750800088e-05,
+      "motion_l1": 2.884392023086548
+    },
+    {
+      "step": 600,
+      "memory_bce": 1.0823889169842005e-05,
+      "motion_l1": 2.6319408416748047
+    }
+  ]
+}

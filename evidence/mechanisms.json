@@ -1,0 +1,83 @@
+{
+  "scope": "local 2D synthetic policy only",
+  "checkpoint_sha256": "8cb98fe61ee28ffc9ef580a539a79492738087948ab31789518a8bc034bfa566",
+  "step": 3200,
+  "torch": "2.7.0+cpu",
+  "seed": 261216,
+  "q": 0.5,
+  "n": 256,
+  "checks": {
+    "key_shape_without_batch": {
+      "obs": [
+        1,
+        29,
+        16
+      ],
+      "task": [
+        1,
+        30,
+        16
+      ],
+      "generator": [
+        1,
+        31,
+        16
+      ]
+    },
+    "unchanged": {
+      "correct_task": 256,
+      "action_mse": 0.011478481814265251
+    },
+    "repeat_current_as_history": {
+      "correct_task": 256,
+      "action_mse": 0.011845315806567669
+    },
+    "invert_supplied_stage": {
+      "correct_task": 0,
+      "action_mse": 0.23052822053432465
+    },
+    "max_action_change_when_generating_video": 2.384185791015625e-07,
+    "future_rgb_mse": {
+      "predicted": 0.005029348190873861,
+      "repeat_current": 0.005793500225991011,
+      "remove_green": 0.003313231049105525
+    },
+    "critic": {
+      "max_V_logit_change_when_reversing_action": 0.0,
+      "already_within_goal": 5,
+      "valid_mirrored_pairs": 66,
+      "prefer_demo_to_idle_in_pairs": 66,
+      "prefer_demo_to_reverse_in_pairs": 38
+    }
+  },
+  "four_row_gradient_norms": {
+    "discrete": {
+      "backbone": 0.06979971379041672,
+      "shared_generation": null,
+      "action_input": null,
+      "video_input": null,
+      "value": null
+    },
+    "action": {
+      "backbone": null,
+      "shared_generation": 0.393527090549469,
+      "action_input": 0.06807702034711838,
+      "video_input": 0.0,
+      "value": null
+    },
+    "video": {
+      "backbone": null,
+      "shared_generation": 0.3568858504295349,
+      "action_input": 0.021379709243774414,
+      "video_input": 0.44740766286849976,
+      "value": null
+    },
+    "td": {
+      "backbone": null,
+      "shared_generation": null,
+      "action_input": null,
+      "video_input": null,
+      "value": 0.0119339469820261
+    }
+  }
+}

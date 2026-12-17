@@ -1,0 +1,88 @@
+{
+  "torch": "2.7.0+cpu",
+  "grid": {
+    "positions": 36481,
+    "spacing": 0.01,
+    "float_centroid": {
+      "maximum": 0.0023769137915223837,
+      "mean": 0.0001800166064640507
+    },
+    "float_peak": {
+      "maximum": 1.6858739115832577e-07,
+      "mean": 6.464068036393655e-08
+    },
+    "8bit_centroid": {
+      "maximum": 0.0022312956862151623,
+      "mean": 0.0005892218905501068
+    },
+    "8bit_peak": {
+      "maximum": 0.0007186215952970088,
+      "mean": 0.0002779555507004261
+    }
+  },
+  "clearance": {
+    "centroid": 0.18,
+    "peak": 0.180001,
+    "buffer": 0.181,
+    "interval": "0.18 + per-image error"
+  },
+  "edge": {
+    "seed": 9938819,
+    "samples": 65536,
+    "unsafe": 32751,
+    "safe": 32785,
+    "float": {
+      "centroid": {
+        "missed": 1100,
+        "unnecessary": 1051,
+        "wrong_after": 1100,
+        "held": 0,
+        "first_miss": 61
+      },
+      "peak": {
+        "missed": 0,
+        "unnecessary": 16,
+        "wrong_after": 0,
+        "held": 0,
+        "first_miss": null
+      },
+      "buffer": {
+        "missed": 0,
+        "unnecessary": 16193,
+        "wrong_after": 0,
+        "held": 0,
+        "first_miss": null
+      }
+    },
+    "8bit": {
+      "centroid": {
+        "missed": 2480,
+        "unnecessary": 2333,
+        "wrong_after": 2480,
+        "held": 0,
+        "first_miss": 7
+      },
+      "peak": {
+        "missed": 1430,
+        "unnecessary": 1407,
+        "wrong_after": 1430,
+        "held": 0,
+        "first_miss": 74
+      },
+      "buffer": {
+        "missed": 0,
+        "unnecessary": 16210,
+        "wrong_after": 0,
+        "held": 0,
+        "first_miss": null
+      },
+      "interval": {
+        "missed": 0,
+        "unnecessary": 9440,
+        "wrong_after": 0,
+        "held": 0,
+        "first_miss": null
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+digraph G {
+ graph [bgcolor="white", pad=.24, nodesep=.44, ranksep=.46, fontname="Noto Sans CJK SC",fontcolor="#162C43",
+        label="π₁    从观测到动作块",labelloc=t,labeljust=l,fontsize=23, splines=polyline]
+ node [shape=box,style="filled,rounded",fontname="Noto Sans CJK SC",fontsize=13,fontcolor="#162C43",
+       color="#c4d3df",fillcolor="#f3f7fa",margin="0.18,0.13",penwidth=1.2]
+ edge [arrowsize=.72,color="#466277",fontcolor="#466277",fontname="Noto Sans CJK SC",fontsize=11,penwidth=1.4]
+ cams [label="多视角图像 → 自训 ViT\n当前观测与过去 5 次观测"]
+ goal [label="任务指令 · 本体状态\n上轮计划与物体记忆"]
+ q [label="元数据 · 优势分位 q\n训练时估计，推理时指定"]
+ {rank=same; cams; goal; q}
+ core [label="视觉语言主干    ·    从纯文本 Qwen3-8B 初始化\n联合学习语言、视觉与离散动作",fillcolor="#183d58",fontcolor="white",color="#183d58",width=5.1]
+ cams -> core
+ goal -> core
+ q -> core
+ plan [label="任务层   /   例如每 1–2 秒更新\n核实进度、修正记忆、选子任务"]
+ motion [label="运动层   /   例如每 250 毫秒更新\n结合视觉描述接触与下一步运动"]
+ kv [label="主干逐层键值缓存\n专家读取，梯度隔离",fillcolor="#e4effa",color="#91b6df"]
+ value [label="价值专家   /   学习回报分布\nV(状态) 与 Q(状态, 动作块)\n为训练样本估计优势条件",fillcolor="#fff1d9",color="#dfa747"]
+ core -> plan
+ plan -> motion
+ core -> kv
+ kv -> value [label="读取上下文"]
+ {rank=same; plan; kv}
+ {rank=same; motion; value}
+ subgraph cluster_g {
+   label=""; labelloc=t;labeljust=l;fontsize=14;color="#91c6bd";style="rounded";margin=17
+   a [label="生成专家 · 加噪动作块\n预测连续动作速度场",fillcolor="#d9f3ed",color="#529f93"]
+   v [label="同一专家 · 加噪未来潜变量\n预测视频速度场",fillcolor="#eae6fc",color="#ab9bd6"]
+   {rank=same; a;v}
+   a -> v [label="视频可读动作",color="#715aab",fontcolor="#715aab",style=dashed]
+ }
+ motion -> a [label="最新运动意图"]
+ kv -> a
+ kv -> v [style=dashed,color="#715aab"]
+ act [label="积分得到连续动作块  T × d\n执行后重新观测",fillcolor="#0d645c",color="#0d645c",fontcolor="white"]
+ future [label="未来视频预测提供训练监督\n部署可省略，动作不能读取未来帧",fillcolor="#f6f4fe",color="#ab9bd6"]
+ a -> act
+ v -> future [color="#715aab",style=dashed]
+ {rank=same; act;future}
+}

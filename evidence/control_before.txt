@@ -1,0 +1,40 @@
+test_other_scene_does_not_refresh_my_motion (tests.test_control.ControlTests.test_other_scene_does_not_refresh_my_motion) ... FAIL
+test_policy_default_matches_in_range_evaluation (tests.test_control.ControlTests.test_policy_default_matches_in_range_evaluation) ... FAIL
+
+======================================================================
+FAIL: test_other_scene_does_not_refresh_my_motion (tests.test_control.ControlTests.test_other_scene_does_not_refresh_my_motion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_control.py", line 30, in test_other_scene_does_not_refresh_my_motion
+    self.assertEqual(commands, [[0, 0], [1, 0]])
+AssertionError: Lists differ: [[0, 0], [1, 1]] != [[0, 0], [1, 0]]
+
+First differing element 1:
+[1, 1]
+[1, 0]
+
+- [[0, 0], [1, 1]]
+?              ^
+
++ [[0, 0], [1, 0]]
+?              ^
+
+
+======================================================================
+FAIL: test_policy_default_matches_in_range_evaluation (tests.test_control.ControlTests.test_policy_default_matches_in_range_evaluation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "tests/test_control.py", line 38, in test_policy_default_matches_in_range_evaluation
+    torch.testing.assert_close(result["actions"], expected["actions"])
+  File "<python-env>/lib/python3.11/site-packages/torch/testing/_comparison.py", line 1519, in assert_close
+    raise error_metas[0].to_error(msg)
+AssertionError: Tensor-likes are not close!
+
+Mismatched elements: 16 / 16 (100.0%)
+Greatest absolute difference: 0.0014532506465911865 at index (0, 0, 1) (up to 1e-05 allowed)
+Greatest relative difference: 0.008179050870239735 at index (1, 3, 1) (up to 1.3e-06 allowed)
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.034s
+
+FAILED (failures=2)

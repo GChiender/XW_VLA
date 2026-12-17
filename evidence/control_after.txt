@@ -1,0 +1,7 @@
+test_other_scene_does_not_refresh_my_motion (tests.test_control.ControlTests.test_other_scene_does_not_refresh_my_motion) ... ok
+test_policy_default_matches_in_range_evaluation (tests.test_control.ControlTests.test_policy_default_matches_in_range_evaluation) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.031s
+
+OK

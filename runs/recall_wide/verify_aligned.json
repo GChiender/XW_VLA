@@ -1,0 +1,1861 @@
+{
+  "seed": 26122411,
+  "pairs": 256,
+  "align": true,
+  "torch": "2.7.0+cpu",
+  "policy_sha256": "8cb98fe61ee28ffc9ef580a539a79492738087948ab31789518a8bc034bfa566",
+  "reach_seed": 26122412,
+  "models": {
+    "31_motion": {
+      "config": {
+        "seed": 31,
+        "aux_weight": 0.25,
+        "steps": 600,
+        "batch_size": 64,
+        "torch": "2.7.0+cpu",
+        "sampled_batches_sha256": "7f55620429e2c915e05c1ca76cae77599ed0dd4e155980b3834645a791de2519",
+        "initial_sha256": "06535be3a9f8016cc9c95c61e2bf8653b1d5e180360ac283efc38cb8d48f691f",
+        "parameters": 34728,
+        "vertical_range": 2.65
+      },
+      "sha256": "6742ec37ea8f1877890920e420d468c402564b195bb060447b0b992b3d6fc2ea",
+      "held_out": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "strict_entry": 512,
+        "strict_wait": 512,
+        "strict_full": 512,
+        "strict_through_slip": 512,
+        "first_failure_rows": [],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 512,
+        "after_tail_bits": 512,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 512,
+        "correct_prefix": 512,
+        "correct_through_slip": 512,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          },
+          "erased": {
+            "episodes": 512,
+            "goal_selected": 256,
+            "correct_reach": 256,
+            "paired_reach": 0,
+            "correct_first_touch": 256,
+            "wrong_first_touch": 256,
+            "no_touch": 0,
+            "mean_ticks": 7.10546875,
+            "wrong_first_rows": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              12,
+              14,
+              18,
+              19,
+              20,
+              22,
+              24,
+              26,
+              27,
+              28,
+              30,
+              34,
+              37,
+              38
+            ]
+          },
+          "swapped": {
+            "episodes": 512,
+            "goal_selected": 0,
+            "correct_reach": 0,
+            "paired_reach": 0,
+            "correct_first_touch": 12,
+            "wrong_first_touch": 500,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        }
+      },
+      "shift_2px": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "strict_entry": 512,
+        "strict_wait": 512,
+        "strict_full": 512,
+        "strict_through_slip": 512,
+        "first_failure_rows": [],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 512,
+        "after_tail_bits": 512,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 512,
+        "correct_prefix": 512,
+        "correct_through_slip": 512,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          }
+        }
+      },
+      "shift_3p5px": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "strict_entry": 512,
+        "strict_wait": 512,
+        "strict_full": 507,
+        "strict_through_slip": 507,
+        "first_failure_rows": [
+          24,
+          77,
+          316,
+          442,
+          452
+        ],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 512,
+        "after_tail_bits": 512,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 507,
+        "correct_prefix": 507,
+        "correct_through_slip": 507,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          }
+        }
+      }
+    },
+    "31_plain": {
+      "config": {
+        "seed": 31,
+        "aux_weight": 0.0,
+        "steps": 600,
+        "batch_size": 64,
+        "torch": "2.7.0+cpu",
+        "sampled_batches_sha256": "7f55620429e2c915e05c1ca76cae77599ed0dd4e155980b3834645a791de2519",
+        "initial_sha256": "06535be3a9f8016cc9c95c61e2bf8653b1d5e180360ac283efc38cb8d48f691f",
+        "parameters": 34728,
+        "vertical_range": 2.65
+      },
+      "sha256": "689fb701a492478bdd05e9fea3bfab2cb74d9a389a2e0592fe2a67dc4c66c58f",
+      "held_out": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "strict_entry": 512,
+        "strict_wait": 512,
+        "strict_full": 512,
+        "strict_through_slip": 508,
+        "first_failure_rows": [
+          62,
+          334,
+          382,
+          510
+        ],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 512,
+        "after_tail_bits": 512,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 512,
+        "correct_prefix": 512,
+        "correct_through_slip": 508,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 508,
+        "injected_single_clear": 508,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          },
+          "erased": {
+            "episodes": 512,
+            "goal_selected": 256,
+            "correct_reach": 256,
+            "paired_reach": 0,
+            "correct_first_touch": 256,
+            "wrong_first_touch": 256,
+            "no_touch": 0,
+            "mean_ticks": 7.10546875,
+            "wrong_first_rows": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              12,
+              14,
+              18,
+              19,
+              20,
+              22,
+              24,
+              26,
+              27,
+              28,
+              30,
+              34,
+              37,
+              38
+            ]
+          },
+          "swapped": {
+            "episodes": 512,
+            "goal_selected": 0,
+            "correct_reach": 0,
+            "paired_reach": 0,
+            "correct_first_touch": 12,
+            "wrong_first_touch": 500,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        }
+      },
+      "shift_2px": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "strict_entry": 512,
+        "strict_wait": 512,
+        "strict_full": 512,
+        "strict_through_slip": 508,
+        "first_failure_rows": [
+          62,
+          334,
+          382,
+          510
+        ],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 512,
+        "after_tail_bits": 512,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 512,
+        "correct_prefix": 512,
+        "correct_through_slip": 508,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 508,
+        "injected_single_clear": 508,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          }
+        }
+      },
+      "shift_3p5px": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          511,
+          511,
+          511
+        ],
+        "strict_entry": 511,
+        "strict_wait": 511,
+        "strict_full": 510,
+        "strict_through_slip": 489,
+        "first_failure_rows": [
+          9,
+          29,
+          37,
+          50,
+          78,
+          81,
+          111,
+          114,
+          128,
+          131
+        ],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 511,
+        "after_tail_bits": 511,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 510,
+        "correct_prefix": 510,
+        "correct_through_slip": 489,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 490,
+        "injected_single_clear": 490,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          }
+        }
+      }
+    },
+    "47_motion": {
+      "config": {
+        "seed": 47,
+        "aux_weight": 0.25,
+        "steps": 600,
+        "batch_size": 64,
+        "torch": "2.7.0+cpu",
+        "sampled_batches_sha256": "db293b4c03dbe4f263d128512a0ba45c3e8a55edc1eb1689b768c22622c7ba4f",
+        "initial_sha256": "52432ed88b33f0462cff0d5832e6a8caa81492e6f30e9a71da20c7eae418a02b",
+        "parameters": 34728,
+        "vertical_range": 2.65
+      },
+      "sha256": "cc7664ab8130f1c5f747b5b9bbd0b0a3a58b0e3c6124449797abbccf56df8bdc",
+      "held_out": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "strict_entry": 512,
+        "strict_wait": 512,
+        "strict_full": 512,
+        "strict_through_slip": 512,
+        "first_failure_rows": [],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 512,
+        "after_tail_bits": 512,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 512,
+        "correct_prefix": 512,
+        "correct_through_slip": 512,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          },
+          "erased": {
+            "episodes": 512,
+            "goal_selected": 256,
+            "correct_reach": 256,
+            "paired_reach": 0,
+            "correct_first_touch": 256,
+            "wrong_first_touch": 256,
+            "no_touch": 0,
+            "mean_ticks": 7.10546875,
+            "wrong_first_rows": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              12,
+              14,
+              18,
+              19,
+              20,
+              22,
+              24,
+              26,
+              27,
+              28,
+              30,
+              34,
+              37,
+              38
+            ]
+          },
+          "swapped": {
+            "episodes": 512,
+            "goal_selected": 0,
+            "correct_reach": 0,
+            "paired_reach": 0,
+            "correct_first_touch": 12,
+            "wrong_first_touch": 500,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        }
+      },
+      "shift_2px": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "strict_entry": 512,
+        "strict_wait": 512,
+        "strict_full": 512,
+        "strict_through_slip": 512,
+        "first_failure_rows": [],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 512,
+        "after_tail_bits": 512,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 512,
+        "correct_prefix": 512,
+        "correct_through_slip": 512,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          }
+        }
+      },
+      "shift_3p5px": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "strict_entry": 512,
+        "strict_wait": 512,
+        "strict_full": 512,
+        "strict_through_slip": 507,
+        "first_failure_rows": [
+          311,
+          314,
+          332,
+          428,
+          439
+        ],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 512,
+        "after_tail_bits": 512,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 512,
+        "correct_prefix": 512,
+        "correct_through_slip": 512,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          }
+        }
+      }
+    },
+    "47_plain": {
+      "config": {
+        "seed": 47,
+        "aux_weight": 0.0,
+        "steps": 600,
+        "batch_size": 64,
+        "torch": "2.7.0+cpu",
+        "sampled_batches_sha256": "db293b4c03dbe4f263d128512a0ba45c3e8a55edc1eb1689b768c22622c7ba4f",
+        "initial_sha256": "52432ed88b33f0462cff0d5832e6a8caa81492e6f30e9a71da20c7eae418a02b",
+        "parameters": 34728,
+        "vertical_range": 2.65
+      },
+      "sha256": "783af92dc821d0fc070f0b8519c1f3821e6c023135718b63387f19b4e5d6224b",
+      "held_out": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          511,
+          511,
+          511
+        ],
+        "strict_entry": 511,
+        "strict_wait": 511,
+        "strict_full": 510,
+        "strict_through_slip": 509,
+        "first_failure_rows": [
+          128,
+          280,
+          384
+        ],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 511,
+        "after_tail_bits": 511,
+        "normal": {
+          "correct": 511,
+          "pairs": 255,
+          "duplicate": 1,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 1,
+          "pairs": 0,
+          "duplicate": 511,
+          "stopped": 0
+        },
+        "swap_flips": 510,
+        "full_before_slip": 510,
+        "correct_prefix": 510,
+        "correct_through_slip": 510,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 511,
+            "correct_reach": 511,
+            "paired_reach": 255,
+            "correct_first_touch": 499,
+            "wrong_first_touch": 13,
+            "no_touch": 0,
+            "mean_ticks": 6.931640625,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              384,
+              398,
+              415,
+              432
+            ]
+          },
+          "erased": {
+            "episodes": 512,
+            "goal_selected": 256,
+            "correct_reach": 256,
+            "paired_reach": 0,
+            "correct_first_touch": 256,
+            "wrong_first_touch": 256,
+            "no_touch": 0,
+            "mean_ticks": 7.10546875,
+            "wrong_first_rows": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              12,
+              14,
+              18,
+              19,
+              20,
+              22,
+              24,
+              26,
+              27,
+              28,
+              30,
+              34,
+              37,
+              38
+            ]
+          },
+          "swapped": {
+            "episodes": 512,
+            "goal_selected": 1,
+            "correct_reach": 1,
+            "paired_reach": 0,
+            "correct_first_touch": 13,
+            "wrong_first_touch": 499,
+            "no_touch": 0,
+            "mean_ticks": 6.931640625,
+            "wrong_first_rows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        }
+      },
+      "shift_2px": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          511,
+          511,
+          511
+        ],
+        "strict_entry": 511,
+        "strict_wait": 511,
+        "strict_full": 510,
+        "strict_through_slip": 509,
+        "first_failure_rows": [
+          128,
+          280,
+          384
+        ],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 511,
+        "after_tail_bits": 511,
+        "normal": {
+          "correct": 511,
+          "pairs": 255,
+          "duplicate": 1,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 1,
+          "pairs": 0,
+          "duplicate": 511,
+          "stopped": 0
+        },
+        "swap_flips": 510,
+        "full_before_slip": 510,
+        "correct_prefix": 510,
+        "correct_through_slip": 510,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 511,
+            "correct_reach": 511,
+            "paired_reach": 255,
+            "correct_first_touch": 499,
+            "wrong_first_touch": 13,
+            "no_touch": 0,
+            "mean_ticks": 6.931640625,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              384,
+              398,
+              415,
+              432
+            ]
+          }
+        }
+      },
+      "shift_3p5px": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          511,
+          511,
+          511
+        ],
+        "strict_entry": 511,
+        "strict_wait": 511,
+        "strict_full": 510,
+        "strict_through_slip": 510,
+        "first_failure_rows": [
+          121,
+          377
+        ],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 511,
+        "after_tail_bits": 511,
+        "normal": {
+          "correct": 511,
+          "pairs": 255,
+          "duplicate": 1,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 1,
+          "pairs": 0,
+          "duplicate": 511,
+          "stopped": 0
+        },
+        "swap_flips": 510,
+        "full_before_slip": 510,
+        "correct_prefix": 510,
+        "correct_through_slip": 510,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 511,
+            "correct_reach": 511,
+            "paired_reach": 255,
+            "correct_first_touch": 499,
+            "wrong_first_touch": 13,
+            "no_touch": 0,
+            "mean_ticks": 6.92578125,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              377,
+              398,
+              415,
+              432
+            ]
+          }
+        }
+      }
+    },
+    "79_motion": {
+      "config": {
+        "seed": 79,
+        "aux_weight": 0.25,
+        "steps": 600,
+        "batch_size": 64,
+        "torch": "2.7.0+cpu",
+        "sampled_batches_sha256": "c5b329812c3c59f012f74cf60f7706ac894e21bfcec7d63eed39e036d9a615a9",
+        "initial_sha256": "4f5d4603349965a6692074bd25dcaa005f995ee64907c65aae33c8e0a70c93a1",
+        "parameters": 34728,
+        "vertical_range": 2.65
+      },
+      "sha256": "b0633f8cb9eb8dac9377fad8a87d3606326dea427de3e1d7dbd58169ffd2c5fc",
+      "held_out": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "strict_entry": 512,
+        "strict_wait": 512,
+        "strict_full": 512,
+        "strict_through_slip": 510,
+        "first_failure_rows": [
+          24,
+          230
+        ],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 512,
+        "after_tail_bits": 512,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 512,
+        "correct_prefix": 512,
+        "correct_through_slip": 512,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          },
+          "erased": {
+            "episodes": 512,
+            "goal_selected": 256,
+            "correct_reach": 256,
+            "paired_reach": 0,
+            "correct_first_touch": 256,
+            "wrong_first_touch": 256,
+            "no_touch": 0,
+            "mean_ticks": 7.10546875,
+            "wrong_first_rows": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              12,
+              14,
+              18,
+              19,
+              20,
+              22,
+              24,
+              26,
+              27,
+              28,
+              30,
+              34,
+              37,
+              38
+            ]
+          },
+          "swapped": {
+            "episodes": 512,
+            "goal_selected": 0,
+            "correct_reach": 0,
+            "paired_reach": 0,
+            "correct_first_touch": 12,
+            "wrong_first_touch": 500,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        }
+      },
+      "shift_2px": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "strict_entry": 512,
+        "strict_wait": 512,
+        "strict_full": 512,
+        "strict_through_slip": 510,
+        "first_failure_rows": [
+          24,
+          230
+        ],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 512,
+        "after_tail_bits": 512,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 512,
+        "correct_prefix": 512,
+        "correct_through_slip": 512,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          }
+        }
+      },
+      "shift_3p5px": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "strict_entry": 512,
+        "strict_wait": 512,
+        "strict_full": 512,
+        "strict_through_slip": 510,
+        "first_failure_rows": [
+          296,
+          377
+        ],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 512,
+        "after_tail_bits": 512,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 512,
+        "correct_prefix": 512,
+        "correct_through_slip": 512,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          }
+        }
+      }
+    },
+    "79_plain": {
+      "config": {
+        "seed": 79,
+        "aux_weight": 0.0,
+        "steps": 600,
+        "batch_size": 64,
+        "torch": "2.7.0+cpu",
+        "sampled_batches_sha256": "c5b329812c3c59f012f74cf60f7706ac894e21bfcec7d63eed39e036d9a615a9",
+        "initial_sha256": "4f5d4603349965a6692074bd25dcaa005f995ee64907c65aae33c8e0a70c93a1",
+        "parameters": 34728,
+        "vertical_range": 2.65
+      },
+      "sha256": "5bc2a37725d88524ea13489994c7ea872b2a5b96bd385863456b10f839521ae5",
+      "held_out": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "strict_entry": 512,
+        "strict_wait": 512,
+        "strict_full": 512,
+        "strict_through_slip": 499,
+        "first_failure_rows": [
+          24,
+          44,
+          57,
+          61,
+          85,
+          106,
+          154,
+          156,
+          230,
+          280
+        ],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 512,
+        "after_tail_bits": 512,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 512,
+        "correct_prefix": 512,
+        "correct_through_slip": 512,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          },
+          "erased": {
+            "episodes": 512,
+            "goal_selected": 256,
+            "correct_reach": 256,
+            "paired_reach": 0,
+            "correct_first_touch": 256,
+            "wrong_first_touch": 256,
+            "no_touch": 0,
+            "mean_ticks": 7.10546875,
+            "wrong_first_rows": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              11,
+              12,
+              14,
+              18,
+              19,
+              20,
+              22,
+              24,
+              26,
+              27,
+              28,
+              30,
+              34,
+              37,
+              38
+            ]
+          },
+          "swapped": {
+            "episodes": 512,
+            "goal_selected": 0,
+            "correct_reach": 0,
+            "paired_reach": 0,
+            "correct_first_touch": 12,
+            "wrong_first_touch": 500,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19
+            ]
+          }
+        }
+      },
+      "shift_2px": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "strict_entry": 512,
+        "strict_wait": 512,
+        "strict_full": 512,
+        "strict_through_slip": 499,
+        "first_failure_rows": [
+          24,
+          44,
+          57,
+          61,
+          85,
+          106,
+          154,
+          156,
+          230,
+          280
+        ],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 512,
+        "after_tail_bits": 512,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 512,
+        "correct_prefix": 512,
+        "correct_through_slip": 512,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          }
+        }
+      },
+      "shift_3p5px": {
+        "entry_correct_by_frame": [
+          512,
+          512,
+          512,
+          512,
+          512,
+          512
+        ],
+        "strict_entry": 512,
+        "strict_wait": 512,
+        "strict_full": 512,
+        "strict_through_slip": 504,
+        "first_failure_rows": [
+          1,
+          100,
+          118,
+          121,
+          219,
+          329,
+          428,
+          494
+        ],
+        "n": 512,
+        "pairs": 256,
+        "opening_bits": 512,
+        "after_tail_bits": 512,
+        "normal": {
+          "correct": 512,
+          "pairs": 256,
+          "duplicate": 0,
+          "stopped": 0
+        },
+        "erased": {
+          "correct": 256,
+          "pairs": 0,
+          "duplicate": 256,
+          "stopped": 0
+        },
+        "swapped": {
+          "correct": 0,
+          "pairs": 0,
+          "duplicate": 512,
+          "stopped": 0
+        },
+        "swap_flips": 512,
+        "full_before_slip": 512,
+        "correct_prefix": 512,
+        "correct_through_slip": 512,
+        "false_clear_outside_end": 0,
+        "false_clear_outside_ever": 0,
+        "injected_full_outside_ever": 0,
+        "injected_full_correction": 512,
+        "injected_single_clear": 512,
+        "downstream": {
+          "normal": {
+            "episodes": 512,
+            "goal_selected": 512,
+            "correct_reach": 512,
+            "paired_reach": 256,
+            "correct_first_touch": 500,
+            "wrong_first_touch": 12,
+            "no_touch": 0,
+            "mean_ticks": 6.919921875,
+            "wrong_first_rows": [
+              5,
+              27,
+              155,
+              187,
+              206,
+              213,
+              243,
+              277,
+              354,
+              398,
+              415,
+              432
+            ]
+          }
+        }
+      }
+    }
+  }
+}

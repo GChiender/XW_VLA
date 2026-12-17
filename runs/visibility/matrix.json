@@ -1,0 +1,3538 @@
+{
+  "pairs": 256,
+  "seed": 3347519,
+  "torch": "2.7.0+cpu",
+  "memory_hash": "6742ec37ea8f1877890920e420d468c402564b195bb060447b0b992b3d6fc2ea",
+  "episodes": 512,
+  "experiment": "matrix",
+  "masks": {
+    "clear": {
+      "support": "both",
+      "camera": {
+        "black": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "1": {
+      "support": "both",
+      "camera": {
+        "black": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "2": {
+      "support": "both",
+      "camera": {
+        "black": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 252,
+                "exact_unresolved": 0,
+                "correct": 252,
+                "wrong": 260,
+                "unresolved": 0,
+                "stopped": 260,
+                "requested": 252,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 252,
+                "exact_unresolved": 0,
+                "correct": 252,
+                "wrong": 260,
+                "unresolved": 0,
+                "stopped": 260,
+                "requested": 252,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 252,
+                "exact_unresolved": 0,
+                "correct": 252,
+                "wrong": 260,
+                "unresolved": 0,
+                "stopped": 260,
+                "requested": 252,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "12": {
+      "support": "one",
+      "camera": {
+        "black": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "3": {
+      "support": "both",
+      "camera": {
+        "black": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 208,
+                "exact_unresolved": 0,
+                "correct": 208,
+                "wrong": 304,
+                "unresolved": 0,
+                "stopped": 304,
+                "requested": 208,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 208,
+                "exact_unresolved": 0,
+                "correct": 208,
+                "wrong": 304,
+                "unresolved": 0,
+                "stopped": 304,
+                "requested": 208,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 208,
+                "exact_unresolved": 0,
+                "correct": 208,
+                "wrong": 304,
+                "unresolved": 0,
+                "stopped": 304,
+                "requested": 208,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "13": {
+      "support": "both",
+      "camera": {
+        "black": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 208,
+                "exact_unresolved": 0,
+                "correct": 208,
+                "wrong": 304,
+                "unresolved": 0,
+                "stopped": 304,
+                "requested": 208,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 208,
+                "exact_unresolved": 0,
+                "correct": 208,
+                "wrong": 304,
+                "unresolved": 0,
+                "stopped": 304,
+                "requested": 208,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 208,
+                "exact_unresolved": 0,
+                "correct": 208,
+                "wrong": 304,
+                "unresolved": 0,
+                "stopped": 304,
+                "requested": 208,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "23": {
+      "support": "both",
+      "camera": {
+        "black": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "123": {
+      "support": "one",
+      "camera": {
+        "black": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "4": {
+      "support": "both",
+      "camera": {
+        "black": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "14": {
+      "support": "both",
+      "camera": {
+        "black": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "24": {
+      "support": "both",
+      "camera": {
+        "black": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 0,
+                "requested": 512,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 0,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 252,
+                "exact_unresolved": 0,
+                "correct": 252,
+                "wrong": 260,
+                "unresolved": 0,
+                "stopped": 260,
+                "requested": 252,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 252,
+                "exact_unresolved": 0,
+                "correct": 252,
+                "wrong": 260,
+                "unresolved": 0,
+                "stopped": 260,
+                "requested": 252,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 252,
+                "exact_unresolved": 0,
+                "correct": 252,
+                "wrong": 260,
+                "unresolved": 0,
+                "stopped": 260,
+                "requested": 252,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "124": {
+      "support": "one",
+      "camera": {
+        "black": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "34": {
+      "support": "one",
+      "camera": {
+        "black": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "134": {
+      "support": "one",
+      "camera": {
+        "black": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "234": {
+      "support": "one",
+      "camera": {
+        "black": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "1234": {
+      "support": "none",
+      "camera": {
+        "black": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 512,
+                "correct": 0,
+                "wrong": 0,
+                "unresolved": 512,
+                "stopped": 0,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "object": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        },
+        "hold": {
+          "matched_rgb": 512,
+          "readers": {
+            "adjacent": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "carry": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            },
+            "black": {
+              "slip": {
+                "memory_exact": 0,
+                "exact_unresolved": 0,
+                "correct": 0,
+                "wrong": 512,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              },
+              "no_slip": {
+                "memory_exact": 512,
+                "exact_unresolved": 0,
+                "correct": 512,
+                "wrong": 0,
+                "unresolved": 0,
+                "stopped": 512,
+                "requested": 0,
+                "conflict": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "switch": {
+    "matched_rgb": 512,
+    "readers": {
+      "adjacent": {
+        "memory_exact": 512,
+        "exact_unresolved": 0,
+        "correct": 512,
+        "wrong": 0,
+        "unresolved": 0,
+        "stopped": 512,
+        "requested": 0,
+        "conflict": 0
+      },
+      "carry": {
+        "memory_exact": 0,
+        "exact_unresolved": 0,
+        "correct": 0,
+        "wrong": 512,
+        "unresolved": 0,
+        "stopped": 0,
+        "requested": 512,
+        "conflict": 0
+      },
+      "black": {
+        "memory_exact": 0,
+        "exact_unresolved": 0,
+        "correct": 0,
+        "wrong": 512,
+        "unresolved": 0,
+        "stopped": 0,
+        "requested": 512,
+        "conflict": 0
+      }
+    }
+  },
+  "double_exact": {
+    "adjacent": 512,
+    "carry": 0,
+    "black": 512
+  }
+}

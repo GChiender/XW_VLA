@@ -1,0 +1,154 @@
+{
+  "pairs": 256,
+  "seed": 872113,
+  "torch": "2.7.0+cpu",
+  "memory_hash": "6742ec37ea8f1877890920e420d468c402564b195bb060447b0b992b3d6fc2ea",
+  "policy_hash": "8cb98fe61ee28ffc9ef580a539a79492738087948ab31789518a8bc034bfa566",
+  "episodes": 512,
+  "ordinary": {
+    "binary": {
+      "first": 512,
+      "second": 0,
+      "after_exit": 0,
+      "every_frame": 0,
+      "stationary_changes": 0,
+      "outside_changes": 0,
+      "conflicts": 0,
+      "rejected_updates": 0
+    },
+    "raw": {
+      "first": 512,
+      "second": 512,
+      "after_exit": 512,
+      "every_frame": 512,
+      "stationary_changes": 0,
+      "outside_changes": 0,
+      "conflicts": 0,
+      "rejected_updates": 0
+    },
+    "confirmed": {
+      "first": 512,
+      "second": 512,
+      "after_exit": 512,
+      "every_frame": 512,
+      "stationary_changes": 0,
+      "outside_changes": 0,
+      "conflicts": 0,
+      "rejected_updates": 0
+    }
+  },
+  "shifted": {
+    "binary": {
+      "first": 199,
+      "second": 0,
+      "after_exit": 102,
+      "every_frame": 0,
+      "stationary_changes": 0,
+      "outside_changes": 0,
+      "conflicts": 0,
+      "rejected_updates": 0
+    },
+    "raw": {
+      "first": 168,
+      "second": 168,
+      "after_exit": 93,
+      "every_frame": 82,
+      "stationary_changes": 0,
+      "outside_changes": 0,
+      "conflicts": 68,
+      "rejected_updates": 0
+    },
+    "confirmed": {
+      "first": 151,
+      "second": 151,
+      "after_exit": 88,
+      "every_frame": 88,
+      "stationary_changes": 0,
+      "outside_changes": 0,
+      "conflicts": 17,
+      "rejected_updates": 236
+    }
+  },
+  "aligned": {
+    "binary": {
+      "first": 512,
+      "second": 0,
+      "after_exit": 0,
+      "every_frame": 0,
+      "stationary_changes": 0,
+      "outside_changes": 0,
+      "conflicts": 0,
+      "rejected_updates": 0
+    },
+    "raw": {
+      "first": 512,
+      "second": 512,
+      "after_exit": 512,
+      "every_frame": 512,
+      "stationary_changes": 0,
+      "outside_changes": 0,
+      "conflicts": 12,
+      "rejected_updates": 0
+    },
+    "confirmed": {
+      "first": 512,
+      "second": 512,
+      "after_exit": 512,
+      "every_frame": 512,
+      "stationary_changes": 0,
+      "outside_changes": 0,
+      "conflicts": 0,
+      "rejected_updates": 24
+    }
+  },
+  "hand_view": {
+    "normal": {
+      "active": 512,
+      "ticks": 3533,
+      "held_ticks": 0,
+      "rerouted_ticks": 0,
+      "no_touch": 0,
+      "wrong_touch": 16,
+      "return_commands": 0,
+      "returns_executed": 0,
+      "wrong_item": 16,
+      "wrong_passed": 0,
+      "right_item": 496,
+      "right_refused": 0,
+      "failed": 0,
+      "slipped": 0
+    },
+    "hidden": {
+      "active": 512,
+      "ticks": 3533,
+      "held_ticks": 0,
+      "rerouted_ticks": 0,
+      "no_touch": 0,
+      "wrong_touch": 16,
+      "return_commands": 0,
+      "returns_executed": 0,
+      "wrong_item": 16,
+      "wrong_passed": 0,
+      "right_item": 496,
+      "right_refused": 496,
+      "failed": 0,
+      "slipped": 0
+    },
+    "swapped": {
+      "active": 512,
+      "ticks": 3533,
+      "held_ticks": 0,
+      "rerouted_ticks": 0,
+      "no_touch": 0,
+      "wrong_touch": 16,
+      "return_commands": 0,
+      "returns_executed": 0,
+      "wrong_item": 16,
+      "wrong_passed": 16,
+      "right_item": 496,
+      "right_refused": 496,
+      "failed": 0,
+      "slipped": 0
+    }
+  }
+}
