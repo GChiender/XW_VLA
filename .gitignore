@@ -21,3 +21,4 @@ __pycache__/
 /unit_tests/pi1/evidence/
 /evidence/openarm_summary.json
 /evidence/gpu-status.txt
+/evidence/gpu-retry-*.txt
