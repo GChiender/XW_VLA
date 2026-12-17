@@ -4,6 +4,21 @@
 
 本工程用 PyTorch 从随机初始化训练了 **321,677 个参数**的缩小版。附带的权重只适用于这里的红蓝目标任务。没有取得 π₁ 权重、私有训练数据或 API 轨迹，无法检验与官方模型逐输入一致，也未做真实机器人测试。官方 [OpenPI](https://github.com/Physical-Intelligence/openpi) 目前列出的公开模型到 π₀.₅。
 
+## 最新结果　双机位纠错与公开 OpenArm 示教
+
+先下载 [MULTIVIEW_DEMO.html](MULTIVIEW_DEMO.html) 在浏览器打开。一个文件包含逐帧回放、闭环结果、实录检索和模型诊断。所有图表均可离线使用，原始数据和第三方权重另行获取。
+
+| 问题 | 实验结果 | 复查入口 |
+| --- | --- | --- |
+| 第二个机位能否补回滑落的物体 | 最初两批仅侧面可见时，正面单路恢复 0/1024，两路合并恢复 1024/1024。后续试验仍有视觉漏判。两路全遮挡仍无法恢复 | [合成闭环与反例](MULTIVIEW.md) |
+| 同一画面让三个模型投票有用吗 | 新的 2048 条任务中，真实滑落多恢复 1 条，侧路虚报也多误扣 1 条。投票保留为对照 | [单模型与多数票](runs/multiview/gates.json) |
+| 公开 OpenArm 示教能否用于动作预测 | 单臂 250 条、双臂 50 条。双臂后 40 条的 315 次查询上，半秒动作归一化绝对误差为状态加图像检索 8.22%、完整 SmolVLA 6.27% | [数据划分和逐项对照](OPENARM_REPLAY.md) |
+| 能否从缓存重算动作 | 读取公开 SmolVLA 的 16 层键值，调用原速度场重写积分。80 个观测的整块动作最大差约 0.00001121。直接复用前一秒的缓存，40 条示教各自的平均误差都变大 | [REA 核查、积分与闭环](CACHE.md) |
+
+这些观测来自两套实验。闭环使用二维合成场景。真实示教只做 CPU 离线预测，误差不能当作真机成功率。公开 SmolVLA 用于检验可观察的生成机制，和本地 π₁ 缩小原型分别计分。没有使用私有 π₁ 参数或控制真实机械臂。
+
+[近三年论文和开源项目](RESEARCH.md) · [测试与复核记录](unit_tests/pi1/multiview.md) · [逐项复现摘要](evidence/multiview_replay.txt)
+
 ## 数量、误装取回与执行前核验
 
 [交互回放](QUANTITY_DEMO.html) · [数量与纠错实验](QUANTITY.md) · [部分遮挡](VISIBILITY.md) · [画面边缘定位](EDGE.md) · [OpenArm 数据要求与 4090](OPENARM.md) · [近三年检索与调整依据](RESEARCH.md)
@@ -33,10 +48,11 @@ git clone https://github.com/GChiender/XW_VLA.git
 cd XW_VLA
 python3.11 -m venv .venv
 source .venv/bin/activate
+python -m pip install --index-url https://download.pytorch.org/whl/cpu "torch==2.7.0+cpu"
 python -m pip install -r requirements.txt
 ```
 
-本机已有 Python 3.11 和 PyTorch 2.7 CPU 环境。其他机器可在独立环境安装 `requirements.txt`，将下方 `$PY` 换成该环境的 Python。训练、推理和测试不需要网络、REA 或机器人。
+基础环境为 Python 3.11、PyTorch 2.7 CPU 和 NumPy。另建环境时可安装 `requirements.txt`，将下方 `$PY` 换成该环境的 Python。安装后，小模型推理、单测和合成重放均可断网运行。只有从源视频和第三方权重计算预测时才需要[额外依赖与输入文件](OPENARM_REPLAY.md)。
 
 ```bash
 PY=python
@@ -97,7 +113,7 @@ REA 检查了公开 Qwen3-8B 的 5 个 safetensors 文件头和 π₀.₅ 的 Or
 
 固定噪声反转指令，输出相对原目标的均方误差为 0.23054，相对新目标为 0.01250。开启未来视频生成，动作最大绝对差为 2.38×10⁻⁷。两帧预测的像素均方误差为 0.00503，直接复制当前帧为 0.00579。没有做去掉视频损失后重新训练的对照，不能据此断言视频训练提升了动作成功率。
 
-[测试代码](tests/test_policy.py) 和[回归记录](unit_tests/pi1/README.md)覆盖梯度隔离、未来信息遮蔽、缓存、分布投影、保存重载和场景独立性。CUDA 初始化失败，所有结果在 CPU 取得。未验证真实视频、自然语言、多机器人迁移、机械臂动力学或硬件时延。
+[测试代码](tests/test_policy.py) 和[回归记录](unit_tests/pi1/README.md)覆盖梯度隔离、未来信息遮蔽、缓存、分布投影、保存重载和场景独立性。本地原型的训练与控制评估均在 CPU 上完成，未验证该原型的实机控制、自然语言、多机器人迁移、机械臂动力学或硬件时延。
 
 ## 换成自己的数据
 

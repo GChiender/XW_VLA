@@ -18,3 +18,6 @@ __pycache__/
 /cache/
 /datasets/
 /checkpoints/
+/unit_tests/pi1/evidence/
+/evidence/openarm_summary.json
+/evidence/gpu-status.txt

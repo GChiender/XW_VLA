@@ -55,7 +55,7 @@ def probes(model, n, q):
 
 
 @torch.no_grad()
-def rollout(model, n, q, max_ticks=32, first=None, blank=False):
+def rollout(model, n, q, max_ticks=32, first=None, blank=False, *, include_outcomes=False):
     """Replan from observation, apply one action, update the environment, repeat.
 
     Simulation clock: 8 action requests per second. The simulator feeds back a
@@ -106,13 +106,16 @@ def rollout(model, n, q, max_ticks=32, first=None, blank=False):
             )
         if (completed == 2).all():
             break
-    return {
+    summary = {
         "successes": int((completed == 2).sum()),
         "episodes": n,
         "success_rate": (completed == 2).float().mean().item(),
         "mean_progress": (completed.float() / 2).mean().item(),
         "mean_ticks_including_failures": elapsed.float().mean().item(),
-    }, dict(goal=goal[0].item(), targets=objects[0].tolist(), start=start[0].tolist(), trace=trace)
+    }
+    if include_outcomes:
+        summary["failures"] = torch.where(completed != 2)[0].tolist()
+    return summary, dict(goal=goal[0].item(), targets=objects[0].tolist(), start=start[0].tolist(), trace=trace)
 
 
 def main():

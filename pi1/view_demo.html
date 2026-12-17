@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eff3ef">
+<meta name="description" content="用两路实际生成的像素检查同一次滑落的计数，切换闭环结果与公开 OpenArm 示教的离线误差。">
+<title>π₁ 原理重建 · 双机位回放</title>
+<style>
+:root{--ink:#122e32;--muted:#4e6568;--line:#cedbd6;--accent:#025d51;--pale:#ddf3e9;--paper:#fff;--ground:#eff3ef;--red:#a13721;--blue:#1759b6}
+*{box-sizing:border-box} [hidden]{display:none!important}
+body{margin:0;color:var(--ink);background:var(--ground);font:16px/1.55 system-ui,"Noto Sans CJK SC","Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+button,select,input{font:inherit;accent-color:var(--accent);color:var(--ink)}
+button,select{cursor:pointer;border:1px solid var(--line);border-radius:7px;background:white;min-height:44px;padding:8px 14px;transition:background .14s,border-color .14s,color .14s}
+button:hover,select:hover{background:#e3efe9;border-color:#7a9b95}
+button:active{box-shadow:inset 0 0 0 2px #77b29c}
+button[aria-pressed=true],button.primary{background:var(--accent);border-color:var(--accent);color:white}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #d68026;outline-offset:3px}
+a{color:var(--accent);text-underline-offset:4px}
+.wrap{max-width:1216px;margin:auto;padding:0 clamp(16px,4.2vw,58px)}
+.skip{position:absolute;top:-80px;left:14px;padding:8px;background:white;z-index:9}
+.skip:focus{top:16px}
+header,footer,.row,.framehead,.toolbar,.numbers,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:18px 0;border-bottom:1px solid var(--line)}
+nav{gap:5px}
+nav button{border-color:transparent;background:transparent;font-weight:550}
+.identity{display:flex;align-items:center;gap:14px;font-weight:630}
+.mark{font:italic bold 34px/1.1 Georgia,serif;color:var(--accent)}
+h1,h2,p,figure,dl,dd{margin:0}
+h1{font-size:clamp(26px,3vw,38px);line-height:1.25;letter-spacing:-.04em}
+h2{font-size:20px;line-height:1.4}
+.lead{padding:27px 0 21px}
+.lead p{margin-top:9px;max-width:780px;color:var(--muted)}
+.lead small,.label,footer,.note,label,.framehead,.reading,.metric,.hint{font-size:14px;color:var(--muted)}
+.lead small{display:block;margin-bottom:6px}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.toolbar{align-items:flex-end;padding:15px 18px;margin-bottom:14px;gap:16px}
+.toolbar label{font-weight:600;flex:1}
+select{display:block;width:100%;min-width:0;margin-top:5px;font-size:16px;font-weight:500}
+.grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(267px,1fr);gap:15px;align-items:start}
+.viewer{overflow:hidden}
+.cameras{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#3a4f4f}
+.camera{background:#182c30;color:#fff;padding:15px}
+.framehead{color:#d2e5e2;min-height:30px;font-size:13px;gap:7px}
+.framehead b{font-size:17px;color:#fff}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:8px}
+.shot{display:flex;flex-direction:column;gap:6px;font-size:13px;color:#d2e5e2}
+canvas{width:100%;display:block;image-rendering:pixelated;aspect-ratio:1;background:#090909;border:1px solid #3a4f4f}
+.shot:last-child canvas{border-color:#97cabb}
+.shot.late canvas{border:2px dashed #ffba7b}
+.shot.late span{color:#ffd4a8}
+.playback{padding:18px}
+.controls{display:grid;grid-template-columns:85px 1fr;gap:14px;align-items:center}
+#scrub{width:100%;height:44px;cursor:pointer;margin:0}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:10px 0}
+.steps button{padding:6px;line-height:1.4}
+.steps small{display:block;font-size:13px}
+.note{line-height:1.65}
+.receipt,.paper{padding:21px}
+.receipt h2{margin:4px 0 11px}
+.numbers{border-block:1px solid var(--line);padding:10px 0;display:grid;grid-template-columns:1fr 1fr}
+.numbers b{display:block;font-size:38px;color:var(--blue);line-height:1.25}
+.numbers div+div{border-left:1px solid var(--line);padding-left:18px}
+.numbers div+div b{color:var(--ink)}
+dl div{display:flex;justify-content:space-between;gap:10px;font-size:15px;padding:8px 0;border-bottom:1px solid #e6ece9}
+dt{color:var(--muted)}dd{text-align:right;font-weight:600}
+.feedback{background:var(--pale);color:var(--accent);padding:10px 13px;border-radius:7px;font-weight:650;margin:13px 0 9px}
+.feedback.bad{color:var(--red);background:#fff0e5}
+.compare{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}
+.compare button{font-size:14px}
+table{border-collapse:collapse;width:100%;text-align:right}
+th,td{padding:13px 12px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+th{color:var(--muted);font-size:14px;font-weight:550}
+#loopsTable td:last-child,#gateTable td:nth-child(2){color:var(--accent);font-weight:680}
+.paper+.paper{margin-top:14px}
+.paper .note,.paper h2+p{margin-top:10px}
+.which{display:block;max-width:360px;margin-top:12px}.paper ul{margin:12px 0 0;padding-left:21px}
+.paper li+li{margin-top:10px}
+.bars{display:grid;gap:15px;margin:20px 0}
+.bar{display:grid;grid-template-columns:minmax(9rem,1fr) minmax(60px,2.1fr) 70px;align-items:center;gap:17px}
+.track{height:14px;background:#e8eeeb;border-radius:2px;overflow:hidden}
+.fill{height:100%;background:#688987;min-width:0}
+.feature .fill{background:var(--accent)}
+.bar b{text-align:right;font-weight:620}
+.feature{color:var(--accent);font-weight:600}
+footer{margin:24px 0 20px;padding-top:15px;border-top:1px solid var(--line);justify-content:flex-start}
+footer span{margin-right:auto}footer a{display:inline-flex;align-items:center;min-height:44px}
+.toolbar label{min-width:0}
+@media(max-width:950px){.grid{grid-template-columns:1fr}.receipt dl{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}.camera{padding:14px}.receipt h2{font-size:20px}}
+@media(max-width:675px){.toolbar{display:grid;grid-template-columns:minmax(0,1fr);gap:9px;padding:12px}.toolbar select{padding:7px}.lead{padding:20px 0 15px}nav{display:grid;grid-template-columns:1fr 1fr;gap:4px;width:100%}nav button{font-size:14px;padding:7px 3px}header{gap:12px;padding:13px 0}.cameras{grid-template-columns:1fr 1fr}.pair{grid-template-columns:1fr}.camera{padding:9px}.framehead{display:grid;gap:0;min-height:49px}.framehead b{font-size:16px}.steps{gap:4px}.steps button{font-size:15px;padding:6px 2px}.controls{grid-template-columns:76px 1fr}.playback,.receipt,.paper{padding:14px}.receipt dl{display:block}.bar{font-size:14px;grid-template-columns:112px 1fr 59px;gap:7px}td,th{padding:11px 3px;font-size:13px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:8px}.compare button{padding:7px 5px}.note{font-size:13px}footer{gap:11px}footer span{flex-basis:100%}}
+@media(max-width:370px){.wrap{padding:0 11px}.camera{padding:7px}td,th{font-size:12px;overflow-wrap:anywhere}.steps small{font-size:12px}.bar{grid-template-columns:100px 1fr 55px;font-size:13px}.toolbar select{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#lab">跳至实验</a>
+<div class="wrap">
+<header>
+<div class="identity"><span class="mark">π₁</span> 多视角观测实验</div>
+<nav aria-label="实验选择">
+<button data-panel="views" aria-pressed="true">逐帧回放</button>
+<button data-panel="loops" aria-pressed="false">闭环结果</button>
+<button data-panel="recordings" aria-pressed="false">OpenArm 实录</button>
+<button data-panel="diagnosis" aria-pressed="false">模型诊断</button>
+</nav>
+</header>
+<main id="lab" tabindex="-1">
+<section id="views">
+<div class="lead"><small>二维合成 · 冻结视觉模型</small>
+<h1>一件物品滑出，库存扣几次？</h1>
+<p>箱内先放两件蓝色物品。切换视角和记账规则，比较越过灰色箱沿前后的两帧。仿真真值只用于评分。</p></div>
+<div class="toolbar box">
+<label>相机条件<select id="scenario"></select></label>
+<label>记账规则<select id="rule">
+<option value="fuse">两路合并 · 一路看清即可</option>
+<option value="front">只看正面</option><option value="side">只看侧面</option>
+<option value="add">两路直接相加</option>
+<option value="agree">两路都同意才扣减</option>
+<option value="decision">合并 · 等到下一次决策</option>
+<option value="guard">等到决策 · 缺包且无证据就暂停</option>
+</select></label>
+</div>
+<div class="grid">
+<div class="box viewer">
+<div class="cameras" id="cameras"></div>
+<div class="playback">
+<div class="controls"><button id="play" class="primary">播放</button><input id="scrub" aria-label="回放采集帧" type="range" min="0" max="5" step="1" value="3"></div>
+<div id="steps" class="steps" aria-label="逐帧选择"></div>
+<p class="note" id="timeHint"></p>
+</div>
+</div>
+<aside class="box receipt" aria-live="polite">
+<span class="label" id="tick"></span>
+<h2 id="event"></h2>
+<div class="numbers">
+<div><span class="label">估计蓝件</span><b id="estimate"></b></div>
+<div><span class="label">实际蓝件</span><b id="actual"></b></div>
+</div>
+<dl><div><dt>正面判断</dt><dd id="frontVote"></dd></div><div><dt>侧面判断</dt><dd id="sideVote"></dd></div><div><dt>蓝件变化</dt><dd id="update"></dd></div></dl>
+<div id="verdict" class="feedback"></div>
+<p class="note" id="reason"></p>
+</aside>
+</div>
+<div class="compare" aria-label="关键对照">
+<button id="toggleTruth">切换为侧面虚报</button>
+<button id="twice">比较重复扣减</button>
+<button id="timing">比较迟到画面</button>
+<button id="reset">恢复初始示例</button>
+</div>
+</section>
+<section id="loops" hidden>
+<div class="lead"><small>二维合成 · 滑落与误补</small>
+<h1>多一个机位有用吗？</h1>
+<p>目标为红蓝各一件。与上方两件同色的计数示例分开，完整任务还要实际选色、首次触碰、补件并停止。</p></div>
+<div class="box paper">
+<h2>首轮每组 1,024 条</h2>
+<table><thead><tr><th>出口条件</th><th>发生滑落</th><th>只看正面</th><th>两路合并</th></tr></thead><tbody id="loopsTable"></tbody></table>
+<p class="note" id="seeds"></p>
+</div>
+<div class="box paper">
+<h2>四批新场景的投票对照</h2>
+<p class="note">在同一机位上用三个冻结分类器表决，再合并机位。两种方法从相同场景和图像开始，后续动作按各自判断执行。选择「侧面虚报」查看代价。</p>
+<label class="which">测试条件<select id="gateCase">
+<option value="slip/front_hidden">仅侧面看见滑落</option><option value="ordinary/false_side">侧面虚报，实际没掉</option>
+<option value="slip/hidden">两路都看不到滑落</option><option value="ordinary/clear">常规装箱</option>
+<option value="miss_return/clear">首次取回受阻</option>
+</select></label>
+<div aria-live="polite">
+<table><thead><tr><th>方法</th><th>完成</th><th>暂停</th><th>漏扣</th><th>误扣</th></tr></thead><tbody id="gateTable"></tbody></table>
+<p class="note" id="gateStory"></p></div>
+</div>
+<div class="box paper">
+<h2>仍会出错的情形</h2>
+<ul><li>物体被两路同时挡住，画面仍有正常箱沿。模型可能漏扣并错误结束。</li>
+<li>只有侧面显示滑落时，侧面虚报与正面完全遮挡可以得到逐像素相同的输入。接受单路会误补，强制两路同意又会漏掉真实机会。</li>
+<li>完成取回还需要有时间补件。种子 17506123 的第 459 行在第三次尝试才取回蓝件。库存记对了，红件仍然缺少。</li></ul></div>
+</section>
+<section id="recordings" hidden>
+<div class="lead"><small>公开实机示教 · 冻结视觉编码 · 离线检索</small>
+<h1>画面能否帮助预估半秒后的动作？</h1>
+<p>在前 60% 的示教中找最相似的观测，读取对应的半秒后动作，与剩余示教中实际记录的动作比较。误差越小越好。</p></div>
+<div class="box toolbar">
+<label>任务<select id="dataset"><option value="block">单臂搬运红块</option><option value="handover">双臂交接罐子</option></select></label>
+<label>评估时段<select id="scope"><option value="full">全段 · 当前观测</option><option value="late">第 5 秒起 · 与历史观测对照</option></select></label>
+</div>
+<div class="box paper">
+<h2 id="realHead"></h2><p id="realCounts" class="note"></p>
+<div class="bars" id="bars"></div>
+<p class="note" id="cameraNames"></p>
+<p class="note">误差为每轴绝对误差除以参考示教中该轴的动作极差，再按关节和示教等权平均。低清使用 16 × 16，高分辨率使用 224 × 224。两种 DINOv2 输入都保留完整视野。检索误差不能换算成实机成功率。</p>
+</div>
+</section>
+<section id="diagnosis" hidden>
+<div class="lead"><small>双臂交接 · 公开 SmolVLA · CPU 推理</small>
+<h1>模型用上了哪些输入？</h1>
+<p>固定观测时刻与噪声，逐项改变输入。用半秒后记录的指令作比较。动作误差越低越好，输出变化只表示模型对干预有多敏感。</p></div>
+<div class="box toolbar">
+<label>比较内容<select id="analysis">
+<option value="inputs">输入缺失与完整模型</option>
+<option value="controls">同一批查询的检索对照</option>
+<option value="change">遮蔽后动作改变多少</option>
+<option value="cacheError">缓存与积分步数 · 动作误差</option>
+<option value="cacheChange">缓存与积分步数 · 输出变化</option>
+</select></label>
+<label>统计范围<select id="subset"></select></label>
+</div>
+<div class="box paper" aria-live="polite">
+<h2 id="diagnosisHead"></h2>
+<p class="note" id="diagnosisCount"></p>
+<div class="bars" id="diagnosisBars"></div>
+<p class="note" id="diagnosisBody"></p>
+</div>
+<div class="box paper">
+<h2>怎样读这些数字</h2>
+<ul>
+<li>使用同一任务的 50 条公开示教。训练配置对应前 10 条，评估用后 40 条。检索对照也只查前 10 条。与「OpenArm 实录」页的小样本划分不同。</li>
+<li>左右夹爪各按本身的参考动作范围计分。切换窗口只表示记录的命令跨过中点，不验证是否握牢物体。</li>
+<li>缓存含当时的图像、指令和状态。替换实验将某组层换成一秒前的内容，其余层保持当前值。误差变化不足以确定某层的独立功能。</li>
+</ul>
+</div>
+</section>
+</main>
+<footer><span>离线记录 · 无设备连接</span><a href="MULTIVIEW.md">合成实验</a><a href="OPENARM_REPLAY.md">实录方法</a><a href="CACHE.md">缓存复算</a><a href="RESEARCH.md">研究来源</a></footer>
+</div>
+<script type="application/json" id="payload">__LAB_DATA__</script>
+<script>
+"use strict";
+const report=JSON.parse(document.querySelector("#payload").textContent);
+const $=id=>document.getElementById(id);
+const nf=new Intl.NumberFormat("zh-CN");
+const fmt=n=>nf.format(n);
+const pc=n=>(n*100).toFixed(2)+"%";
+let step=3, timer=null;
+function stop(){clearInterval(timer);timer=null;$("play").textContent="播放"}
+function pick(scene,rule,frame=3){
+  stop();$("scenario").value=scene;$("rule").value=rule;step=frame;paint();
+}
+function labelVote(x,colour){
+  if(!x)return "未检出越沿";
+  return (colour==="blue"?"蓝件":"红件")+(x<0?"出箱":"入箱");
+}
+function draw(slot,frames,bytes,t,visible,arrival){
+  const shot=frames.children[slot];
+  const colors=new Uint8ClampedArray(16*16*4);
+  for(let i=0;i<256;i++){
+    for(let c=0;c<3;c++)colors[i*4+c]=bytes.charCodeAt((t*256+i)*3+c);
+    colors[i*4+3]=255;
+  }
+  const canvas=shot.querySelector("canvas");
+  canvas.getContext("2d").putImageData(new ImageData(colors,16,16),0,0);
+  canvas.setAttribute("aria-label","第 "+t+" 帧"+(visible?"":"，未进入判断"));
+  shot.classList.toggle("late",!visible);
+  shot.querySelector("span").textContent="帧 "+t+(arrival>t?" · "+(visible?("时刻 "+arrival+" 收到"):"已超时"):"");
+}
+function paint(){
+  const id=$("scenario").value, method=$("rule").value;
+  const story=report.cases[id], s=story.rules[method];
+  const now=story.fall && step>=3 ? 1 : 2;
+  const prev=Math.max(step-1,0);
+  const waiting=["decision","guard"].includes(method);
+  const stopAt=waiting?11:step+2;
+  const bad=now!==s.count[step], blocked=s.pause[step];
+  $("scrub").value=step;
+  $("tick").textContent="采集帧 "+step+" / 5 · 截止时刻 "+stopAt;
+  $("event").textContent=step<3?"尚未越过箱沿":story.fall?"实际滑出 1 件":"实际未滑落";
+  $("estimate").textContent=s.count[step]+" 件";$("actual").textContent=now+" 件";
+  ["frontVote","sideVote"].forEach((target,c)=>{
+    const ignore=method===(c===0?"side":"front");
+    const available=s.on_time[step][c] && s.on_time[prev][c];
+    const value=ignore?"未采用":!available?"超时":step===0?"起始帧":labelVote(s.votes[step][c],s.colours[step][c]);
+    $(target).textContent=value;
+    const node=$("cameras").children[c];
+    node.querySelector(".status").textContent=value;
+    const pixels=atob(story.rgb[c]);
+    [prev,step].forEach((t,n)=>draw(n,node.querySelector(".pair"),pixels,t,s.on_time[t][c],story.arrival[t][c]));
+  });
+  const change=s.delta[step];
+  $("update").textContent=change===0?"不变":(change>0?"增加 ":"扣减 ")+Math.abs(change)+" 件";
+  $("verdict").classList.toggle("bad",bad||blocked);
+  $("verdict").textContent=blocked?"暂停，等待核实":bad?(s.count[step]>now?"漏扣，库存偏多":"误扣，库存偏少"):"账面与实际一致";
+  const notes={
+    front_hidden:"正面只拍到箱沿，侧面记录了同一蓝件的连续移动。",
+    false_side:"实际没有滑落。两路画面与「仅侧面可见」逐像素相同。缺少独立证据时，单路判断会被误导。",
+    clear:"两路拍到同一次越沿。直接相加会把余量扣到零，负库存检查也不会报警。",
+    split:"单个机位都没有拍全越沿的两端，无法确认前后是同一件。",
+    hidden:"两路都有箱沿，物品完全不可见。这些像素也可能来自一个静止场景。",
+    copy_hidden:"复制同一来源保留了盲区。两路都没有越沿证据。",
+    copy_clear:"复制画面不能提供新的独立证据。",
+    front_turn:"正面显示折返，侧面显示越沿，两个来源互相矛盾。",
+    wrong_colour:"两路检出了不同颜色的物品。初始红件为零，单独扣红件也会引发库存冲突。",
+    skew:"侧面晚了一帧，时间戳却显示为当前帧。两路位置不一致。",
+    blackout:"两路都失去了可辨认的箱沿。",
+    retreat:"物品靠近箱口后原路返回，库存应保持不变。",
+    side_hidden:"侧面只拍到箱沿，正面看见了完整越沿。",
+    ordinary:"两路都只有静止的箱沿。"
+  };
+  $("reason").textContent=notes[id]||"侧面第 3 帧在时刻 "+story.arrival[3][1]+" 到达。超过规则截止时刻的画面只供复核。";
+  $("timeHint").textContent=(step===0?"起始帧并排复示。":"左为上一帧，右为当前帧。窄屏按上下排列。")+
+    (waiting?"按采集顺序复盘决策时刻 11 已收到的帧。":"每帧最多等 2 个时刻。虚线框表示超时。");
+  Array.from($("steps").children).forEach((b,i)=>{
+    b.setAttribute("aria-pressed",i===step);
+    b.querySelector("small").textContent=s.pause[i]?"暂停":s.delta[i]===0?"不变":s.delta[i]+" 件";
+  });
+  $("toggleTruth").textContent=id==="false_side"?"切回真实滑落":"切换为侧面虚报";
+  $("twice").textContent=id==="clear" && method==="add"?"改为合并记账":"比较重复扣减";
+  $("timing").textContent=id==="delay8"&&method==="decision"?"改为只等 2 帧":"比较迟到画面";
+}
+for(const [key,value] of Object.entries(report.cases))$("scenario").add(new Option(value.title,key));
+for(const text of ["正面","侧面"]){
+  const pane=document.createElement("div");pane.className="camera";
+  pane.innerHTML='<div class="framehead"><b>'+text+'</b><span class="status"></span></div><div class="pair">'+
+    '<div class="shot"><span></span><canvas width="16" height="16"></canvas></div>'.repeat(2)+'</div>';
+  $("cameras").append(pane);
+}
+for(let i=0;i<=5;i++){
+  const b=document.createElement("button");b.innerHTML=i+"<small></small>";b.setAttribute("aria-label","查看第 "+i+" 帧");
+  b.onclick=()=>{stop();step=i;paint()};$("steps").append(b);
+}
+$("scenario").onchange=$("rule").onchange=()=>{stop();paint()};
+$("scrub").oninput=e=>{stop();step=Number(e.target.value);paint()};
+$("play").onclick=()=>{
+  if(timer){stop();return}
+  if(step===5)step=0;
+  $("play").textContent="暂停";paint();
+  timer=setInterval(()=>{step++;paint();if(step===5)stop()},800);
+};
+$("toggleTruth").onclick=()=>pick($("scenario").value==="false_side"?"front_hidden":"false_side",$("rule").value);
+$("twice").onclick=()=>pick("clear",$("scenario").value==="clear"&&$("rule").value==="add"?"fuse":"add");
+$("timing").onclick=()=>pick("delay8",$("scenario").value==="delay8"&&$("rule").value==="decision"?"fuse":"decision");
+$("reset").onclick=()=>pick("front_hidden","fuse");
+document.addEventListener("visibilitychange",()=>{if(document.hidden)stop()});
+for(const b of document.querySelectorAll("[data-panel]")){
+  b.onclick=()=>{
+    stop();
+    for(const btn of document.querySelectorAll("[data-panel]")){
+      $(btn.dataset.panel).hidden=btn!==b;
+      btn.setAttribute("aria-pressed",btn===b);
+    }
+  };
+}
+for(const [key,name] of Object.entries({clear:"两路清晰",front_hidden:"正面遮挡",side_hidden:"侧面遮挡",mixed:"分行交替遮挡",hidden:"两路遮挡",copy_hidden:"复制被挡画面"})){
+  const s=report.loops[key],row=$("loopsTable").insertRow();
+  for(const text of [name,fmt(s.departures),fmt(s.front),fmt(s.fuse)])row.insertCell().textContent=text;
+}
+$("seeds").textContent="种子 "+report.seeds.join("、")+"。同一批场景只改变出口观测。每次任务最多尝试 3 次，每次最多 24 步。";
+function gates(){
+  const condition=$("gateCase").value, group=report.voting[condition], table=$("gateTable");
+  table.replaceChildren();
+  for(const [key, label] of [["single","单模型"],["vote","三票"]]){
+    const row=table.insertRow(), scores=group[key];
+    for(const t of [label,fmt(scores.success),fmt(scores.unresolved),fmt(scores.missed),fmt(scores.phantom)])row.insertCell().textContent=t;
+  }
+  const meaning={
+    "slip/front_hidden":"画面里有越沿运动。多数表决纠正了一次漏判，恢复了这条任务。",
+    "ordinary/false_side":"与仅侧面可见滑落的首个出口窗口相同。原有的一次暂停变成误扣，两种方法都没完成任务。",
+    "slip/hidden":"箱沿可见，物体全程不可见。对同一幅空图投票无法补出缺失的证据。",
+    "ordinary/clear":"没有发生滑落。两种方法都装足了目标数量并正常结束。",
+    "miss_return/clear":"三次尝试的上限保持不变。两种方法都在相同的三条任务里没能完成。"
+  };
+  $("gateStory").textContent="每种方法 "+fmt(group.single.episodes)+" 条。"+meaning[condition];
+}
+$("gateCase").onchange=gates;
+gates();
+function plot(){
+  const key=$("dataset").value,phase=$("scope").value,r=report.datasets[key],q=r[phase];
+  const labels=key==="block"?["腰部","右腕","胸部"]:["机身","左腕","右腕"];
+  const bars=[
+    ["只看时间",q.local.clock],["保持当前状态",q.local.hold_state],["关节状态检索",q.local.state],
+    ["原型 · 三路低清",q.local.all],["DINOv2 · 三路低清",q.tiny.all],
+    ...r.cameras.map((camera,i)=>["DINOv2 · "+labels[i],q.large[camera]]),
+    ["DINOv2 · 三路",q.large.all,true],["三路加关节状态",q.large.state_and_all,true]
+  ];
+  if(phase==="late")bars.push(["三路 · 当前和过去 5 秒",q.large.history],["三路 · 旧图晚 1 秒",q.large.stale]);
+  $("realHead").textContent=r.episodes+" 条示教 · "+fmt(r.frames)+" 个时刻 · "+r.fps+" Hz";
+  $("realCounts").textContent="参考窗口 "+fmt(q.reference_windows)+" 个，留出 "+q.test_episodes+" 条示教，共 "+fmt(q.queries)+" 次查询。色条越短，归一化误差越小。";
+  $("cameraNames").textContent="原始机位顺序为 "+labels.join("、")+"。未标低清的 DINOv2 各项使用 224 × 224 输入。";
+  const scale=drawBars("bars",bars);
+  $("realCounts").textContent+=" 色条从 0 到 "+scale+"。";
+}
+function drawBars(id,rows){
+  const target=$(id);
+  const top=Math.max(.25,Math.ceil(Math.max(...rows.map(r=>r[1]))*10)/10);
+  target.replaceChildren();
+  for(const [name,n,emphasis] of rows){
+    const line=document.createElement("div");line.className="bar"+(emphasis?" feature":"");
+    line.innerHTML="<span></span><div class='track' aria-hidden='true'><div class='fill'></div></div><b></b>";
+    line.querySelector("span").textContent=name;
+    line.querySelector("b").textContent=pc(n);
+    line.querySelector(".fill").style.width=(n/top*100)+"%";
+    target.append(line);
+  }
+  return pc(top);
+}
+const diag=report.diagnostics, agg=diag.views;
+const modelLabels={
+  normal:"完整输入",no_body:"屏蔽机身相机",no_left:"屏蔽左腕",no_right:"屏蔽右腕",
+  no_images:"屏蔽全部图像",mean_state:"关节用参考均值",empty_prompt:"清空指令"
+};
+const controlLabels={
+  normal:"完整输入",clock:"只看时间",hold_state:"保持当前状态",state:"关节检索",images:"三路图像检索",
+  state_images:"关节与图像",state_motion_pool:"关节 · 限参考池",state_motion:"关节加变化量",
+  state_images_motion_pool:"关节与图像 · 限参考池",state_images_motion:"关节、图像与变化量"
+};
+const cacheLabels={
+  fresh:"当前缓存 · 10 步",previous:"全部换成上一秒",band_0:"替换第 1–4 层",band_1:"替换第 5–8 层",
+  band_2:"替换第 9–12 层",band_3:"替换第 13–16 层",noise:"仅改变初始噪声",
+  steps_5:"当前缓存 · 5 步",steps_2:"当前缓存 · 2 步",steps_1:"当前缓存 · 1 步"
+};
+function fillSubsets(){
+  const mode=$("analysis").value, menu=$("subset");
+  menu.replaceChildren();
+  function add(value,title){menu.add(new Option(title,value))}
+  if(mode.startsWith("cache")){
+    for(const [k,t] of Object.entries({mean:"两个时刻合计",t3:"只看第 3 秒",t5:"只看第 5 秒",first_20:"前 20 条留出示教",last_20:"后 20 条留出示教"}))add(k,t);
+  }else{
+    add("mean","全部 16 个通道");
+    if(mode!=="change"){
+      for(const [k,t] of Object.entries({arm:"只看 14 个关节",grippers:"只看两个夹爪",right:"只看右夹爪",left:"只看左夹爪",switch:"夹爪命令切换窗口",steady:"夹爪命令无切换窗口"}))add(k,t);
+      for(const t of Object.keys(agg.time))add("t"+t,"采样时刻 · 第 "+t+" 秒");
+      diag.counts.forEach((n,i)=>add("e"+i,"示教 "+(10+i)+" · "+n+" 次查询"));
+    }
+  }
+  menu.disabled=menu.options.length===1;
+  diagnose();
+}
+function diagnose(){
+  const mode=$("analysis").value, key=$("subset").value;
+  const cache=mode.startsWith("cache"), sensitivity=mode==="change"||mode==="cacheChange";
+  const labels=cache?cacheLabels:mode==="controls"?controlLabels:modelLabels;
+  let episodes=diag.counts.length,queries=diag.queries,get,caption;
+  if(cache){
+    const group=key.startsWith("t")?diag.cache.by_time[key.slice(1)]:diag.cache[key];
+    if(key.endsWith("_20"))episodes=20;
+    queries=key==="mean"?diag.cache_rows:diag.cache_rows/2;
+    get=k=>group[k][sensitivity?"change":"error"];
+    caption="每条示教取第 3、5 秒。用冻结专家和提取的键值重算动作，整段最大绝对差为 "+diag.cache.max_reconstruction_error.toExponential(2)+"。缓存替换行采用 10 步积分。";
+  }else if(mode==="change"){
+    get=k=>diag.changes[k];caption="与完整输入的输出逐轴相减，取绝对值后按参考范围归一。完整输入与自身之差为零。";
+  }else{
+    if(key==="mean")get=k=>agg.mean[k];
+    else if(key.startsWith("e")){
+      const i=Number(key.slice(1));episodes=1;queries=diag.counts[i];get=k=>agg.by_episode[k][i];
+    }else if(key==="switch"||key==="steady"||key.startsWith("t")){
+      const group=key.startsWith("t")?agg.time[key.slice(1)]:agg[key];
+      episodes=group.episodes;queries=group.queries;get=k=>group.mean[k];
+    }else get=k=>agg.by_axis[k][key];
+    caption=mode==="controls"?"变化量来自过去半秒。限参考池的对照去掉了没有过去观测的候选，首帧两者都退回当前观测。":"相机采用注意力掩码。关节干预把标准化状态置零。这里仅有一种任务，清空指令不能检验能否听懂相反的指令。";
+    if(key==="mean"){
+      const a=agg.paired[mode==="controls"?"state_images_to_normal":"normal_to_no_images"];
+      caption+=" "+(mode==="controls"?"完整模型减去关节与图像检索":"全遮图像减去完整输入")+"的误差差值为 "+(100*a.delta).toFixed(2)+" 个百分点，按示教配对重采样的 95% 区间为 "+a.ci95.map(n=>(100*n).toFixed(2)).join(" 至 ")+" 个百分点。";
+    }
+  }
+  const rows=Object.entries(labels).map(([k,label])=>[label,get(k),k==="normal"||k==="fresh"]);
+  const scale=drawBars("diagnosisBars",rows);
+  $("diagnosisHead").textContent=(sensitivity?"相对完整模型的输出变化":"半秒后的归一化动作误差")+" · "+$("subset").selectedOptions[0].text;
+  $("diagnosisCount").textContent=episodes+" 条示教 · "+queries+" 次查询 · 色条从 0 到 "+scale;
+  $("diagnosisBody").textContent=caption;
+}
+$("analysis").onchange=fillSubsets;
+$("subset").onchange=diagnose;
+fillSubsets();
+$("dataset").onchange=$("scope").onchange=plot;
+paint();plot();
+</script>
+</body>
+</html>

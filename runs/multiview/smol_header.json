@@ -1,0 +1,177 @@
+{
+  "expert_key_shapes": [
+    [
+      320,
+      720
+    ],
+    [
+      320,
+      320
+    ],
+    [
+      320,
+      720
+    ],
+    [
+      320,
+      320
+    ],
+    [
+      320,
+      720
+    ],
+    [
+      320,
+      320
+    ],
+    [
+      320,
+      720
+    ],
+    [
+      320,
+      320
+    ],
+    [
+      320,
+      720
+    ],
+    [
+      320,
+      320
+    ],
+    [
+      320,
+      720
+    ],
+    [
+      320,
+      320
+    ],
+    [
+      320,
+      720
+    ],
+    [
+      320,
+      320
+    ],
+    [
+      320,
+      720
+    ],
+    [
+      320,
+      320
+    ]
+  ],
+  "model": {
+    "by_type": [
+      {
+        "bytes": 13094208,
+        "parameter_count": "3273552",
+        "tensors": 26,
+        "type": "F32"
+      },
+      {
+        "bytes": 893545248,
+        "parameter_count": "446772624",
+        "tensors": 474,
+        "type": "BF16"
+      }
+    ],
+    "bytes": 906712552,
+    "file": "model.safetensors",
+    "header_bytes": 73096,
+    "header_sha256": "31ea2f4a7b116d63950dbdb24240d4d4a9f5869eb58efad5c45c5cccfcd0bcf0",
+    "parameters": 450046176,
+    "sha256": "f41b87929bcfcd20ad4a04796479f0def2a27b6a4dfa30f100f622f29f3d8917",
+    "tensors": 500
+  },
+  "normalizer_widths": [
+    16,
+    16
+  ],
+  "post": {
+    "by_type": [
+      {
+        "bytes": 1696,
+        "parameter_count": "424",
+        "tensors": 100,
+        "type": "F32"
+      }
+    ],
+    "bytes": 9416,
+    "file": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+    "header_bytes": 7720,
+    "header_sha256": "95bc67134c73f204188528fbcc4363ace0843f5a1b303eb88a8175f4e16a7287",
+    "parameters": 424,
+    "sha256": "c09e56d77ce783050dfa3a90cdb04db6126764e6b1effa3ecb00e5d01c5d955e",
+    "tensors": 100
+  },
+  "pre": {
+    "by_type": [
+      {
+        "bytes": 1696,
+        "parameter_count": "424",
+        "tensors": 100,
+        "type": "F32"
+      }
+    ],
+    "bytes": 9424,
+    "file": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+    "header_bytes": 7728,
+    "header_sha256": "59d41e313ba3ca5373dfba2d6623fcaa531b2bd441f7b553100c2a2f00e8f1ab",
+    "parameters": 424,
+    "sha256": "24865a3b934eb4fb7f171d3f896e070f9642ef8b5069a4eefeb304113c3cbd05",
+    "tensors": 100
+  },
+  "projections": {
+    "action_in": [
+      720,
+      32
+    ],
+    "action_out": [
+      32,
+      720
+    ],
+    "state": [
+      960,
+      32
+    ]
+  },
+  "rea": "7.2.0",
+  "revision": "8593bf2539eb663a536aac77c2ab6f33219a54ba",
+  "statistic_shape_differences": {
+    "observation.images.camera1.count": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "observation.images.camera2.count": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "observation.images.camera3.count": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1
+      ]
+    ]
+  }
+}

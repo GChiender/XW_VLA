@@ -23,6 +23,17 @@ def visible_side(rgb):
     return torch.where(seen, (y - middle[:, None]).sign().long(), 0)
 
 
+def crossing(model, previous, current, before, after):
+    """One frozen gate per colour, optionally requiring a crossing visible in the same view."""
+    logits, _ = model(torch.stack([previous, current], 1))
+    gate = logits.argmax(-1)
+    delta = (gate == 1).long() - (gate == 2).long()
+    if before is None:
+        return delta, torch.zeros_like(delta[:, 0])
+    valid = (before == -delta) & (after == delta)
+    return delta.masked_fill(~valid, 0), ((delta != 0) & ~valid).sum(1)
+
+
 class Inventory:
     """Carry forward predicted counts and the last RGB image, never simulated contents."""
 
@@ -54,14 +65,8 @@ class Inventory:
         for current in frames.unbind(1):
             side = visible_side(current) if self.mode == "confirmed" else None
             if self.previous is not None:
-                logits, _ = self.model(torch.stack([self.previous, current], 1))
-                gate = logits.argmax(-1)
-                delta = (gate == 1).long() - (gate == 2).long()
-                if self.mode == "confirmed":
-                    # A detector vote and a visible change of side must agree.
-                    valid = (self.side == -delta) & (side == delta)
-                    self.rejected += ((delta != 0) & ~valid).sum(1)
-                    delta = delta.masked_fill(~valid, 0)
+                delta, rejected = crossing(self.model, self.previous, current, self.side, side)
+                self.rejected += rejected
                 updated = self.counts + delta
                 if self.mode == "binary":
                     updated = updated.clamp_max(1)

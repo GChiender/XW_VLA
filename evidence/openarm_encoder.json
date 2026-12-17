@@ -1,0 +1,20 @@
+{
+  "repo": "facebook/dinov2-with-registers-small",
+  "revision": "0d9846e56b43a21fa46d7f3f5070f0506a5795a9",
+  "updated": "2024-12-23T09:40:35.000Z",
+  "license": "apache-2.0",
+  "files": {
+    "config.json": {
+      "size": 1001,
+      "sha256": "ae98d74b7fc56b1138ce06940184aa886370b9b1686f9239d30eeb6ef1a2cb37"
+    },
+    "model.safetensors": {
+      "size": 88256200,
+      "sha256": "78e7f952c5af83cf6da38f08ff52b062bbe00c1adf39c4c7e0361969f27abae7"
+    },
+    "preprocessor_config.json": {
+      "size": 436,
+      "sha256": "14e780d86fa1861f8751f868d7f45425b5feb55c38ca26f152ca5097ab30f828"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+Chromium 159.0.8154.6
+checked 672 frames, 5 voting views, 4 retrieval views, 123 model views
+1440 px, 4 pages, no overflow or external requests
+1024 px, 4 pages, no overflow or external requests
+820 px, 4 pages, no overflow or external requests
+768 px, 4 pages, no overflow or external requests
+390 px, 4 pages, no overflow or external requests
+checked 672 frames, 5 voting views, 4 retrieval views, 123 model views
+320 px, 4 pages, no overflow or external requests

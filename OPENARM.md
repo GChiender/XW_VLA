@@ -11,3 +11,5 @@
 [官方 OpenPI 资源表](https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/README.md#L22-L32)列出单卡推理大于 8 GB、LoRA 大于 22.5 GB、全量微调大于 70 GB，前两项示例卡为 4090。按这个量级，先考虑 [SmolVLA 450M](https://huggingface.co/blog/smolvla) 验证数据接口，再考虑 OpenPI 的 π₀、π₀-FAST 或 π₀.₅ 推理。LoRA 的显存余量有限，取决于实现和批量。原版 π₁ 的整模部署未验证。上述候选均需匹配指定机器人的观测、动作、归一化和任务训练数据。
 
 这里只讨论资源要求，未测 4090 的吞吐、显存或真机成功率。
+
+[公开示教回放和模型对比](OPENARM_REPLAY.md)

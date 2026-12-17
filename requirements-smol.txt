@@ -1,0 +1,9 @@
+# Python 3.12. Install the CPU torch / torchvision wheels first, see OPENARM_REPLAY.md.
+torch==2.12.1
+torchvision==0.27.1
+lerobot[smolvla]==0.7.1
+transformers==5.22.2
+numpy==2.2.6
+pyarrow==19.0.1
+av==16.1.0
+setuptools==80.9.0

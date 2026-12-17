@@ -57,3 +57,40 @@
 - [SmolVLA 论文，2025](https://arxiv.org/abs/2506.01844v1)和 [OpenPI 资源要求](https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/README.md#L22-L32)用于区分模型候选与本机可用性。[OpenPI 代码许可](https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/LICENSE)只说明代码的条款。
 
 [反馈接口](OPENARM.md)可验证因果采样，还需要图像和动作的同期证据。本阶段不把配置或电机反馈推定为成功示教，不启动微调。
+
+## 2026-12-16 · 从全遮挡失败到多视角判断
+
+检索窗口为洛杉矶日期 2023-12-16 至 2026-12-16。查询词包括 `VLA multi camera occlusion viewpoint robustness`、`bimanual multi-view tracking`、`robot multi camera capture latency timestamp` 和 `real time chunking`。上轮完全遮挡时所有滑落都漏记。新问题是增加互补视角能否在不重复扣减的情况下提供证据。
+
+- [LIBERO-VPro](https://arxiv.org/html/2609.24350v1#S4.SS4)、[MAIL-Bench](https://arxiv.org/html/2609.35003v1#S3)、[MV-TAP](https://arxiv.org/html/2512.02006v1#S3.T3) 与 [VersaCamVLA](https://arxiv.org/html/2610.12451v1#S3.T4)给出了位置、遮挡、对应关系和机位数量的不同干预。每项的日期、版本、许可与代码位置见[逐项核查](evidence/MULTIVIEW_SOURCES.md)。采用逐路屏蔽、复制同一来源、交换可见性与反事实对照。未引入带标定的三维跟踪，现有二维输入无法验证同一时刻出现多件同色物体时的身份。
+- [UMI，2024 首发，v3](https://arxiv.org/html/2402.10329v3)与[2026-05-26 双臂接口，MIT](https://github.com/real-stanford/universal_manipulation_interface/blob/d095ba9590df789df5189eea5ee7e431689038a6/umi/real_world/bimanual_umi_env.py#L383-L445)把多路观测放到统一时间轴。这里把采集时刻与到达时刻分开，到期后不补未来帧。真实数据逐帧核对存储时间戳，缺少硬件曝光时间时保留未知项。
+- [RTC 原文](https://arxiv.org/abs/2506.07339)、[作者技术说明，2025-06-09](https://www.pi.website/research/real_time_chunking)和[LeRobot v0.7.1 实现，2026-12-10，Apache-2.0](https://github.com/huggingface/lerobot/blob/059f344f98de95cbe221819b7d62683f9a4a43c6/src/lerobot/policies/rtc/modeling_rtc.py#L135-L158)处理推理期间已承诺的动作前缀。本地只采用按下一次决策时刻限制可用观测的思路，未移植动作补全算法。[对照](MULTIVIEW.md)保留原有两帧等待上限。延迟 8 个时刻时更长的可用窗口有效，延迟 9 个时刻时无效。单路虚报与真实滑落可以给出完全相同的像素，故保留两路一致、单路放行和缺包暂停三种取舍。
+
+## 2026-12-16 · 公开 OpenArm 示教与冻结模型
+
+同一滚动窗口，查询 `OpenArm real bimanual LeRobot dataset SmolVLA`、`How Much of Your VLA Is kNN`、`robot proprioception history action retrieval`、`critical interval offline evaluation`。目标是检验现有表征能否支持实录动作预测，并用同一任务的公开权重交叉检查。没有上传本机电机日志。
+
+- [LeRobotDataset v3](https://huggingface.co/docs/lerobot/en/lerobot-dataset-v3)与 [2026-12-16 的读取器](https://github.com/huggingface/lerobot/blob/97683c4d08f458efd27f6fa67425fddfed0ca6c3/src/lerobot/datasets/dataset_reader.py#L436-L439)通过示教元数据连接聚合文件。固定[单臂 250 条](https://huggingface.co/datasets/anvil-robotics/openarm-pick-and-place-ikea-red-block)、[双臂 10 条](https://huggingface.co/datasets/ethanCSL/openarm_pringles_lerobot_real_10_v00)和[双臂 50 条](https://huggingface.co/datasets/ethanCSL/openarm_pringles_lerobot_real_v00)的提交与完整哈希。作者的[混合版说明](https://huggingface.co/datasets/ethanCSL/openarm_pringles_lerobot_real_and_sim_10_3cam_v00)用于辨别划分，未在评测中混入模拟数据。[PackingBench 的 Isaac Sim 数据](https://huggingface.co/datasets/Cybernetic-Labs/openarm-packingbench-v2-groot-lerobot)不作真实滑落证据。
+- [How Much of Your VLA Is kNN，2026-11-09](https://arxiv.org/abs/2611.13160v1)、[作者策略说明](https://github.com/sereact/lerobot_knn/blob/1a2bb47c67ec9572a4085b60b9d257c456941c23/docs/policy.md)和[参考库实现，2026-11-12，Apache-2.0](https://github.com/sereact/lerobot_knn/blob/1a2bb47c67ec9572a4085b60b9d257c456941c23/src/lerobot_policy_knn/memory.py#L87-L120)促使我们把检索作为独立对照。采用每路特征与参考库独立标准化，固定最近的一个邻居。未照搬作者的机器人环境或得分。[DINOv2-S/14 带寄存器的发布版本，2024-12-23](https://huggingface.co/facebook/dinov2-with-registers-small)与 [Transformers 4.56.2 源码，2025-09-17，Apache-2.0](https://github.com/huggingface/transformers/blob/cd74917ffc3e8f84e4a886052c5ab32b7ac623cc/src/transformers/models/dinov2_with_registers/modeling_dinov2_with_registers.py#L547-L562)用于分开检验视觉编码和输入分辨率。
+- [Chronos，2026-06](https://arxiv.org/html/2606.30318v1)将过去观测和本体状态用于时序建模。本实验先保留相同参考候选，只加入向过去半秒的关节差。状态单独使用与加入三机位后结论不同，不能笼统宣称历史有益。没有训练时序网络。
+- [SmolVLA 原文，2025-06](https://arxiv.org/abs/2506.01844v1)和[作者文章](https://huggingface.co/blog/smolvla)用于确认动作专家输入。[同任务权重，2026-10-21](https://huggingface.co/ethanCSL/openarm_pringles_lerobot_real_smolvla_10_v00)的训练来源、预处理配置和归一化统计决定本轮参考集及通道顺序。[LeRobot 的预处理与动作入口](https://github.com/huggingface/lerobot/blob/059f344f98de95cbe221819b7d62683f9a4a43c6/src/lerobot/policies/smolvla/modeling_smolvla.py#L197-L255)在 CPU 上实际执行。所用公开数据、权重和处理器的发布页标注 Apache-2.0，精确版本见[数据清单](evidence/openarm_sources.json)、[编码器清单](evidence/openarm_encoder.json)、[策略与扩展集清单](evidence/openarm_smol_sources.json)。第三方原始文件不进归档。
+- [OpenArm 开发者记录](https://stanleychueh.com/projects/OpenArm-vla/)所链接的[仓库，2026-12-12](https://github.com/StanleyChueh/lerobot_openarm/blob/02ccc44aaf1fff1c6aed9447dacc7c79d80d715c/README.md#L159-L164)可核对相机映射。[离线评分脚本](https://github.com/StanleyChueh/lerobot_openarm/blob/02ccc44aaf1fff1c6aed9447dacc7c79d80d715c/offline_policy_eval.py#L37-L64)分开统计机械臂和夹爪，[仓库许可](https://github.com/StanleyChueh/lerobot_openarm/blob/02ccc44aaf1fff1c6aed9447dacc7c79d80d715c/LICENSE)为 MIT。脚本所用开合阈值对应另一版接口，本轮左右夹爪的命令范围不同。只依据各自参考动作范围的中点定义命令切换窗口。
+- [Does Validation Loss Predict Real-Robot Success，2026-10-30](https://arxiv.org/abs/2611.00283)与 [Critical Interval MSE，2026-10-13 v2](https://arxiv.org/abs/2606.29898v2)提示整体误差会掩盖关键时段。本地按时间和夹爪变化分组，使用归一化绝对误差，不声称复现两篇文章的评价指标或完成实际操作。详见[实录方法与结果](OPENARM_REPLAY.md)。
+
+## 2026-12-17 · 用可运行的模型复算动作专家
+
+按 2023-12-17 至 2026-12-17 检索 `SmolVLA prefix key value cache inference`、`π1 action expert KV cache` 和 `flow matching steps activation patching VLA`。问题由上一阶段的输入干预引出。把图像截掉会改变动作，但不能据此判定动作专家如何使用键值缓存。
+
+- 重读 [π₁ 原文 §3.3](https://www.pi.website/download/pi1.pdf#page=5)与 [SmolVLA 原文](https://arxiv.org/html/2506.01844v1)。两者都能用上下文调节连续动作生成。选用已加载的 SmolVLA 检验可以直接观察的部分，保留[π₁ 原理重建](PI1_REVERSE.md)中关于联合视频生成、价值分位和训练梯度的证据边界。
+- 以 [LeRobot v0.7.1 的前缀与去噪入口](https://github.com/huggingface/lerobot/blob/059f344f98de95cbe221819b7d62683f9a4a43c6/src/lerobot/policies/smolvla/modeling_smolvla.py#L776-L866)、[逐层注意力实现](https://github.com/huggingface/lerobot/blob/059f344f98de95cbe221819b7d62683f9a4a43c6/src/lerobot/policies/smolvla/smolvlm_with_expert.py#L428-L478)和 [Euler 积分](https://github.com/huggingface/lerobot/blob/059f344f98de95cbe221819b7d62683f9a4a43c6/src/lerobot/policies/common/flow_matching.py#L256-L351)作核验，版本为 2026-12-10，[Apache-2.0](https://github.com/huggingface/lerobot/blob/059f344f98de95cbe221819b7d62683f9a4a43c6/LICENSE)。读实际缓存，另写 Euler 外层循环，动作速度场仍由冻结的官方专家计算。
+- [Goodfire，2026-08-02](https://docs.goodfire.com/assets/reports/vla-interface.html)将激活替换和层消融用于其他机器人模型。此处把同一条示教中上一秒的键值按连续四层替换，保留完整旧缓存与仅重抽噪声两个对照。不会将其层区间结论移植给 SmolVLA。[Fewer Steps, Better Actions，2026-09-18](https://arxiv.org/abs/2609.21216)用学习到的校正器改变积分预算。本地仅比较 10、5、2、1 步的冻结策略，不训练校正器。实现与限制见[缓存复算](CACHE.md)。
+
+## 2026-12-17 · 越沿方向明确时为什么仍然漏记
+
+本地窗口 2023-12-17 至 2026-12-17。按 `robot imitation learning failure detection disagreement runtime`、`ensemble voting classifier hard voting` 和 `failure prediction action chunk uncertainty` 查询。触发问题是[步数复验](runs/multiview/step_budget.json)中两个不同积分预算在相同行失败。复核相邻帧显示箱沿方向正确，冻结分类器却判为保持。
+
+- [FIPER 论文，NeurIPS 2025](https://arxiv.org/abs/2510.09459)、[作者技术说明](https://tum-lsy.github.io/fiper_website/)及[2025-11-03 的训练与评估入口](https://github.com/learnsyslab/fiper/blob/13d79c5c3069def843e454787ff128defc249838/scripts/run_fiper.py#L60-L120)，[MIT](https://github.com/learnsyslab/fiper/blob/13d79c5c3069def843e454787ff128defc249838/LICENSE)。作者将观测分布偏移和动作分布不确定性分开测量并校准。这里仅分开检查可见性、分类器分歧和动作结果。没有训练随机网络蒸馏模型或校准失败概率。
+- [Rewind-IL，2026-09-30 v2](https://arxiv.org/abs/2604.16683v2)检查相邻动作块在重叠时间内是否一致，并讨论如何恢复。这里物品可能已经离开，直接回滚库存会把真实变化抹掉。暂缓采用恢复机制，保留失败行做同输入重放。仅参考论文，未使用其实现。
+- [scikit-learn 1.7.2，2025-09-09](https://pypi.org/project/scikit-learn/1.7.2/)、[多数表决技术说明](https://scikit-learn.org/stable/modules/ensemble.html#voting-classifier)、[该版投票实现](https://github.com/scikit-learn/scikit-learn/blob/1.7.2/sklearn/ensemble/_voting.py#L375-L397)，[BSD-3-Clause](https://github.com/scikit-learn/scikit-learn/blob/1.7.2/COPYING)。项目早于窗口，仅参考该版本的按类别计票。用 PyTorch 自行实现严格多数，分颜色、分机位处理三份已有权重，三种判断各一票时不改账。没有加入新依赖。分类器看到相同图像，不视作相互独立的传感器。
+
+[新的对照](MULTIVIEW.md)表明，三票能减少部分单个模型的漏判，但另两份单模型在所测相邻帧上同样没有错误。真实滑落多恢复一条的同时，侧路虚报多误扣一次。保留投票为诊断选项，继续使用原单模型作为基线。

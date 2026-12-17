@@ -1,0 +1,35 @@
+CPU, Python 3.11, PyTorch 2.7.0+cpu, 2026-12-17
+SHA-256 after recomputation and byte comparison
+
+python -B -m evidence.replay_multiview (first 11 camera and timing runs)
+OK runs/multiview/faults_7020319.json 1e119e391fc233f890131bd19a1f527a265e9e9d3b9ea5f2dbab3e867922840f
+OK runs/multiview/main_7020319.json 932b68a45a04c271275b1a7b12d4db02ba35503a769663e2e9c87c28af7e87d7
+OK runs/multiview/main_17506123.json 1f5ea677d7faeec18497a62a2951f16fc5a3380c42f7242ecd9943ad6c23563e
+OK runs/multiview/main_28139467.json 0de7e1dea4d75172555e52fe5563e1a7cbea797fbdadc16d5408c5b1bfaf8299
+OK runs/multiview/faults_17506123.json c9f1b1f1bcbf7b352cfd4f1de685f0a4fc787facc89ad72f545269784b1be61d
+OK runs/multiview/retry_3347519.json 3e6a69f96ffb428847aa4cbd3ea9f1d1e33244272bbea804159f30582dbbc54f
+OK runs/multiview/faults_28139467.json 1f8665288ec2f2f4be4720e657704f3e8359b2fa689c3689893c80283308d2a3
+OK runs/multiview/repeat_17506123_w47.json d52328d6a393289d4fce248784d2920c80cb5d0398699cd880aedb5202673cf6
+OK runs/multiview/repeat_17506123_w79.json a2bdd2fa3e900e50fd2270249ca63560fffeaab5f492deb0a8004b3b23c00147
+OK runs/multiview/timing_7020319.json fa93ef43c70966eb8c8c64cc388b6901f4acdc6db3d2086dc54a6df9aa687c32
+OK runs/multiview/timing_38055721.json da8754197390bea9dd5c4dc10b26231214841a1af139d1e83b80b0e3c362c28a
+11/11 byte-identical
+python -B -m evidence.replay_multiview --only MULTIVIEW_DEMO.html
+OK MULTIVIEW_DEMO.html 501a3c9a046591fbaceba7f94ec37162e0568c9d0cc7945fa42e63b4d9c9b4ac
+1/1 byte-identical
+OK runs/multiview/cache_loop.json fab7a0d5b11b472b42b97dfccb3358a68db36ddd5975c2e0fe428cd95ddc388b
+OK runs/multiview/step_budget.json 8dbebb6ab670273a1720b11ef58e436b6bcbfec0f98fd97e0d9fdfca7e1195b7
+
+Earlier policy and mechanism probes
+OK runs/gqa/evaluation.json fa369c3819e3feb69af07f585601be91f611aac88c015186e58c7dc07a526f25
+OK evidence/mechanisms.json 26224352a992b9de0d5320c15bc194c0d085ef4e28fbfb0739f3c94c7184a9fe
+
+OpenArm, DINOv2, matching, model header and reaggregation from saved rows
+OK runs/multiview/openarm.json e911cc40909e7b98935094a608c4020322b8ac983828ce46e16ad339a30d3997
+OK runs/multiview/dino_handover.json 666aad2b3e67883cd72c1677bff639457fe3bd48a438f29c0dc7b9c7562329eb
+OK runs/multiview/controls.json 3e6972491dfaf3f125c7acfb18c6f7d30960a322b646a3c45f8b10559beed73b
+OK runs/multiview/smol_header.json d9958e5d3cac2fb918fb9d1a6f6973578cee1bc6ae54d1698c46246aeef6d110
+OK runs/multiview/statistics.json 79d6a3587755dd19b1ebf9974ea7f4c7bf8d19e3255e92f96855b75276c75bcc
+OK runs/multiview/cache.json 7586d89c96975caacf76511466c8bc8c798df48ccbc5bcdcc6bcc273164c3f19
+
+The statistics and cache summaries are recomputed from stored predictions. The full 315-query policy sweep ran once. Eight mask checks, same task only. No hardware execution.

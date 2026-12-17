@@ -40,6 +40,7 @@ def render_move(scene, colour, remove):
     return torch.where((colour >= 0)[:, None, None, None, None], frames, frames[:, :1])
 
 
+WAIT_TICKS = 6
 SCENARIOS = ("ordinary", "slip", "miss_grasp", "duplicate", "miss_return", "quota", "hidden_slip")
 
 
@@ -59,6 +60,7 @@ def simulate(
     hand_view="normal",
     inventory=Inventory,
     post_camera=None,
+    exit_camera=None,
 ):
     """Run paired trials; every attempted pick or return consumes one reach budget.
 
@@ -68,6 +70,8 @@ def simulate(
     guard = {"none": None, "wait": check_path, "detour": detour, "peak": peak_detour}[method.precheck]
     if scenario not in SCENARIOS or budget <= 0 or pairs < 1:
         raise ValueError("unsupported scenario or nonpositive budget")
+    if exit_camera is not None and post_camera is not None:
+        raise ValueError("choose one exit camera interface")
     if hand_view not in ("normal", "hidden", "swapped"):
         raise ValueError("unknown camera intervention")
     scene, first, goal, opening, tail = paired_cases(pairs, seed, shift)
@@ -79,7 +83,7 @@ def simulate(
     if scenario == "quota":
         # Same instruction on both sides. Vary the colour that needs two copies.
         quota += F.one_hot(goal, 2)
-    blank = tail[:, -1:].expand(-1, 6, -1, -1, -1)
+    blank = tail[:, -1:].expand(-1, WAIT_TICKS, -1, -1, -1)
 
     def observe(frames):
         tracker.read(centre_on_rim(frames) if align else frames)
@@ -144,16 +148,22 @@ def simulate(
         drawn = item.masked_fill(~approved, -1)
         observe(render_move(scene, drawn, op == -1)[:, 1:])
         slipped = (op == 1) & (drawn >= 0) & ~triggered & (scenario in ("slip", "hidden_slip"))
-        if scenario in ("slip", "hidden_slip") or post_camera is not None:
+        exit_trace = {}
+        if scenario in ("slip", "hidden_slip") or post_camera is not None or exit_camera is not None:
             slipped &= actual.gather(1, first[:, None]).squeeze(1) > 0
             actual = actual - original * slipped[:, None]
             visible = slipped & (scenario == "slip")
-            window = render_move(scene, first.masked_fill(~visible, -1), torch.ones_like(done))
-            if post_camera is not None:
-                # A no-slip trial has exactly the same camera duration and intervention.
-                altered = post_camera(window, step)
-                window = torch.where(done[:, None, None, None, None], window, altered)
-            observe(window[:, 1:])
+            if exit_camera is not None:
+                # The renderer receives world state. The reader receives only RGB and packet timing.
+                observation = exit_camera(scene, first, visible, ~done, step)
+                exit_trace = {"exit_" + k: v for k, v in tracker.read_views(observation).items()}
+            else:
+                window = render_move(scene, first.masked_fill(~visible, -1), torch.ones_like(done))
+                if post_camera is not None:
+                    # A no-slip trial has exactly the same camera duration and intervention.
+                    altered = post_camera(window, step)
+                    window = torch.where(done[:, None, None, None, None], window, altered)
+                observe(window[:, 1:])
         triggered |= slipped | failed
         observe(blank)
         traces.append(
@@ -171,6 +181,7 @@ def simulate(
                 ticks=ticks,
                 actual=actual,
                 estimated=tracker.counts,
+                **exit_trace,
             )
         )
     final_op, _ = choose(tracker.counts, quota, goal, repair=method.repair)
@@ -188,6 +199,6 @@ def simulate(
         conflict=tracker.conflict,
         rejected_updates=tracker.rejected,
     )
-    if post_camera is not None:
+    if post_camera is not None or exit_camera is not None:
         scores["unresolved"] = tracker.blocked & ~tracker.conflict
     return start, traces, scores

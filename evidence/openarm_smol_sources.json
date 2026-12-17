@@ -1,0 +1,190 @@
+{
+  "extra": {
+    "repo": "ethanCSL/openarm_pringles_lerobot_real_v00",
+    "revision": "2c1bc860347c44fc0fbae7567469d36ee49baa8d",
+    "updated": "2026-10-08T07:02:00.000Z",
+    "license": "apache-2.0",
+    "files": {
+      "data/chunk-000/file-000.parquet": {
+        "size": 1836836,
+        "sha256": "e6be83a572dab9841604be3f0dc6337423ccd8f79e499c4706ce521ff181c761"
+      },
+      "meta/episodes/chunk-000/file-000.parquet": {
+        "size": 337134,
+        "sha256": "6bbb9ab1f22cf13188535767749336cad0afa5307a8d1b3913ce505bf8edb393"
+      },
+      "meta/info.json": {
+        "size": 5003,
+        "sha256": "8f1afff3b3c95c86229b7d0a008393347f85d48e37326684ed4b5da8597a0797"
+      },
+      "meta/tasks.parquet": {
+        "size": 2331,
+        "sha256": "87a109f924fbf68aa105998a2906b9695655f7e6cf3c5065ac4996262c3bd732"
+      },
+      "videos/observation.images.body_cam/chunk-000/file-000.mp4": {
+        "size": 144235561,
+        "sha256": "51b3f0d89c5cfdebafa768a8b6b5b7b23c821f1d1f677b695d361e1d45916d50"
+      },
+      "videos/observation.images.right_wrist_cam/chunk-000/file-000.mp4": {
+        "size": 69537878,
+        "sha256": "c2abb140d59f67ec021dd9650ce625e5dd6f333ff39732f8a163a44a82b89f7e"
+      },
+      "videos/observation.images.wrist_cam/chunk-000/file-000.mp4": {
+        "size": 60440738,
+        "sha256": "505f06df5e413ad87c33395e1abd14e6da5c196312b903fdfd61b2448350843d"
+      }
+    },
+    "episode_lengths": [
+      273,
+      263,
+      280,
+      250,
+      250,
+      255,
+      241,
+      261,
+      249,
+      253,
+      229,
+      249,
+      245,
+      279,
+      255,
+      256,
+      252,
+      237,
+      247,
+      256,
+      266,
+      248,
+      276,
+      252,
+      253,
+      242,
+      255,
+      230,
+      264,
+      282,
+      265,
+      270,
+      239,
+      231,
+      249,
+      238,
+      236,
+      225,
+      213,
+      223,
+      227,
+      220,
+      188,
+      203,
+      205,
+      206,
+      216,
+      200,
+      192,
+      221
+    ]
+  },
+  "processor": {
+    "repo": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+    "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+    "updated": "2026-11-13T08:37:13.000Z",
+    "license": "apache-2.0",
+    "files": {
+      "added_tokens.json": {
+        "size": 4739,
+        "sha256": "74135b8664b56088c0006f1c8e848d79a8eba003411f72ebf1dc2ee96227be3a"
+      },
+      "chat_template.json": {
+        "size": 517,
+        "sha256": "9bc4f36b8d064f824368648472a4a09268c4bbf9bf930f04fae47f1f596dae92"
+      },
+      "config.json": {
+        "size": 3767,
+        "sha256": "ea6bc1237e96247f6258de3e202e2e62b93d6f386dc47e7b36b5588bf3a15e17"
+      },
+      "generation_config.json": {
+        "size": 136,
+        "sha256": "34835060c9f0f74d1acb456cc72ca32746d3843d9eb5f578f9cbffac1d2eb840"
+      },
+      "merges.txt": {
+        "size": 466391,
+        "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510"
+      },
+      "preprocessor_config.json": {
+        "size": 599,
+        "sha256": "149e315d9410368e5491455bb06e0f763426e9e56cca731c13b24404a29b6374"
+      },
+      "processor_config.json": {
+        "size": 67,
+        "sha256": "f3ad45028447b3562b4752be0d5916d6806c1ef589091a469608dcf0faa1737c"
+      },
+      "special_tokens_map.json": {
+        "size": 868,
+        "sha256": "2dfea2a426162316ff1567c82bc6d36d9690cd9f90455f075c77daca78b45c60"
+      },
+      "tokenizer.json": {
+        "size": 3548256,
+        "sha256": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a"
+      },
+      "tokenizer_config.json": {
+        "size": 28713,
+        "sha256": "8b262ec2acb7773caac7b1e59edf921671cdb4c7c815a9c714242540d3fcb531"
+      },
+      "vocab.json": {
+        "size": 800662,
+        "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79"
+      }
+    }
+  },
+  "policy": {
+    "repo": "ethanCSL/openarm_pringles_lerobot_real_smolvla_10_v00",
+    "revision": "8593bf2539eb663a536aac77c2ab6f33219a54ba",
+    "updated": "2026-10-21T13:11:37.000Z",
+    "license": "apache-2.0",
+    "files": {
+      "config.json": {
+        "size": 2563,
+        "sha256": "ee062b20106df080b53559554be724aa462ea133eecb697bd3d2e0747fa144e9"
+      },
+      "model.safetensors": {
+        "size": 906712552,
+        "sha256": "f41b87929bcfcd20ad4a04796479f0def2a27b6a4dfa30f100f622f29f3d8917"
+      },
+      "policy_postprocessor.json": {
+        "size": 661,
+        "sha256": "68470e2ef2c5263e75791636bc3303dd73b0b51fe3bcb40e997e22d1fba84b64"
+      },
+      "policy_postprocessor_step_0_unnormalizer_processor.safetensors": {
+        "size": 9416,
+        "sha256": "c09e56d77ce783050dfa3a90cdb04db6126764e6b1effa3ecb00e5d01c5d955e"
+      },
+      "policy_preprocessor.json": {
+        "size": 2162,
+        "sha256": "59e30a95c38768b1b4d5c68a5d20d3ceb06a40d194575364c187295584e5d7a1"
+      },
+      "policy_preprocessor_step_5_normalizer_processor.safetensors": {
+        "size": 9424,
+        "sha256": "24865a3b934eb4fb7f171d3f896e070f9642ef8b5069a4eefeb304113c3cbd05"
+      },
+      "tokenizer/chat_template.jinja": {
+        "size": 403,
+        "sha256": "830005085ddd94cec605b6e21b885b28ffad6e3f82ee6a212c523533e8f04f01"
+      },
+      "tokenizer/tokenizer.json": {
+        "size": 3548738,
+        "sha256": "b90474ce689a6f06dc920d3ebdb1f9cb8d3608da9e93b8b4eae63e9101bbc5d5"
+      },
+      "tokenizer/tokenizer_config.json": {
+        "size": 838,
+        "sha256": "fd87e003eef34b916fce3386cfe07c513a56c5bdc7b83e2c7da93cad2efee9c3"
+      },
+      "train_config.json": {
+        "size": 9613,
+        "sha256": "b8321ff181f688124edae89e1e1a55d3067cf2ba5bb09ae0858befd0391a8f30"
+      }
+    }
+  }
+}

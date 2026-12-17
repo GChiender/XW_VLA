@@ -1,0 +1,4 @@
+-r requirements.txt
+numpy==1.26.4
+av==16.1.0
+pyarrow==19.0.1
