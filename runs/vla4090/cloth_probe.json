@@ -1,0 +1,263 @@
+{
+  "scope": "synthetic OOD sensitivity only; no robot; no mapping of joint commands to pins",
+  "task": "Fold the near edge of the towel onto its far edge.",
+  "state": "mean OpenArm reference joint vector",
+  "noise": "414203 + 80*episode + frame",
+  "metric": "mean absolute action difference / reference axis standard deviation, 50x16",
+  "checks": {
+    "demos": 200,
+    "frames": 16000,
+    "labels": 15800,
+    "mono_abstentions": 200,
+    "source_sha256": "9b42532d9d93ff0ef2a49f4e955f4ec2668886174879d766fb0fd026b1cacabc"
+  },
+  "observations": 30,
+  "samples": [
+    {
+      "episode": 0,
+      "frame": 0,
+      "masked_rgb": 0.1123204454779625,
+      "empty_prompt": 0.09173938632011414,
+      "grayscale": 0.04924657195806503,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 0,
+      "frame": 32,
+      "masked_rgb": 0.11053823679685593,
+      "empty_prompt": 0.0795179232954979,
+      "grayscale": 0.022868189960718155,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 0,
+      "frame": 79,
+      "masked_rgb": 0.11928272247314453,
+      "empty_prompt": 0.08581508696079254,
+      "grayscale": 0.02957567200064659,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 1,
+      "frame": 0,
+      "masked_rgb": 0.11399266868829727,
+      "empty_prompt": 0.07229917496442795,
+      "grayscale": 0.023156816139817238,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 1,
+      "frame": 32,
+      "masked_rgb": 0.1043582558631897,
+      "empty_prompt": 0.07835415750741959,
+      "grayscale": 0.02294761687517166,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 1,
+      "frame": 79,
+      "masked_rgb": 0.11294098198413849,
+      "empty_prompt": 0.07125451415777206,
+      "grayscale": 0.0407785065472126,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 2,
+      "frame": 0,
+      "masked_rgb": 0.12446698546409607,
+      "empty_prompt": 0.08803577721118927,
+      "grayscale": 0.040454331785440445,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 2,
+      "frame": 32,
+      "masked_rgb": 0.12466900795698166,
+      "empty_prompt": 0.08011297136545181,
+      "grayscale": 0.014019893482327461,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 2,
+      "frame": 79,
+      "masked_rgb": 0.1210707575082779,
+      "empty_prompt": 0.0809183120727539,
+      "grayscale": 0.030952922999858856,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 3,
+      "frame": 0,
+      "masked_rgb": 0.10369324684143066,
+      "empty_prompt": 0.0804973766207695,
+      "grayscale": 0.054307807236909866,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 3,
+      "frame": 32,
+      "masked_rgb": 0.09779015183448792,
+      "empty_prompt": 0.08138339966535568,
+      "grayscale": 0.0432337187230587,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 3,
+      "frame": 79,
+      "masked_rgb": 0.10186795890331268,
+      "empty_prompt": 0.0716831237077713,
+      "grayscale": 0.04781212657690048,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 4,
+      "frame": 0,
+      "masked_rgb": 0.1093328446149826,
+      "empty_prompt": 0.0807037279009819,
+      "grayscale": 0.052907608449459076,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 4,
+      "frame": 32,
+      "masked_rgb": 0.10627563297748566,
+      "empty_prompt": 0.08223665505647659,
+      "grayscale": 0.03232284635305405,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 4,
+      "frame": 79,
+      "masked_rgb": 0.10770242661237717,
+      "empty_prompt": 0.07483164221048355,
+      "grayscale": 0.0487867072224617,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 100,
+      "frame": 0,
+      "masked_rgb": 0.11975523084402084,
+      "empty_prompt": 0.08033014088869095,
+      "grayscale": 0.03348999097943306,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 100,
+      "frame": 32,
+      "masked_rgb": 0.11901715397834778,
+      "empty_prompt": 0.07465709745883942,
+      "grayscale": 0.02533409558236599,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 100,
+      "frame": 79,
+      "masked_rgb": 0.13498961925506592,
+      "empty_prompt": 0.07527708262205124,
+      "grayscale": 0.02577235922217369,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 101,
+      "frame": 0,
+      "masked_rgb": 0.12319629639387131,
+      "empty_prompt": 0.07511591166257858,
+      "grayscale": 0.03952726349234581,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 101,
+      "frame": 32,
+      "masked_rgb": 0.12254507094621658,
+      "empty_prompt": 0.06931829452514648,
+      "grayscale": 0.020578809082508087,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 101,
+      "frame": 79,
+      "masked_rgb": 0.1211559846997261,
+      "empty_prompt": 0.06730858981609344,
+      "grayscale": 0.030712373554706573,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 102,
+      "frame": 0,
+      "masked_rgb": 0.10843338072299957,
+      "empty_prompt": 0.07153293490409851,
+      "grayscale": 0.028772858902812004,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 102,
+      "frame": 32,
+      "masked_rgb": 0.11808471381664276,
+      "empty_prompt": 0.07647106796503067,
+      "grayscale": 0.02019728720188141,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 102,
+      "frame": 79,
+      "masked_rgb": 0.12581762671470642,
+      "empty_prompt": 0.07282393425703049,
+      "grayscale": 0.025964250788092613,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 103,
+      "frame": 0,
+      "masked_rgb": 0.10858596116304398,
+      "empty_prompt": 0.08967187255620956,
+      "grayscale": 0.05123761668801308,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 103,
+      "frame": 32,
+      "masked_rgb": 0.10204141587018967,
+      "empty_prompt": 0.06870665401220322,
+      "grayscale": 0.04068060964345932,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 103,
+      "frame": 79,
+      "masked_rgb": 0.10924587398767471,
+      "empty_prompt": 0.07378306239843369,
+      "grayscale": 0.034107185900211334,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 104,
+      "frame": 0,
+      "masked_rgb": 0.1251177042722702,
+      "empty_prompt": 0.0785667821764946,
+      "grayscale": 0.0337228886783123,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 104,
+      "frame": 32,
+      "masked_rgb": 0.12112264335155487,
+      "empty_prompt": 0.0752977803349495,
+      "grayscale": 0.023289628326892853,
+      "masked_pixel_change": 0.0
+    },
+    {
+      "episode": 104,
+      "frame": 79,
+      "masked_rgb": 0.12036245316267014,
+      "empty_prompt": 0.07269849628210068,
+      "grayscale": 0.043009787797927856,
+      "masked_pixel_change": 0.0
+    }
+  ],
+  "means": {
+    "masked_rgb": 0.11499244843920071,
+    "empty_prompt": 0.07736476436257363,
+    "grayscale": 0.0343256114050746,
+    "masked_pixel_change": 0.0
+  }
+}

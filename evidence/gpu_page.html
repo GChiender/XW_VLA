@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4090 单卡复核 · 布巾对折与 OpenArm 推理</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4ef;color:#172c2e;font:16px/1.62 system-ui,"Noto Sans CJK SC",sans-serif}
+main,header{max-width:1150px;padding:0 32px;margin:auto}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #c4cec6;padding-block:19px;font:600 13px monospace;letter-spacing:.07em}
+h1,h2,p{margin:0}h1{font-size:clamp(26px,3.6vw,43px);letter-spacing:-.025em}h2{font-size:23px}p{font-size:15px;color:#495b58}
+.intro{margin:24px 0 19px}.tabs,.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{border:1px solid #a9bbb4;background:transparent;color:#243e39;cursor:pointer;font:inherit;font-size:15px;border-radius:7px;padding:7px 16px}
+button[aria-pressed=true],#play{background:#075949;color:white;border-color:#075949}button:focus-visible,input:focus-visible{outline:3px solid #de8330;outline-offset:2px}
+.frames{background:#192e35;display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:14px 0 10px;border-radius:12px;overflow:hidden}
+figure{margin:0;position:relative}canvas{width:100%;display:block}figcaption{position:absolute;left:10px;top:10px;background:#0d242ae6;color:#edf4f7;border-radius:5px;padding:4px 9px;font:13px/1.5 system-ui}
+input{flex:1;min-width:85px;accent-color:#075949;cursor:pointer}
+output{font:14px monospace}#stage{color:#075949;font-weight:600;font-size:14px}
+#caption{background:#e3eae3;padding:12px 16px;margin-top:14px;border-left:3px solid #16715f;color:#193d35}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:26px 0}
+article{background:white;border-radius:12px;padding:23px}article p{margin-top:10px}
+small{color:#627970;letter-spacing:.03em}.chart{margin-top:14px;display:grid;gap:10px}
+.row{display:grid;grid-template-columns:94px 1fr 76px;align-items:center;font-size:14px}
+.track{background:#eef2f0;height:10px;border-radius:2px;overflow:hidden}
+i{display:block;background:#4e8878;height:100%}.sel i{background:#de742a}.sel{font-weight:650}b{text-align:right;font:600 13px monospace}
+footer{margin:18px 0 40px;border-top:1px solid #bdccc6;padding-top:14px;color:#425f57;font-size:14px}
+@media(max-width:720px){main,header{padding-inline:15px}.two{grid-template-columns:1fr;gap:12px}header{font-size:11px}.intro{margin-top:12px}.frames{grid-template-columns:1fr 1fr}.frames figure:first-child{grid-column:1/-1}button{padding:6px 10px;font-size:14px}.tools{gap:5px}#stage{width:100%}figcaption{font-size:12px;top:5px;left:5px}article{padding:15px}}
+</style>
+<header><span>XW_VLA &nbsp; / &nbsp; 4090</span><span>2026.12.17 &nbsp; · &nbsp; OFFLINE</span></header>
+<main>
+<div class="intro"><h1>布巾对折，少抓一角会怎样？</h1>
+<p>同一初始姿态，四组控制条件。切换时保留当前帧，便于逐个机位对照。画面来自独立实现的三维布料仿真。</p></div>
+<div class="tabs"><button data-mode="vision" aria-pressed="true">看图定位</button><button data-mode="demo">已知角点</button><button data-mode="left_only">只抓左角</button><button data-mode="open">全部松开</button></div>
+<div class="frames"><figure><canvas width="192" height="192"></canvas><figcaption>01　固定视角</figcaption></figure><figure><canvas width="192" height="192"></canvas><figcaption>02　左夹爪</figcaption></figure><figure><canvas width="192" height="192"></canvas><figcaption>03　右夹爪</figcaption></figure></div>
+<div class="tools"><button id="play">播放</button><button id="prev" aria-label="上一帧">−1</button><input id="frame" type="range" min="0" max="79" value="32" aria-label="时间轴"><button id="next" aria-label="下一帧">+1</button><output></output><span id="stage"></span></div>
+<p id="caption"></p>
+<div class="two"><article><small>布料仿真　/　200 个初始场景</small><h2>对折后两半相距多远？</h2><p>末帧两半对应网格点在桌面平面内的平均距离。单位为毫米，越短越好。橙色标出当前回放条件。</p><div class="chart" id="gaps"></div><p>视频是第一批的第一个场景。固定轨迹不看初始姿态，只作统计对照。抓取采用理想固定约束，几何对齐不代表材料已经静止。</p></article>
+<article><small>公开 OpenArm　/　40 条示教 · 315 个时刻</small><h2>哪些输入会影响动作预测？</h2><p>冻结 SmolVLA，比较半秒后 16 个通道的归一化绝对误差，按示教等权。条形越短越好。</p><div class="chart" id="errors"></div><p>这是罐子交接任务的离线对照。该网络未控制上方布巾，百分比不代表机器人成功率。</p></article></div>
+<footer>独立原理重建　·　RTX 4090 / PyTorch 2.7 / Warp 1.17<br>标定机位、已知布巾尺寸。夹爪为几何示意，未模拟机械臂运动学。页面内嵌三路回放，离线可用。</footer></main>
+<script>
+const D=/*PAYLOAD*/;
+const $=x=>document.querySelector(x), slider=$('#frame'), out=$('output'), player=$('#play');
+const names={vision:'看图定位',demo:'已知角点',fixed:'固定轨迹',left_only:'只抓左角',open:'全部松开'};
+const impacts={normal:'完整输入',no_body:'遮住机身',no_left:'遮住左腕',no_right:'遮住右腕',empty_prompt:'清空指令',no_images:'遮住全部',mean_state:'换成均值状态'};
+const explain={vision:'先在夹爪移开时用一张彩色图定位，再按估计的角点沿弧线对折。',demo:'直接从仿真网格读取两个近侧角点，生成几何示教。',left_only:'保留同一夹爪路径，让右夹爪一直张开。',open:'两个夹爪全程张开，检查布巾是否会被隔空带走。'};
+let mode='vision',running=false,t0=0,serial=0;
+function bar(target,key,name,value,scale,suffix){
+ const row=document.createElement('div');row.className='row';row.dataset.key=key;
+ row.innerHTML='<span>'+name+'</span><div class="track"><i style="width:'+100*value/scale+'%"></i></div><b>'+value.toFixed(2)+suffix+'</b>';$(target).appendChild(row)
+}
+for(const [k,v] of Object.entries(names))bar('#gaps',k,v,D.conditions[k].mm,300,'');
+for(const [k,v] of Object.entries(impacts))bar('#errors',k,v,D.stats[k],24,'%');
+function paint(n){
+ n=Math.max(0,Math.min(n,79)); slider.value=n;const count=++serial;
+ const img=new Image();img.onload=()=>{if(count!==serial)return;document.querySelectorAll('canvas').forEach((el,i)=>el.getContext('2d').drawImage(img,i*192,0,192,192,0,0,192,192))};
+ img.src='data:image/webp;base64,'+D.clip[mode][n];
+ out.textContent=String(n).padStart(2,'0')+' / 79 · '+(n/30).toFixed(2)+' s';
+ $('#stage').textContent=n<10?'靠近':n<13?'夹爪到位':n<57?'沿弧线移动':n<60?'到达远端':'离开布面'
+}
+function select(k){
+ mode=k;document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===k));
+ document.querySelectorAll('#gaps .row').forEach(r=>r.classList.toggle('sel',r.dataset.key===k));
+ const item=D.conditions[k];
+ $('#caption').textContent=explain[k]+' 在 200 个场景中，有 '+item.grasped+' 个曾同时固定两角。末帧平均对应距离为 '+item.mm.toFixed(2)+' 毫米。';
+ paint(+slider.value)
+}
+function stop(){running=false;player.textContent='播放'}
+function tick(t){if(!running)return;let n=Math.floor((t-t0)*0.03);if(n!==+slider.value)paint(n);if(n>=79){stop();return}requestAnimationFrame(tick)}
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{stop();select(b.dataset.mode)});
+slider.oninput=()=>{stop();paint(+slider.value)};
+$('#prev').onclick=()=>{stop();paint(+slider.value-1)};
+$('#next').onclick=()=>{stop();paint(+slider.value+1)};
+player.onclick=()=>{if(running){stop();return}if(+slider.value===79)paint(0);running=true;player.textContent='暂停';t0=performance.now()-slider.value/0.03;requestAnimationFrame(tick)};
+select('vision')
+</script></html>

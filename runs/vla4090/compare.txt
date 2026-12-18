@@ -1,0 +1,13 @@
+prototype.json sha256 True
+prototype.json seeds True
+towel/index.json sha256 True
+towel/index.json episodes True
+matched movies 200
+sim metrics equal [True, True]
+cloth_probe.json checks True
+cloth_probe.json means True
+cloth_probe.json samples True
+openarm.json complete True
+openarm.json queries True
+openarm.json means True
+action hashes matched 40

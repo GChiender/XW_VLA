@@ -1,0 +1,148 @@
+{
+  "guard": true,
+  "original": [
+    {
+      "seed": 409017,
+      "n": 100,
+      "color_accept_on_gray": 0,
+      "gray_abstentions": [
+        2,
+        31,
+        47,
+        49,
+        61,
+        66,
+        81,
+        82,
+        90,
+        97
+      ],
+      "gray_two_pin": 90,
+      "gray_pair_gap_m": 0.04084656724706292,
+      "gray_corner_gap_m": 0.05581980954855681,
+      "accepted_half_hidden": [],
+      "accepted_empty": 0
+    },
+    {
+      "seed": 409117,
+      "n": 100,
+      "color_accept_on_gray": 0,
+      "gray_abstentions": [
+        2,
+        8,
+        15,
+        17,
+        18,
+        20,
+        26,
+        39,
+        42,
+        43,
+        48,
+        57,
+        90
+      ],
+      "gray_two_pin": 87,
+      "gray_pair_gap_m": 0.048575742114335296,
+      "gray_corner_gap_m": 0.06967809239402413,
+      "accepted_half_hidden": [],
+      "accepted_empty": 0
+    }
+  ],
+  "heldout": [
+    {
+      "seed": 412019,
+      "n": 100,
+      "color_accept_on_gray": 0,
+      "gray_abstentions": [
+        11,
+        43,
+        47,
+        61,
+        67,
+        68,
+        70,
+        71,
+        78,
+        88,
+        94
+      ],
+      "gray_two_pin": 89,
+      "gray_pair_gap_m": 0.043403541035950184,
+      "gray_corner_gap_m": 0.06043383252341301,
+      "accepted_half_hidden": [],
+      "accepted_empty": 0
+    },
+    {
+      "seed": 415027,
+      "n": 100,
+      "color_accept_on_gray": 0,
+      "gray_abstentions": [
+        2,
+        4,
+        9,
+        11,
+        14,
+        28,
+        33,
+        47,
+        66,
+        77,
+        78,
+        88
+      ],
+      "gray_two_pin": 88,
+      "gray_pair_gap_m": 0.04613343839533627,
+      "gray_corner_gap_m": 0.0652335295593366,
+      "accepted_half_hidden": [],
+      "accepted_empty": 0
+    },
+    {
+      "seed": 492035,
+      "n": 100,
+      "color_accept_on_gray": 0,
+      "gray_abstentions": [
+        4,
+        18,
+        29,
+        33,
+        34,
+        36,
+        55,
+        57,
+        65,
+        72,
+        78,
+        93
+      ],
+      "gray_two_pin": 88,
+      "gray_pair_gap_m": 0.045961115453392265,
+      "gray_corner_gap_m": 0.06500816178042441,
+      "accepted_half_hidden": [],
+      "accepted_empty": 0
+    },
+    {
+      "seed": 492041,
+      "n": 100,
+      "color_accept_on_gray": 0,
+      "gray_abstentions": [
+        5,
+        32,
+        35,
+        46,
+        53,
+        58,
+        63,
+        68,
+        80,
+        86,
+        98
+      ],
+      "gray_two_pin": 89,
+      "gray_pair_gap_m": 0.043489024210721254,
+      "gray_corner_gap_m": 0.06054607383906841,
+      "accepted_half_hidden": [],
+      "accepted_empty": 0
+    }
+  ]
+}

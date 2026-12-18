@@ -94,3 +94,9 @@
 - [scikit-learn 1.7.2，2025-09-09](https://pypi.org/project/scikit-learn/1.7.2/)、[多数表决技术说明](https://scikit-learn.org/stable/modules/ensemble.html#voting-classifier)、[该版投票实现](https://github.com/scikit-learn/scikit-learn/blob/1.7.2/sklearn/ensemble/_voting.py#L375-L397)，[BSD-3-Clause](https://github.com/scikit-learn/scikit-learn/blob/1.7.2/COPYING)。项目早于窗口，仅参考该版本的按类别计票。用 PyTorch 自行实现严格多数，分颜色、分机位处理三份已有权重，三种判断各一票时不改账。没有加入新依赖。分类器看到相同图像，不视作相互独立的传感器。
 
 [新的对照](MULTIVIEW.md)表明，三票能减少部分单个模型的漏判，但另两份单模型在所测相邻帧上同样没有错误。真实滑落多恢复一条的同时，侧路虚报多误扣一次。保留投票为诊断选项，继续使用原单模型作为基线。
+
+## 2026-12-17　RTX 4090 推理与 SimWeaver 原理重建
+
+[三年检索原件、版本、许可及取舍](evidence/SIMWEAVER_SOURCES.md)覆盖 2023-12-17 至 2026-12-17。为验证上一阶段 CPU 结果能否在 isaaclab 复算，保留原版 LeRobot 0.7.1 参考环境，独立实现指定 SmolVLA 权重的前向。对齐同一批 315 个查询和七个条件，另查单个观测的完整动作。归一化误差和首条动作都通过数值比对，采用该实现作为单卡离线推理入口。
+
+[实测报告](VLA4090.md)记录另一条独立路线。SimWeaver 作者仓库核查时只有 README。按论文缩小到已知矩形上的双点抓取、轨迹回放与视觉扰动，采用 PyTorch 约束求解、Warp 三机位渲染。保留已知角点和颜色定位基准。灰度补救在同输入和独立种子上验证后仍有拒识，单独保留。真实材料、自碰撞、双臂运动学和策略闭环留待有配套证据时验证。

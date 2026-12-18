@@ -1,0 +1,197 @@
+{
+  "rea": "7.2.0",
+  "system": "Linux",
+  "machine": "x86_64",
+  "torch": "2.7.0+cu128",
+  "command": "inspect-model-artifact --hash header --no-retain --json --detail complete",
+  "scope": "Fresh CLI per read; same Python host; OS caches uncontrolled. Includes digest, CLI, native checks. No timed imports of torch, version check or report write. Sampled RSS sum includes shared pages per process and can miss short peaks.",
+  "runs": [
+    {
+      "calls_per_file": 2,
+      "wall_s": 0.9775235739998607,
+      "cpu_s": 1.447123984,
+      "peak_rss_sum_bytes": 625876992,
+      "cli_including_decode_ms": [
+        498.31240000003163,
+        410.9523489998992
+      ]
+    },
+    {
+      "calls_per_file": 1,
+      "wall_s": 0.505458820000058,
+      "cpu_s": 0.7217562500000003,
+      "peak_rss_sum_bytes": 695701504,
+      "cli_including_decode_ms": [
+        240.11921700002858,
+        204.95987300000706
+      ]
+    },
+    {
+      "calls_per_file": 1,
+      "wall_s": 0.5210954980000224,
+      "cpu_s": 0.7557483490000001,
+      "peak_rss_sum_bytes": 738295808,
+      "cli_including_decode_ms": [
+        249.6103769999536,
+        210.18432899995787
+      ]
+    },
+    {
+      "calls_per_file": 2,
+      "wall_s": 0.9799765230000048,
+      "cpu_s": 1.4322990090000007,
+      "peak_rss_sum_bytes": 766611456,
+      "cli_including_decode_ms": [
+        496.09521100001075,
+        422.6666709998881
+      ]
+    }
+  ],
+  "facts": {
+    "model": {
+      "file": "model.pt",
+      "sha256": "8cb98fe61ee28ffc9ef580a539a79492738087948ab31789518a8bc034bfa566",
+      "format": "pytorch-zip",
+      "file_bytes": 1328403,
+      "header_sha256": "95311b745d3e766e1918a0adc231769e6ea019a8156ed560c5707fac523125e1",
+      "rea_bytes_per_call": 21038,
+      "tensors": 136,
+      "coverage": {
+        "header": "complete",
+        "tensor_data": "not-interpreted",
+        "array_values": "complete",
+        "tensor_ranges": "complete",
+        "storage_sizes": "complete"
+      },
+      "totals": {
+        "confidence": "derived",
+        "parameter_count": "322242",
+        "tensor_bytes": 1288968,
+        "by_type": [
+          {
+            "type": "float32",
+            "tensors": 136,
+            "parameter_count": "322242",
+            "bytes": 1288968
+          }
+        ]
+      },
+      "step": 3200,
+      "parameters": 321677,
+      "buffers": 565,
+      "projections": {
+        "model.generator.act_in.weight": [
+          64,
+          2
+        ],
+        "model.generator.act_out.weight": [
+          2,
+          64
+        ],
+        "model.generator.video_in.weight": [
+          64,
+          8
+        ],
+        "model.generator.video_out.weight": [
+          8,
+          64
+        ]
+      }
+    },
+    "demos": {
+      "file": "demos.safetensors",
+      "sha256": "9b42532d9d93ff0ef2a49f4e955f4ec2668886174879d766fb0fd026b1cacabc",
+      "format": "safetensors",
+      "file_bytes": 55645200,
+      "header_sha256": "bc30221835f7b8fbf972c76c07048f30fe05a6d726d7ad07ae8c4f780221600b",
+      "rea_bytes_per_call": 1000,
+      "tensors": 11,
+      "coverage": {
+        "header": "complete",
+        "tensor_data": "not-interpreted",
+        "array_values": "complete",
+        "tensor_ranges": "complete",
+        "storage_sizes": "complete"
+      },
+      "totals": {
+        "confidence": "derived",
+        "parameter_count": "30536000",
+        "tensor_bytes": 55644200,
+        "by_type": [
+          {
+            "type": "BOOL",
+            "tensors": 3,
+            "parameter_count": "48200",
+            "bytes": 48200
+          },
+          {
+            "type": "F32",
+            "tensors": 7,
+            "parameter_count": "8369400",
+            "bytes": 33477600
+          },
+          {
+            "type": "U8",
+            "tensors": 1,
+            "parameter_count": "22118400",
+            "bytes": 22118400
+          }
+        ]
+      },
+      "shapes": {
+        "attached": [
+          200,
+          80,
+          2
+        ],
+        "center_xy": [
+          200,
+          2
+        ],
+        "estimated_pose_xyyaw": [
+          200,
+          3
+        ],
+        "estimated_valid": [
+          200
+        ],
+        "friction": [
+          200
+        ],
+        "initial_rgb": [
+          200,
+          192,
+          192,
+          3
+        ],
+        "positions": [
+          200,
+          80,
+          13,
+          13,
+          3
+        ],
+        "state": [
+          200,
+          80,
+          8
+        ],
+        "target": [
+          200,
+          80,
+          8
+        ],
+        "valid": [
+          200,
+          80
+        ],
+        "yaw": [
+          200
+        ]
+      },
+      "valid_targets": 15800,
+      "episodes": 200,
+      "frames_per_episode": 80
+    }
+  }
+}
