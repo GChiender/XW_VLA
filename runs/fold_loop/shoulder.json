@@ -1,0 +1,30 @@
+[
+  {
+    "name": "A",
+    "seed": 702673,
+    "noise": 19218000,
+    "shift": 30,
+    "batch": 16,
+    "stride": 25,
+    "cycles": 26,
+    "side": 240,
+    "cases": [
+      "large.servo.branch.live.live.0",
+      "large.clock.branch.live.live.0"
+    ]
+  },
+  {
+    "name": "B",
+    "seed": 896221,
+    "noise": 20218000,
+    "shift": -30,
+    "batch": 16,
+    "stride": 25,
+    "cycles": 26,
+    "side": 240,
+    "cases": [
+      "large.servo.branch.live.live.0",
+      "large.clock.branch.live.live.0"
+    ]
+  }
+]

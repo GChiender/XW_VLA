@@ -1,0 +1,52 @@
+[
+  {
+    "name": "A",
+    "seed": 702673,
+    "noise": 19218000,
+    "shift": 30,
+    "batch": 16,
+    "stride": 25,
+    "cycles": 26,
+    "side": 240,
+    "cases": [
+      "vary.live.0",
+      "vary.live.30",
+      "vary.frozen.30",
+      "vary.live.0.servo.live.wrist",
+      "vary.live.30.servo.live.wrist",
+      "vary.live.30.servo.frozen.wrist",
+      "vary.frozen.30.servo.live.wrist",
+      "vary.blank.30.servo.live.wrist",
+      "vary.live.30.hold.live.wrist",
+      "vary.live.30.clock.live.wrist",
+      "large.live.0",
+      "large.live.0.servo.live.wrist",
+      "large.live.0.clock.live.wrist"
+    ]
+  },
+  {
+    "name": "B",
+    "seed": 896221,
+    "noise": 20218000,
+    "shift": -30,
+    "batch": 16,
+    "stride": 25,
+    "cycles": 26,
+    "side": 240,
+    "cases": [
+      "vary.live.0",
+      "vary.live.-30",
+      "vary.frozen.-30",
+      "vary.live.0.servo.live.wrist",
+      "vary.live.-30.servo.live.wrist",
+      "vary.live.-30.servo.frozen.wrist",
+      "vary.frozen.-30.servo.live.wrist",
+      "vary.blank.-30.servo.live.wrist",
+      "vary.live.-30.hold.live.wrist",
+      "vary.live.-30.clock.live.wrist",
+      "large.live.0",
+      "large.live.0.servo.live.wrist",
+      "large.live.0.clock.live.wrist"
+    ]
+  }
+]

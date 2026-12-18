@@ -1,0 +1,156 @@
+{
+  "data": {
+    "repo": "datasets/murobotics/handumi-towel-openarm-562-640",
+    "revision": "3e3ba6d1ab3b3490e4a9ced946374e84797d9860",
+    "license": "cc-by-4.0",
+    "files": {
+      "README.md": {
+        "sha256": "877052cccd1ebfaf0c4362f6dce4febf6188df17972194cc686f2b5bb87012de",
+        "size": 3668
+      },
+      "data/chunk-000/file-000.parquet": {
+        "sha256": "d1744e6023dbd5777fcf07eb8036b70ead5628034f3dfe8f63638c2ee358b1db",
+        "size": 100033
+      },
+      "data/chunk-000/file-001.parquet": {
+        "sha256": "cd8874e4b15815c17b1ad33d9c939439fa90511c5bf16a3137f18ada7463e754",
+        "size": 95613
+      },
+      "data/chunk-000/file-002.parquet": {
+        "sha256": "43dd78fa0067bbd2a4adfa17cb3860d6e80f680c46bc795ce110cc938b70357f",
+        "size": 84323
+      },
+      "data/chunk-000/file-003.parquet": {
+        "sha256": "2a378d4f2e66ad87ee38bf11f821a5e97d75387ff3434c3df7e7c1b920c18a45",
+        "size": 91964
+      },
+      "data/chunk-000/file-004.parquet": {
+        "sha256": "6c6dd0006f742910d54554d1aec364f5200875c2ac3e41cd64a26e3a8937a89f",
+        "size": 77267
+      },
+      "data/chunk-000/file-005.parquet": {
+        "sha256": "1471252d11fcc54a731f67299c90e2ee404dd58be310bc38cfd34f70849200d3",
+        "size": 69687
+      },
+      "data/chunk-000/file-006.parquet": {
+        "sha256": "d6379af18cf591310a47f42663c757dae7a70c1910a545493fc919a7a29770ac",
+        "size": 69728
+      },
+      "data/chunk-000/file-007.parquet": {
+        "sha256": "f6bbbea3c765f8e90cc9f94b7aecb8811704b15bc1d13afdcd77b49d4eb89f45",
+        "size": 68429
+      },
+      "data/chunk-000/file-008.parquet": {
+        "sha256": "3b97ddeb5db3f6e7d6539c1ac6169c75364f4d6c20c878ecfc6a4596be60d9e1",
+        "size": 69277
+      },
+      "data/chunk-000/file-009.parquet": {
+        "sha256": "67f5e584d6b166154e50dbe00d0b389d6803f70bbae7026ae7475b403e25d328",
+        "size": 98304
+      },
+      "meta/build_manifest.json": {
+        "sha256": "497c8ddf3d99112967863592a9fab47bbc7014d4fd2c3899e69501d6996cd500",
+        "size": 2063
+      },
+      "meta/calibrations/000000.json": {
+        "sha256": "ac6f8c5be08a85c0865e39849438e8f5edc97dd45273099793ccf584975d0a2e",
+        "size": 1443
+      },
+      "meta/calibrations/openarm_v1.urdf": {
+        "sha256": "4332ac05af88a5d041c211b8b5c6ae622074d24323642e91ba5ce0b40f604517",
+        "size": 30215
+      },
+      "meta/calibrations/openarmv1.yaml": {
+        "sha256": "a6066f813eeecbc181582b768af16aafdf551a77dc24f04a289386c671787f6b",
+        "size": 2448
+      },
+      "meta/calibrations/table.yaml": {
+        "sha256": "b525b2cd8e7d3ec92d8c69181a8640547030ac8910ca281a4081eeb30b5e9b49",
+        "size": 728
+      },
+      "meta/episodes/chunk-000/file-000.parquet": {
+        "sha256": "b64a0f7c1aa709793928e557f3977283d230c9f520ca33530b55e20eb2db8a46",
+        "size": 1554343
+      },
+      "meta/info.json": {
+        "sha256": "94bdfcbad864d3356a0381b3f7e06549de0e7c152fc294ab43deddb242608537",
+        "size": 36596
+      },
+      "meta/stats.json": {
+        "sha256": "9d085208cdb68b664fc23ef588de415588302814fcf555250ac8be9a8415fcc7",
+        "size": 22391
+      },
+      "meta/tasks.parquet": {
+        "sha256": "e7e69768b368e90744052a79cc3bf7c349be046d1e891d66b918378869fecf8f",
+        "size": 2088
+      },
+      "videos/observation.images.left/chunk-000/file-000.mp4": {
+        "sha256": "a7144e8945514cae3276c2a49270628e039841a81cc2f5f88e75a027000b3e4c",
+        "size": 37753225
+      },
+      "videos/observation.images.right/chunk-000/file-000.mp4": {
+        "sha256": "828069f1e718bcee9c8dceee7bcb98c1d804f7230aea95dfa39dc85fcfac2725",
+        "size": 39873201
+      },
+      "videos/observation.images.top/chunk-000/file-000.mp4": {
+        "sha256": "923f11c5f4280e41b0878c4c10aa520421d050058ef9475ec75616ae9803c490",
+        "size": 102358572
+      }
+    }
+  },
+  "policy": {
+    "repo": "NONHUMAN-RESEARCH/handumi-openarm-562-640-pi05",
+    "revision": "86abb66ab96051f67aaca41e235adf69c6bf5b93",
+    "license": "apache-2.0",
+    "files": {
+      "README.md": {
+        "sha256": "2eb1928d0c8dfe8163eb8fece30e200e78bcf70fb11bcf9a8af9b3577ac7d544",
+        "size": 6053
+      },
+      "config.json": {
+        "sha256": "72e64bdb20d8cbe2ce5f723713eddaeb27df95d493247733ed20815f6c0e2ddc",
+        "size": 3230
+      },
+      "model.safetensors": {
+        "sha256": "51c6df0d011b41ab0ae766a67846403ac8aa4cef102f1bba6a326aa2b94aa39e",
+        "size": 9354050784
+      },
+      "policy_postprocessor.json": {
+        "sha256": "507b54aad2850805ca8a291a912409dd664b94622ed17af8c4a6d7f242ae4715",
+        "size": 780
+      },
+      "policy_postprocessor_step_0_unnormalizer_processor.safetensors": {
+        "sha256": "7413b4be9b43d46fe630906e3c929419efaea352754e56df002d98d1d4caffe7",
+        "size": 10888
+      },
+      "policy_preprocessor.json": {
+        "sha256": "91be55bc98bc1a58a2cad478ec2d03277f0b993702f4750b10f6b9775c50e9cd",
+        "size": 2011
+      },
+      "policy_preprocessor_step_3_normalizer_processor.safetensors": {
+        "sha256": "ca960d91ad0ecdae4e74ae0295f04bfa73dbfc673a8cbbe5f6e721d4d9facde2",
+        "size": 10896
+      },
+      "resolved_config.yaml": {
+        "sha256": "2dab4f654729c781b35cc3cb6d392740d6befa6cad4ae1bfd379384f31cc6977",
+        "size": 7368
+      },
+      "tokenizer/tokenizer.json": {
+        "sha256": "7336bb4ce016bf8543de94e3a17c3d6ca502a6fc8628fec6ed88893639d7a296",
+        "size": 34387384
+      },
+      "tokenizer/tokenizer_config.json": {
+        "sha256": "968bae7725ec965d9feb18214ed348a9203c857a32cd11ff6b9680f9e53bca77",
+        "size": 693
+      },
+      "train_config.json": {
+        "sha256": "9909d28f22f577f32f21a116dbdb1000a716424940e5109051581e1a4742b5b1",
+        "size": 11689
+      },
+      "training_config.yaml": {
+        "sha256": "76071ea66458cd7207dfde9d04917c0075f96cb987a88d2490327a203ba8ac70",
+        "size": 6405
+      }
+    }
+  }
+}

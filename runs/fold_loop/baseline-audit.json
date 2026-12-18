@@ -1,0 +1,33 @@
+{
+  "published": {
+    "episodes": 200,
+    "sha256": "9b42532d9d93ff0ef2a49f4e955f4ec2668886174879d766fb0fd026b1cacabc",
+    "equal": {
+      "409017": {
+        "state": true,
+        "target": true,
+        "valid": true,
+        "positions": true,
+        "attached": true,
+        "center_xy": true,
+        "yaw": true,
+        "friction": true
+      },
+      "409117": {
+        "state": true,
+        "target": true,
+        "valid": true,
+        "positions": true,
+        "attached": true,
+        "center_xy": true,
+        "yaw": true,
+        "friction": true
+      }
+    }
+  },
+  "replay": {
+    "n": 129,
+    "sha256": "25020195263e84e91d3ef9e65a28b2d4f0cbb89345f388c3f2d222ad863d4178",
+    "metrics_recomputed": true
+  }
+}

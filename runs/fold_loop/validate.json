@@ -1,0 +1,62 @@
+[
+  {
+    "name": "C",
+    "seed": 1574819,
+    "noise": 32100000,
+    "shift": 30,
+    "batch": 16,
+    "stride": 25,
+    "cycles": 26,
+    "side": 240,
+    "cases": [
+      "large.pi05.base.live.live.0",
+      "large.servo.base.live.live.0",
+      "large.servo.project.live.live.0",
+      "large.servo.combined.live.live.0",
+      "large.servo.branch.live.live.0",
+      "large.clock.base.live.live.0",
+      "large.clock.branch.live.live.0",
+      "large.servo.branch.live.live.30",
+      "large.servo.branch.frozen.live.30",
+      "large.servo.branch.live.frozen.30",
+      "large.servo.branch.blank.live.30",
+      "large.servo.branch.black.live.30",
+      "large.hold.branch.live.live.30",
+      "large.clock.branch.live.live.30",
+      "vary.pi05.base.live.live.30",
+      "vary.servo.base.live.live.30",
+      "vary.servo.branch.live.live.30",
+      "vary.clock.branch.live.live.30"
+    ]
+  },
+  {
+    "name": "D",
+    "seed": 1783049,
+    "noise": 34200000,
+    "shift": -30,
+    "batch": 16,
+    "stride": 25,
+    "cycles": 26,
+    "side": 240,
+    "cases": [
+      "large.pi05.base.live.live.0",
+      "large.servo.base.live.live.0",
+      "large.servo.project.live.live.0",
+      "large.servo.combined.live.live.0",
+      "large.servo.branch.live.live.0",
+      "large.clock.base.live.live.0",
+      "large.clock.branch.live.live.0",
+      "large.servo.branch.live.live.-30",
+      "large.servo.branch.frozen.live.-30",
+      "large.servo.branch.live.frozen.-30",
+      "large.servo.branch.blank.live.-30",
+      "large.servo.branch.black.live.-30",
+      "large.hold.branch.live.live.-30",
+      "large.clock.branch.live.live.-30",
+      "vary.pi05.base.live.live.-30",
+      "vary.servo.base.live.live.-30",
+      "vary.servo.branch.live.live.-30",
+      "vary.clock.branch.live.live.-30"
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "name": "A",
+    "seed": 702673,
+    "noise": 19218000,
+    "shift": 30,
+    "batch": 16,
+    "stride": 25,
+    "cycles": 26,
+    "side": 240,
+    "cases": [
+      "large.clock.envelope.live.live.0",
+      "large.servo.combined.live.live.0",
+      "large.servo.forecast.live.live.0",
+      "large.servo.envelope.live.live.0"
+    ]
+  },
+  {
+    "name": "B",
+    "seed": 896221,
+    "noise": 20218000,
+    "shift": -30,
+    "batch": 16,
+    "stride": 25,
+    "cycles": 26,
+    "side": 240,
+    "cases": [
+      "large.clock.envelope.live.live.0",
+      "large.servo.combined.live.live.0",
+      "large.servo.forecast.live.live.0",
+      "large.servo.envelope.live.live.0"
+    ]
+  }
+]

@@ -20,7 +20,7 @@ DT = 1 / 30
 THICKNESS = 0.002  # m, two-layer support proxy
 
 
-def _scene(batch, seed, device, n):
+def _scene(batch, seed, device, n, width=WIDTH, length=LENGTH):
     # Draw once on CPU to share scene parameters between CPU and CUDA.
     rng = torch.Generator(device="cpu").manual_seed(seed)
     samples = torch.rand((batch, 4), generator=rng, device="cpu").to(device)
@@ -28,7 +28,7 @@ def _scene(batch, seed, device, n):
     yaw = (samples[:, 2] - 0.5) * 0.48
     friction = samples[:, 3] * 0.35 + 0.65
     u = torch.linspace(-0.5, 0.5, n, device=device)
-    y, x = torch.meshgrid(u * LENGTH, u * WIDTH, indexing="ij")
+    y, x = torch.meshgrid(u * length, u * width, indexing="ij")
     c, s = yaw.cos()[:, None], yaw.sin()[:, None]
     x, y = x.flatten(), y.flatten()
     xy = torch.stack((x * c - y * s, x * s + y * c), -1) + center[:, None]
@@ -52,7 +52,7 @@ def _trajectory(rest, n, steps):
     return p, close.expand(len(rest), -1, 2).clone()
 
 
-def _links(n, device):
+def _links(n, device, width=WIDTH, depth=LENGTH):
     row, col = torch.meshgrid(torch.arange(n), torch.arange(n), indexing="ij")
     offsets = torch.tensor(
         [
@@ -73,7 +73,7 @@ def _links(n, device):
     ij = torch.stack((row.flatten(), col.flatten()), 1)[:, None] + offsets
     valid = ((ij >= 0) & (ij < n)).all(-1)
     index = (ij[..., 0] * n + ij[..., 1]).masked_fill(~valid, 0)
-    length = torch.linalg.vector_norm(offsets.float() * torch.tensor([LENGTH, WIDTH]), dim=-1) / (n - 1)
+    length = torch.linalg.vector_norm(offsets.float() * torch.tensor([depth, width]), dim=-1) / (n - 1)
     k = valid * torch.tensor([1.0] * 4 + [0.65] * 4 + [0.08] * 4)
     return index.to(device), length.to(device), k.to(device)
 
@@ -93,7 +93,7 @@ def _close(p, jaw, n, nonlocal_node):
     return ((jaw - corners).square().sum(-1) <= CAPTURE**2) & ~blocked
 
 
-def _floor(q, n):
+def _floor(q, n, width=WIDTH, length=LENGTH):
     """One-sided support from table-bound particles of the distal half.
 
     Discs covering half a grid diagonal approximate near-table bottom-layer
@@ -101,13 +101,139 @@ def _floor(q, n):
     """
     m = n * (n // 2)
     top, bottom = q[:, :m], q[:, -m:]
-    radius = math.hypot(WIDTH, LENGTH) / (2 * (n - 1))
+    radius = math.hypot(width, length) / (2 * (n - 1))
     distance = torch.cdist(top[..., :2], bottom[..., :2], compute_mode="donot_use_mm_for_euclid_dist")
     overlap = (distance < radius) & (bottom[:, None, :, 2] <= THICKNESS)
     support = bottom[:, None, :, 2].clamp_min(0) + THICKNESS
     floor = torch.zeros_like(q[..., 2])
     floor[:, :m] = (support * overlap).amax(-1)
     return floor
+
+
+class LiveCloth:
+    """Incremental state for actions selected *after* observing the previous state."""
+
+    def __init__(
+        self,
+        batch,
+        *,
+        seed=0,
+        device="cpu",
+        n=13,
+        width=WIDTH,
+        length=LENGTH,
+        center=(0.0, 0.0),
+        spread=1.0,
+        angle=0.0,
+    ):
+        if (
+            not isinstance(batch, int)
+            or batch < 1
+            or n < 3
+            or width <= 0
+            or length <= 0
+            or spread < 0
+            or len(center) != 2
+            or not all(math.isfinite(x) for x in (width, length, *center, spread, angle))
+        ):
+            raise ValueError("invalid cloth dimensions or initial pose")
+        self.n, self.width, self.length = n, width, length
+        p, xy, yaw, self.friction = _scene(batch, seed, device, n, width, length)
+        if spread != 1.0 or angle != 0.0:
+            local = p[..., :2] - xy[:, None]
+            c, s = (yaw * (spread - 1) + angle).cos()[:, None], (yaw * (spread - 1) + angle).sin()[:, None]
+            x, y = local.unbind(-1)
+            p[..., :2] = torch.stack([c * x - s * y, c * y + s * x], -1) + spread * xy[:, None]
+        p[..., :2] += p.new_tensor(center)
+        self.p = p
+        self.links = _links(n, device, width, length)
+        self.limit = torch.linalg.vector_norm(p[:, :, None] - p[:, None, : n : n - 1], dim=-1)
+        self.nonlocal_nodes = _nonlocal_nodes(n, device)
+        self.gravity = p.new_tensor([0.0, 0.0, -9.81 * (DT / 8) ** 2])
+        self.held = None
+
+    @property
+    def mesh(self):
+        return self.p.reshape(len(self.p), self.n, self.n, 3)
+
+    def _check(self, jaw, closed):
+        if (
+            jaw.shape != (len(self.p), 2, 3)
+            or closed.shape != (len(self.p), 2)
+            or closed.dtype != torch.bool
+            or not (torch.isfinite(jaw) & (jaw[..., 2:] >= 0)).all()
+            or jaw.dtype != self.p.dtype
+            or self.p.device != jaw.device
+            or self.p.device != closed.device
+        ):
+            raise ValueError("bad gripper state")
+
+    def start(self, jaw, closed):
+        self._check(jaw, closed)
+        if self.held is not None:
+            raise ValueError("already started")
+        self.held = closed & _close(self.p, jaw, self.n, self.nonlocal_nodes)
+        self.offset = self.p[:, : self.n : self.n - 1] - jaw
+        self.velocity = torch.zeros_like(self.p)
+        self.closed = closed.clone()
+
+    def shift(self, xy):
+        if (
+            self.held is None
+            or self.held.any()
+            or xy.shape != (len(self.p), 2)
+            or not torch.isfinite(xy).all()
+        ):
+            raise ValueError("can only shift an unattached sheet")
+        self.p[..., :2] = self.p[..., :2] + xy[:, None]
+
+    @torch.no_grad()
+    def step(self, jaw, closed):
+        if self.held is None:
+            raise ValueError("start before advancing")
+        self._check(jaw, closed)
+        n, p, velocity, held, offset = self.n, self.p, self.velocity, self.held, self.offset
+        limit, friction, gravity, nonlocal_nodes = (
+            self.limit,
+            self.friction,
+            self.gravity,
+            self.nonlocal_nodes,
+        )
+        index, length, k = self.links
+        substeps = 8
+        h = DT / substeps
+        start = p[:, : n : n - 1].clone()
+        closing = closed & ~self.closed
+        held = (held & closed) | (closing & _close(p, jaw, n, nonlocal_nodes))
+        offset = torch.where(closing[..., None], start - jaw, offset)
+        end = jaw + offset
+        for j in range(1, substeps + 1):
+            pin = torch.lerp(start, end, j / substeps)
+            q = p + velocity * (0.99 * h) + gravity
+            for _ in range(5):
+                corners = q[:, : n : n - 1]
+                corners.copy_(torch.where(held[..., None], pin, corners))
+                d = q[:, index] - q[:, :, None]
+                dist = torch.linalg.vector_norm(d, dim=-1).clamp_min_(1e-8)
+                correction = (1 - length / dist) * k
+                q = q + (correction[..., None] * d).sum(2) * 0.2
+            d = q[:, :, None] - pin[:, None]
+            dist = torch.linalg.vector_norm(d, dim=-1).clamp_min_(1e-8)
+            excess = (1 - limit / dist).clamp_min_(0) * held[:, None]
+            count = (excess > 0).sum(2, keepdim=True).clamp_min_(1)
+            q -= (excess[..., None] * d).sum(2) / count
+            floor = _floor(q, n, self.width, self.length)
+            # Coulomb projection uses penetration depth as normal correction.
+            tangential = q[..., :2] - p[..., :2]
+            norm = torch.linalg.vector_norm(tangential, dim=-1).clamp_min_(1e-8)
+            slip = ((floor - q[..., 2]) * friction[:, None] / norm).clamp_(0, 1)
+            q[..., :2] -= slip[..., None] * tangential
+            corners = q[:, : n : n - 1]
+            corners.copy_(torch.where(held[..., None], pin, corners))
+            q[..., 2] = torch.maximum(q[..., 2], floor)
+            velocity = (q - p) / h
+            p = q
+        self.p, self.velocity, self.held, self.offset, self.closed = p, velocity, held, offset, closed.clone()
 
 
 @torch.no_grad()
@@ -138,55 +264,16 @@ def simulate(batch=8, *, seed=0, device="cpu", grasp=True, n=13, steps=80, repla
             raise ValueError("grippers must be finite and at or above the table")
     if not grasp:
         closed = torch.zeros_like(closed)
-    index, length, k = _links(n, device)
-    # Long-range constraints. An unstretched path along the rest sheet
-    # upper-bounds the straight distance to each attached corner.
-    limit = torch.linalg.vector_norm(p[:, :, None] - p[:, None, : n : n - 1], dim=-1)
+    scene = LiveCloth(batch, seed=seed, device=device, n=n)
+    scene.start(jaw[:, 0], closed[:, 0])
     history = p.new_empty(batch, steps, n * n, 3)
     attached = torch.empty_like(closed)
-    history[:, 0] = p
-    nonlocal_nodes = _nonlocal_nodes(n, device)
-    held = closed[:, 0] & _close(p, jaw[:, 0], n, nonlocal_nodes)
-    attached[:, 0] = held
-    offset = p[:, : n : n - 1] - jaw[:, 0]
-    velocity = torch.zeros_like(p)
-    substeps = 8
-    h = DT / substeps
-    gravity = p.new_tensor([0.0, 0.0, -9.81 * h**2])
+    history[:, 0] = scene.p
+    attached[:, 0] = scene.held
     for t in range(1, steps):
-        start = p[:, : n : n - 1].clone()
-        closing = closed[:, t] & ~closed[:, t - 1]
-        held = (held & closed[:, t]) | (closing & _close(p, jaw[:, t], n, nonlocal_nodes))
-        attached[:, t] = held
-        offset = torch.where(closing[..., None], start - jaw[:, t], offset)
-        end = jaw[:, t] + offset
-        for j in range(1, substeps + 1):
-            pin = torch.lerp(start, end, j / substeps)
-            q = p + velocity * (0.99 * h) + gravity
-            for _ in range(5):
-                corners = q[:, : n : n - 1]
-                corners.copy_(torch.where(held[..., None], pin, corners))
-                d = q[:, index] - q[:, :, None]
-                dist = torch.linalg.vector_norm(d, dim=-1).clamp_min_(1e-8)
-                correction = (1 - length / dist) * k
-                q = q + (correction[..., None] * d).sum(2) * 0.2
-            d = q[:, :, None] - pin[:, None]
-            dist = torch.linalg.vector_norm(d, dim=-1).clamp_min_(1e-8)
-            excess = (1 - limit / dist).clamp_min_(0) * held[:, None]
-            count = (excess > 0).sum(2, keepdim=True).clamp_min_(1)
-            q -= (excess[..., None] * d).sum(2) / count
-            floor = _floor(q, n)
-            # Coulomb projection uses penetration depth as normal correction.
-            tangential = q[..., :2] - p[..., :2]
-            norm = torch.linalg.vector_norm(tangential, dim=-1).clamp_min_(1e-8)
-            slip = ((floor - q[..., 2]) * friction[:, None] / norm).clamp_(0, 1)
-            q[..., :2] -= slip[..., None] * tangential
-            corners = q[:, : n : n - 1]
-            corners.copy_(torch.where(held[..., None], pin, corners))
-            q[..., 2] = torch.maximum(q[..., 2], floor)
-            velocity = (q - p) / h
-            p = q
-        history[:, t] = p
+        scene.step(jaw[:, t], closed[:, t])
+        history[:, t] = scene.p
+        attached[:, t] = scene.held
     return dict(
         positions=history.view(batch, steps, n, n, 3),
         grippers=jaw,

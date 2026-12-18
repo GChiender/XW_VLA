@@ -1,0 +1,66 @@
+{
+  "K/common.25": {
+    "before": "641e636a7f366a472a2140078281ab30afb9d385bd927e299a4a6b713b049fdb",
+    "after": "78639ef11234b7ce9adb61e8cb6cd90df32bb3e0992d5d2866bc1c748c681278",
+    "changed": [],
+    "max_delta_m": 0.0
+  },
+  "K/common.10": {
+    "before": "7d9b4c18589b587ee21e3d4ba73a495eb3792e34a777b735a4277b16501adb17",
+    "after": "44dc9eb3668a68e443c0cf88029cdd8b0e41fad9d3259f0c929e3c5c2f05140f",
+    "changed": [
+      "jaw",
+      "tip"
+    ],
+    "max_delta_m": 8.940696716308594e-08,
+    "max_original_prefix_delta_m": 8.940696716308594e-08
+  },
+  "K/varied.25": {
+    "before": "53a46fe1e84c4d125a128f5360b96ea869b4eb8242b73a2fcc27fafdf510fd02",
+    "after": "0dc19bad0b3a9feeeb8f6158eea77384c2e112c9734c7e6efbfe38511ada0ae1",
+    "changed": [],
+    "max_delta_m": 0.0
+  },
+  "K/varied.10": {
+    "before": "f402527399c2a6c650cc084761b437657681e11f140f681320a0ec361f0b7479",
+    "after": "fb9f3aa7fc0759f46896e3f23f9694e41efc4e319169ee25979fd49a36b860ed",
+    "changed": [
+      "jaw",
+      "tip"
+    ],
+    "max_delta_m": 1.1920928955078125e-07,
+    "max_original_prefix_delta_m": 8.940696716308594e-08
+  },
+  "L/common.25": {
+    "before": "23c80831f759c85f46303e7ce01e32392162c4a98a435c2938271fd6fca5ae52",
+    "after": "b2278f6806175ff2adb910eccd73a0dfc9c574d642d7894be57ce406141216bf",
+    "changed": [],
+    "max_delta_m": 0.0
+  },
+  "L/common.10": {
+    "before": "b8dce9f3d613a639b17fbdaf1e535dc76f8f6feffbf1227f727087e06e1948ce",
+    "after": "c29d3b8a072e6a43c8acf076a17ce060df630899381ff30fe0a520674ecf7efc",
+    "changed": [
+      "jaw",
+      "tip"
+    ],
+    "max_delta_m": 8.940696716308594e-08,
+    "max_original_prefix_delta_m": 5.960464477539063e-08
+  },
+  "L/varied.25": {
+    "before": "78e743fd836ff2c02b1e1b47e15323497d8117ee381fd4eb519ed661b1e9d3ad",
+    "after": "9ec993a69c0853e02f15fac9e005c8d756197e099f9e9bea4b2e6b31d48fb43b",
+    "changed": [],
+    "max_delta_m": 0.0
+  },
+  "L/varied.10": {
+    "before": "dd7a51291be4ae760aec3b987fd7a768e93cc2526fbe8be20a14857ec60fc6b4",
+    "after": "f9e462ba5743905ff4785f963b9ccd2058c18cfe94e78abd65f153b9c4189d26",
+    "changed": [
+      "jaw",
+      "tip"
+    ],
+    "max_delta_m": 1.1920928955078125e-07,
+    "max_original_prefix_delta_m": 8.940696716308594e-08
+  }
+}

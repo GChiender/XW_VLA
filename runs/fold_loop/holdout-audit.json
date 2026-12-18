@@ -1,0 +1,210 @@
+{
+  "A/large.live.0": {
+    "n": 16,
+    "sha256": "ab1777b7e1aa0a8aa19762d4501dd6a982ae54c781d56817f218a5584e12d9fb",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": false
+  },
+  "A/large.live.0.clock.live.wrist": {
+    "n": 16,
+    "sha256": "024cded42e7e6ea12b7d0965ae79b3a04174abe2f97a1a4ac5dea5d8711d72bd",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "A/large.live.0.servo.live.wrist": {
+    "n": 16,
+    "sha256": "80d6dca5c8171640acf9c3940464c8636dfcc5de4bf20ef771961588a08ddf4a",
+    "screen": 8,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "A/vary.blank.30.servo.live.wrist": {
+    "n": 16,
+    "sha256": "b99e2fe7d0e2202b0b225ffa647f3581a1cb75656d1bdda622abb00302dd387b",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "A/vary.frozen.30": {
+    "n": 16,
+    "sha256": "97a431e172c3d5f05c100f3be3f1e6b190d08f086ad39263ac37df420f37cabe",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": false
+  },
+  "A/vary.frozen.30.servo.live.wrist": {
+    "n": 16,
+    "sha256": "d82cb83a79fb5277da6e6eb56ffd8d73da929b5fadef1696cbb2e58d82f1520b",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "A/vary.live.0": {
+    "n": 16,
+    "sha256": "3fdc63b6542dd767827929c138ceeed61e9836bf1fc2f7a8f048ec65217bd540",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": false
+  },
+  "A/vary.live.0.servo.live.wrist": {
+    "n": 16,
+    "sha256": "f9806ef695daff9254895b54052e2054df95dba3ead7f4d85fc0a6b4abfdaf74",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "A/vary.live.30": {
+    "n": 16,
+    "sha256": "54938622d6c911cf027715b5850cdd6eab8ea222b6d9d2b5a6994ede06c05410",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": false
+  },
+  "A/vary.live.30.clock.live.wrist": {
+    "n": 16,
+    "sha256": "4eec6c518fa9f3049c6e09f2abf78c9fa12cb0a07244bf953d1cd8a56690e020",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "A/vary.live.30.hold.live.wrist": {
+    "n": 16,
+    "sha256": "1d0ef0102afd10578137f995b6aad534f359af1c4729d1f4704890bb6327dfe5",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "A/vary.live.30.servo.frozen.wrist": {
+    "n": 16,
+    "sha256": "7e195de59f7c3aea68540aa9c1df9b100afc17bc81dd647ebbed17dcb7aa2278",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "A/vary.live.30.servo.live.wrist": {
+    "n": 16,
+    "sha256": "215ffdb0e91bfa03782fb01b2054adac6a28ad6c5b1fb71370920b45644e8c33",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "B/large.live.0": {
+    "n": 16,
+    "sha256": "655384f97ff90cb20ff9ffd88e4194929e583af4141241ce448e6e2ee1b5fd41",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": false
+  },
+  "B/large.live.0.clock.live.wrist": {
+    "n": 16,
+    "sha256": "698832737f0631054ab36664c25317eeb7338315d713c917722687ebd63ed473",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "B/large.live.0.servo.live.wrist": {
+    "n": 16,
+    "sha256": "3678874d37533f285b365db2ec7bac9a81dbd1354e3dacf0e1312d179ab888bb",
+    "screen": 9,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "B/vary.blank.-30.servo.live.wrist": {
+    "n": 16,
+    "sha256": "894cd7776d78c0387656f9172bc3e1b37f97e297be0da75910432df4a9018e62",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "B/vary.frozen.-30": {
+    "n": 16,
+    "sha256": "0519b3e433768b0ffad124d4ee575486162c8af69bea819c0ac8a2a4057ce43e",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": false
+  },
+  "B/vary.frozen.-30.servo.live.wrist": {
+    "n": 16,
+    "sha256": "8e1c57f1f93889d2c6aacf06669b7f9d31adc6a8fda68b622806c11219586788",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "B/vary.live.-30": {
+    "n": 16,
+    "sha256": "51489491bdc9c250423482c76dc1fb7e0122d93d44063aceeacbc1bdd68e7601",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": false
+  },
+  "B/vary.live.-30.clock.live.wrist": {
+    "n": 16,
+    "sha256": "e371b86b8ce1064c5686495a68addb9eed64406000f7011edc3cf685ad647fe9",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "B/vary.live.-30.hold.live.wrist": {
+    "n": 16,
+    "sha256": "9a0fe9603c78d65473c7eca4bbc3acd98fbd232ead06ca6a4c1bc49806d13aad",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "B/vary.live.-30.servo.frozen.wrist": {
+    "n": 16,
+    "sha256": "9d22c921f8e473a6e122559765a48f10d554d600f8308e98a8d6b064db56cb1d",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "B/vary.live.-30.servo.live.wrist": {
+    "n": 16,
+    "sha256": "7f173a682df4dedac0a7506dd1008ca746328b327ad0699b339bd13846eee635",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "B/vary.live.0": {
+    "n": 16,
+    "sha256": "ea4a8dc3bafd0b290e93a6c23d0522184940bf94038ac9e4539524af540b2d56",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": false
+  },
+  "B/vary.live.0.servo.live.wrist": {
+    "n": 16,
+    "sha256": "6801ceb0c8c9756e86d96dc654359bacc5be7aba357e7cad97891dc38321f4df",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  }
+}

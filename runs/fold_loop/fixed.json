@@ -1,0 +1,60 @@
+[
+  {
+    "name": "E",
+    "seed": 3118799,
+    "noise": 41500000,
+    "batch": 16,
+    "cycles": 26,
+    "stride": 25,
+    "side": 240,
+    "cases": [
+      "large.select.none",
+      "large.select.left",
+      "large.select.right"
+    ]
+  },
+  {
+    "name": "F",
+    "seed": 3511277,
+    "noise": 44500000,
+    "batch": 16,
+    "cycles": 26,
+    "stride": 25,
+    "side": 240,
+    "cases": [
+      "large.select.none",
+      "large.select.left",
+      "large.select.right"
+    ]
+  },
+  {
+    "name": "G",
+    "seed": 5029919,
+    "noise": 61210000,
+    "batch": 16,
+    "cycles": 26,
+    "stride": 25,
+    "side": 240,
+    "cases": [
+      "large.select.none",
+      "large.select.left",
+      "large.select.right",
+      "large.select.both"
+    ]
+  },
+  {
+    "name": "H",
+    "seed": 5689709,
+    "noise": 63510000,
+    "batch": 16,
+    "cycles": 26,
+    "stride": 25,
+    "side": 240,
+    "cases": [
+      "large.select.none",
+      "large.select.left",
+      "large.select.right",
+      "large.select.both"
+    ]
+  }
+]

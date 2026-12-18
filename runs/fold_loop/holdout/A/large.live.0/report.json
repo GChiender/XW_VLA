@@ -1,0 +1,1037 @@
+{
+  "config": {
+    "kind": "pi05",
+    "sensor": null,
+    "mount": null,
+    "scene": {
+      "width": 0.36,
+      "length": 0.48,
+      "center": [
+        0.0,
+        0.0
+      ],
+      "spread": 1.0,
+      "angle": 0.0
+    },
+    "seed": 702673,
+    "noise": [
+      19218000,
+      19219000,
+      19220000,
+      19221000,
+      19222000,
+      19223000,
+      19224000,
+      19225000,
+      19226000,
+      19227000,
+      19228000,
+      19229000,
+      19230000,
+      19231000,
+      19232000,
+      19233000
+    ],
+    "mode": "live",
+    "body_mode": "live",
+    "instruction": "Fold the yellow towel",
+    "shift": 0.0,
+    "side": 240,
+    "batch": 16,
+    "cycles": 26,
+    "stride": 25,
+    "seconds": 26.37430793599924,
+    "python": "3.11.16",
+    "warp": "1.17.0",
+    "simulation_peak_bytes": 70123520,
+    "model": {
+      "python": "3.12.14",
+      "torch": "2.11.0+cu130",
+      "lerobot": "0.7.1",
+      "transformers": "5.22.2",
+      "device": "NVIDIA GeForce RTX 4090",
+      "weights": 813,
+      "chunk": 50
+    },
+    "sources": {
+      "data": "3e3ba6d1ab3b3490e4a9ced946374e84797d9860",
+      "policy": "86abb66ab96051f67aaca41e235adf69c6bf5b93"
+    },
+    "torch": "2.7.0+cu128",
+    "device": "NVIDIA GeForce RTX 4090",
+    "elapsed_note": "includes scene, IPC, rendering, worker and trace transfer"
+  },
+  "rows": [
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        true
+      ],
+      "closing_at": [
+        [],
+        [
+          136,
+          187,
+          270,
+          473
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          260.39892578125,
+          255.15463256835938,
+          248.8603057861328,
+          254.62022399902344
+        ]
+      ],
+      "closest_mm": [
+        141.56089782714844,
+        228.47364807128906
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        480.0000305175781,
+        480.0000305175781
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 9.5367431640625e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 178,
+      "slew_frames": 0
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        false
+      ],
+      "closing_at": [
+        [],
+        [
+          153,
+          425,
+          468,
+          624
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          266.5836486816406,
+          262.3444519042969,
+          267.0904846191406,
+          245.66526794433594
+        ]
+      ],
+      "closest_mm": [
+        244.18795776367188,
+        235.89266967773438
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        480.0,
+        480.0
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 8.344650268554688e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 310,
+      "slew_frames": 1
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        false
+      ],
+      "closing_at": [
+        [],
+        [
+          150,
+          187,
+          446
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          218.1387939453125,
+          224.62106323242188,
+          282.75439453125
+        ]
+      ],
+      "closest_mm": [
+        236.5906524658203,
+        212.89324951171875
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        480.0,
+        480.0
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 4.76837158203125e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 250,
+      "slew_frames": 0
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        false
+      ],
+      "closing_at": [
+        [],
+        [
+          123,
+          550
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          208.63282775878906,
+          240.6039581298828
+        ]
+      ],
+      "closest_mm": [
+        255.87242126464844,
+        202.84820556640625
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        479.99993896484375,
+        480.0
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 5.960464477539062e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 244,
+      "slew_frames": 1
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        true
+      ],
+      "closing_at": [
+        [],
+        [
+          149,
+          222,
+          317,
+          523,
+          575,
+          650
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          240.65899658203125,
+          247.1017608642578,
+          252.6148223876953,
+          276.2352600097656,
+          295.1003723144531,
+          275.6200256347656
+        ]
+      ],
+      "closest_mm": [
+        300.36907958984375,
+        219.40618896484375
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        480.0,
+        480.0000305175781
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 9.5367431640625e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 371,
+      "slew_frames": 1
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        false
+      ],
+      "closing_at": [
+        [],
+        []
+      ],
+      "closing_mm": [
+        [],
+        []
+      ],
+      "closest_mm": [
+        349.1693115234375,
+        177.3509521484375
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        480.0,
+        480.0
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 7.152557373046875e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 3,
+      "worst_below_mm": 2.3650004863739014,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 105,
+      "slew_frames": 0
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        true
+      ],
+      "closing_at": [
+        [],
+        [
+          223,
+          359,
+          423,
+          473
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          173.89093017578125,
+          184.22390747070312,
+          177.95396423339844,
+          199.7931365966797
+        ]
+      ],
+      "closest_mm": [
+        240.1414031982422,
+        164.92636108398438
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        480.0,
+        480.0
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 7.152557373046875e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 210,
+      "slew_frames": 0
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        false
+      ],
+      "closing_at": [
+        [],
+        [
+          130,
+          289,
+          525
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          187.32315063476562,
+          215.46102905273438,
+          247.6550750732422
+        ]
+      ],
+      "closest_mm": [
+        232.8027801513672,
+        166.4886016845703
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        480.0,
+        480.0
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 7.152557373046875e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 161,
+      "slew_frames": 0
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        true
+      ],
+      "closing_at": [
+        [],
+        [
+          149,
+          231,
+          299,
+          347,
+          457,
+          500,
+          523,
+          558,
+          600
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          214.31301879882812,
+          208.25177001953125,
+          215.06288146972656,
+          217.40621948242188,
+          213.1149139404297,
+          218.6925506591797,
+          227.8894805908203,
+          205.16001892089844,
+          221.85491943359375
+        ]
+      ],
+      "closest_mm": [
+        272.0566101074219,
+        174.60604858398438
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        480.0,
+        480.0
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 7.152557373046875e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 33,
+      "worst_below_mm": 26.615001678466797,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 254,
+      "slew_frames": 0
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        false
+      ],
+      "closing_at": [
+        [],
+        [
+          180,
+          227,
+          308,
+          475,
+          542
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          236.41815185546875,
+          252.6190948486328,
+          263.3149719238281,
+          262.99176025390625,
+          268.5206298828125
+        ]
+      ],
+      "closest_mm": [
+        307.30328369140625,
+        224.97991943359375
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        480.0,
+        480.0
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 5.960464477539062e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 282,
+      "slew_frames": 0
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        false
+      ],
+      "closing_at": [
+        [],
+        [
+          274,
+          347,
+          396,
+          472,
+          604
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          250.13002014160156,
+          259.2604064941406,
+          271.154541015625,
+          265.67047119140625,
+          260.962646484375
+        ]
+      ],
+      "closest_mm": [
+        260.92767333984375,
+        215.23538208007812
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        480.0,
+        480.0
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 7.152557373046875e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 433,
+      "slew_frames": 0
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        true
+      ],
+      "closing_at": [
+        [],
+        [
+          186,
+          257,
+          396,
+          499,
+          578
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          267.9374694824219,
+          267.3919372558594,
+          297.35882568359375,
+          296.6574401855469,
+          312.77215576171875
+        ]
+      ],
+      "closest_mm": [
+        378.8092041015625,
+        257.9223937988281
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        480.0000305175781,
+        480.0000305175781
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 7.152557373046875e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 404,
+      "slew_frames": 0
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        true
+      ],
+      "closing_at": [
+        [],
+        [
+          157
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          263.6695556640625
+        ]
+      ],
+      "closest_mm": [
+        173.17019653320312,
+        257.8028564453125
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        480.0,
+        480.0
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 7.152557373046875e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 516,
+      "slew_frames": 0
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        false
+      ],
+      "closing_at": [
+        [],
+        [
+          348,
+          387,
+          468,
+          614
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          245.92108154296875,
+          249.58143615722656,
+          278.79608154296875,
+          240.43289184570312
+        ]
+      ],
+      "closest_mm": [
+        335.32904052734375,
+        215.4239044189453
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        480.0,
+        480.0
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 7.152557373046875e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 127,
+      "slew_frames": 0
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        true
+      ],
+      "closing_at": [
+        [],
+        [
+          156,
+          246,
+          391,
+          413,
+          489,
+          528
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          245.4117889404297,
+          249.402587890625,
+          257.7470703125,
+          264.691162109375,
+          277.5595397949219,
+          273.01776123046875
+        ]
+      ],
+      "closest_mm": [
+        194.32489013671875,
+        226.60389709472656
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        479.9999694824219,
+        479.99993896484375
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 4.76837158203125e-07,
+      "height_mm": 0.0,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 479,
+      "slew_frames": 0
+    },
+    {
+      "both": false,
+      "both_at": null,
+      "both_frames": 0,
+      "first_pin": [
+        null,
+        null
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        false,
+        false
+      ],
+      "end_closed": [
+        true,
+        false
+      ],
+      "closing_at": [
+        [],
+        [
+          150,
+          187,
+          218,
+          314,
+          338,
+          369,
+          457,
+          504,
+          593
+        ]
+      ],
+      "closing_mm": [
+        [],
+        [
+          318.8666076660156,
+          326.7453918457031,
+          327.2477111816406,
+          334.8382263183594,
+          350.43603515625,
+          339.87640380859375,
+          323.5321044921875,
+          328.1658935546875,
+          358.4699401855469
+        ]
+      ],
+      "closest_mm": [
+        202.8483123779297,
+        297.4008483886719
+      ],
+      "pair_mm": 279.99993896484375,
+      "corner_mm": [
+        479.9999694824219,
+        480.0000305175781
+      ],
+      "far_max_mm": 0.0,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.0,
+      "settle_mm": 0.0,
+      "max_stretch": 1.0728836059570312e-06,
+      "height_mm": 0.0,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 177,
+      "slew_frames": 1
+    }
+  ],
+  "sha256": "ab1777b7e1aa0a8aa19762d4501dd6a982ae54c781d56817f218a5584e12d9fb"
+}

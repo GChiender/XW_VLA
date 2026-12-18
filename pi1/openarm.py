@@ -6,6 +6,7 @@ import math
 from pathlib import Path
 
 import torch
+from .fold_arm import FoldArm as FoldArm
 
 CAMERAS = {
     "handover": ("body_cam", "wrist_cam", "right_wrist_cam"),

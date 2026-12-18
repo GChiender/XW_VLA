@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenArm 双腕试提与补抓 · 仿真复核</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef3f1;color:#16332d;font:15px/1.6 -apple-system,"Segoe UI","Noto Sans CJK SC",sans-serif;--ink:#0b382e;--green:#006b59;--dim:#48625b;--rule:#d6e3dd;accent-color:var(--green)}
+button,input,select{font:inherit;cursor:pointer}button,select{border:1px solid #c8d9d4;border-radius:9px;color:var(--ink);background:white;padding:7px 13px;line-height:1.5}
+button:hover,select:hover{border-color:var(--green)}:focus-visible{outline:3px solid #c89124;outline-offset:3px}
+main{max-width:1216px;margin:auto;padding:30px 32px 38px}header,.line,.row{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,3.4vw,36px);letter-spacing:-.04em;margin:5px 0 1px;line-height:1.34}
+h2{font-size:18px;font-weight:600}header p,small,footer,.hint{color:var(--dim)}small,footer,.hint{font-size:13px}
+header{margin-bottom:18px;align-items:end}header strong{font:600 12px ui-monospace,monospace;color:var(--green);letter-spacing:.09em}
+nav{display:flex;gap:6px;margin:6px 0 0;flex-wrap:wrap}
+button[aria-pressed=true],#play{color:white;background:var(--green);border-color:var(--green)}
+.panel{margin:14px 0;background:white;border:1px solid var(--rule);border-radius:15px;overflow:hidden}
+.twins{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule)}
+.twins section{background:white;min-width:0}
+.title{height:59px;padding:10px 16px}.title select{padding:6px 10px}
+canvas{width:100%;height:auto;display:block;background:#e7efeb}
+.view{position:relative}
+.chip{position:absolute;top:11px;left:12px;background:#ffffffee;border-radius:5px;padding:3px 9px;color:#203f39;font-size:13px}
+.legend{position:absolute;right:11px;bottom:9px;background:#ffffffeb;color:var(--dim);padding:3px 8px;border-radius:5px;font-size:12px}
+.grab{color:var(--green);font-weight:600}.under{padding:9px 16px;font-size:14px}
+.mono,output,.gap,td{font-variant-numeric:tabular-nums}
+.control{border-top:1px solid var(--rule);padding:12px 16px 15px}
+#seek{width:100%;min-height:22px;margin:0;display:block}
+.line{margin-top:8px}.line>div{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#play{min-width:74px}.line button{font-size:14px}.line output{font:13px/1.5 ui-monospace,monospace}
+#marks button{color:var(--green);font-size:13px;border:none;background:#eff6f3;border-radius:6px;padding:5px 9px}
+.analyse{display:grid;grid-template-columns:1.16fr 1fr 1fr;gap:22px;align-items:center;padding:20px}
+.analyse p{font-size:14px;margin-top:6px}
+figure{margin:0;display:flex;align-items:center;gap:12px}
+.camera{position:relative;width:45%;flex:none}
+.camera img{display:block;width:100%;height:auto;aspect-ratio:4/3;border-radius:8px;background:#192823}
+.camera:after{border:1.5px solid #fef6be;box-shadow:0 0 0 1px #07251dc0;content:"";position:absolute;inset:30% 35%}
+figcaption{flex:1;font-size:13px;color:var(--dim)}
+figcaption b{font-size:24px;line-height:1.35;color:#12332e;font-weight:550}.decision{display:block;color:var(--green);font-size:15px;font-weight:600}
+.scores{padding:17px 20px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:9px}
+th,td{padding:9px 6px;text-align:right;border-bottom:1px solid #e2eae7}
+tr:last-child td{border-bottom:0}th{font-weight:500;color:var(--dim);font-size:13px}
+tr td:first-child,th:first-child{text-align:left}tr.focus{color:var(--green);font-weight:600}
+.scores p{margin-top:9px}footer{overflow-wrap:anywhere}
+@media(max-width:1000px){main{padding:21px 15px}.analyse{grid-template-columns:1fr 1fr}.intro{grid-column:1/-1}.analyse figure{justify-content:start}.camera{max-width:200px}.under{font-size:13px}.line{gap:10px}.title{padding:8px 12px}}
+@media(max-width:740px){.twins{grid-template-columns:1fr}.title{height:auto;min-height:46px}.scores,.control,.analyse{padding:12px}.under{padding:7px 12px}.analyse{gap:12px}figure{display:block}.camera{width:100%;max-width:none}figcaption{padding-top:5px}.legend,.chip{font-size:11px}th,td{padding:8px 4px;font-size:12px}.scores table{line-height:1.5}.line{justify-content:center}.scores th:first-child{min-width:64px}main{padding:18px 10px}.scores td:first-child{max-width:6em}#marks{justify-content:center}.line>div{gap:4px}.line button,nav button{padding:6px 9px}.line output{font-size:12px}}
+@media(max-width:480px){.wide{display:none}nav{width:100%}nav button{flex:1;padding:7px 4px;font-size:14px}body{font-size:14px}.line button{font-size:13px}#marks button{padding:5px 6px;font-size:12px}.under{font-size:12px}.title select{font-size:13px}.chip{top:8px;left:8px}.title h2{font-size:16px}.row,.line{gap:7px}figcaption b{font-size:20px}th,td{padding:7px 3px}}
+@media(max-width:420px){header strong{letter-spacing:.03em;font-size:11px}}
+@media(pointer:coarse){button,select,#marks button{min-height:42px}}
+</style>
+<main>
+<header><div><strong>XW VLA &nbsp; / &nbsp; OPENARM V1 &nbsp; · &nbsp; RTX 4090</strong>
+<h1>抓空后，哪只手该重来？</h1><p>同一初始姿态与布巾。两条轨迹在相同仿真时刻对照。</p></div>
+<nav aria-label="模拟首次闭爪未附着"><button data-f="left">左手抓空</button><button data-f="right">右手抓空</button><button data-f="none">无故障</button></nav></header>
+<div class="panel">
+<div class="twins">
+<section><div class="row title"><h2>按画面补抓</h2><small>场景 E · 01</small></div>
+<div class="view"><canvas id="one" width="1120" height="786" aria-label="按双腕判据补抓的三维轨迹"></canvas><span id="lstate" class="chip"></span><span class="legend">绿点为仿真附着</span></div>
+<div class="under row"><span class="gap" id="lgap"></span><span id="lpins"></span></div></section>
+<section><div class="row title"><label for="mode">对照方式</label><select id="mode"><option value="observe">只试提</option><option value="always">双手都重抓</option><option value="skip">不试提</option></select></div>
+<div class="view"><canvas id="two" width="1120" height="786" aria-label="对照方式的三维轨迹"></canvas><span id="rstate" class="chip"></span><span class="legend">绿点为仿真附着</span></div>
+<div class="under row"><span class="gap" id="rgap"></span><span id="rpins"></span></div></section>
+</div>
+<div class="control">
+<input type="range" id="seek" min="0" step="1" max="680" aria-label="仿真帧号">
+<div class="line"><div><button id="play">播放</button><button id="back" aria-label="上一帧">−1</button><button id="next" aria-label="下一帧">+1</button><button id="speed">1×</button><button id="view">俯视</button></div><div id="marks"></div>
+<output id="time" for="seek"></output></div></div>
+</div>
+<section class="panel analyse">
+<div class="intro"><h2 id="snapshot">试提后的判断</h2><p>白框内，超出原布面范围的黄色像素少于 95 个时，辅助控制器尝试重抓。</p><p class="hint">固定显示该次检查画面。像素数来自原始 RGB，缩略图经过压缩。</p></div>
+<figure><div class="camera"><img id="left" alt="检查时刻左腕仿真观测"></div><figcaption>左腕 · 超出范围<br><b class="mono" id="n0"></b> 像素<span id="d0" class="decision"></span></figcaption></figure>
+<figure><div class="camera"><img id="right" alt="检查时刻右腕仿真观测"></div><figcaption>右腕 · 超出范围<br><b class="mono" id="n1"></b> 像素<span id="d1" class="decision"></span></figcaption></figure>
+</section>
+<section class="panel scores">
+<div class="row"><h2 id="results"></h2><small>两批共 32 个场景 · 36 × 48 厘米</small></div>
+<table><thead><tr><th>控制方式</th><th>严格通过</th><th class="wide">补抓手数</th><th>误松手数</th><th>平均间距</th></tr></thead><tbody id="scores"></tbody></table>
+<p class="hint" id="explanation" aria-live="polite"></p></section>
+<footer>公开 π₀.₅ 加视觉辅助 · 30 Hz 运动学仿真 · 近角理想点夹持 · 13 × 13 布面网格。故障在首次闭爪时注入一次。回放可查看仿真附着，控制器不读取这些标志。<br><span id="proof"></span></footer>
+</main>
+<script id="raw" type="application/json">__RECORDED_DATA__</script>
+<script>
+"use strict";
+__FOLD_DRAW_WORLD__
+const $=id=>document.getElementById(id), data=JSON.parse($('raw').textContent);
+const titles={left:'左手抓空',right:'右手抓空',none:'无故障'};
+let fault='left',frame=0,speed=1,above=false,running=false,start=0,from=0,handle=0;
+const pair=()=>[data[fault].select,data[fault][$('mode').value]];
+function scene(key,at,row) {
+ const g=$(key==='l'?'one':'two').getContext('2d');
+ if(!row.xyz){row.xyz=new Int16Array(Uint8Array.from(atob(row.points),x=>x.charCodeAt(0)).buffer);delete row.points}
+ drawWorld(g,row,at,above?0:-.16,above?Math.PI/2:.86);
+ const c=row.check,s=row.summary,h=row.held[at];
+ let text='靠近布角';
+ if(at>=650)text='末态保持';
+ else if(s.release_at!==null&&at>=s.release_at)text='已释放';
+ else if(c&&at>=c.frame-25&&at<c.frame)text='试提中';
+ else if(c&&at>=c.frame&&at<c.after)text=c.action.every(Boolean)?'双手重抓':c.action[0]?'左手补抓':c.action[1]?'右手补抓':'原位返回';
+ else if(c&&at>=c.after&&!row.closed[at].some(Boolean))text='夹爪张开';
+ else if(c&&at>=c.after||s.both_at!==null&&at>=s.both_at)text='翻折阶段';
+ else if(h.some(Boolean))text='单侧夹持';
+ else if(at>0&&row.closed[at].every(Boolean))text='双爪闭合';
+ else if(!row.closed[at].some(Boolean))text='夹爪张开';
+ $(key+'state').textContent=text;
+ $(key+'gap').textContent='两半间距 '+row.gap[at].toFixed(1)+' mm';
+ $(key+'pins').textContent=h.every(Boolean)?'双侧夹持':h[0]?'仅左手夹持':h[1]?'仅右手夹持':'未夹持';
+ $(key+'pins').classList.toggle('grab',h.every(Boolean));
+}
+function show(){
+ const [a,b]=pair();scene('l',frame,a);scene('r',frame,b);
+ $('seek').value=frame;
+ $('time').textContent=(frame/30).toFixed(2)+' s  ·  '+frame+' / 680';
+}
+function stop(){cancelAnimationFrame(handle);running=false;$('play').textContent='播放'}
+function go(i){stop();frame=Math.max(0,Math.min(i,680));show()}
+function update(reset){
+ const [a,b]=pair(),c=a.check;
+ document.querySelectorAll('[data-f]').forEach(button=>button.setAttribute('aria-pressed',button.dataset.f===fault));
+ $('marks').replaceChildren();
+ for(const [title,n] of [['起点',0],['试提',c.frame-25],['判断',c.frame],['返回',c.after],['折起',a.peak],['末态',680]]){
+  const btn=document.createElement('button');btn.textContent=title;btn.onclick=()=>go(n);$('marks').appendChild(btn);
+ }
+ $('snapshot').textContent='第 '+c.frame+' 帧的判断';
+ for(const [j,key] of ['left','right'].entries()){
+   $(key).src='data:image/webp;base64,'+a.views[j];
+   $('n'+j).textContent=c.pixels[j];
+   $('d'+j).textContent=c.action[j]?'重新夹取':'保持闭合';
+ }
+ $('results').textContent=titles[fault]+' · 各组复测';
+ $('scores').replaceChildren();
+ for(const item of Object.values(data[fault])){
+   const s=item.stats,tr=document.createElement('tr');
+   if(item===a||item===b)tr.className='focus';
+   const labels=[item.name,s.strict+' / '+s.n,s.retries,s.unnecessary_releases,s.gap.toFixed(1)+' mm'];
+   labels.forEach((v,i)=>{const td=document.createElement('td');td.textContent=v;if(i===2)td.className='wide';tr.appendChild(td)});
+   $('scores').appendChild(tr);
+ }
+ $('explanation').textContent=({observe:'两组做相同试提。对照保持闭合，抓空后也不重试。',always:'对照在返回时同时重开两手，原先抓住的一侧也可能松脱。',skip:'对照不插入试提和返回，按先前的抓取意图继续推进。'})[$('mode').value]+' 误松按试提时已附着、随后被重新打开的手计。间距为末态配对顶点的平均平面距离。';
+ $('proof').textContent='SHA-256   '+a.digest+'…   /   '+b.digest+'…';
+ go(reset?a.peak:frame);
+}
+function animate(t){
+ if(!running)return;
+ const f=Math.min(680,from+Math.max(0,Math.floor((t-start)*.03*speed)));
+ if(f!==frame){frame=f;show()}
+ if(frame===680)stop();else handle=requestAnimationFrame(animate);
+}
+$('play').onclick=()=>{if(running){stop();return}if(frame===680)go(0);start=performance.now();from=frame;running=true;$('play').textContent='暂停';handle=requestAnimationFrame(animate)};
+$('speed').onclick=()=>{speed=speed===1?2:speed===2?.5:1;$('speed').textContent=speed+'×';start=performance.now();from=frame};
+$('view').onclick=()=>{above=!above;$('view').textContent=above?'斜视':'俯视';show()};
+$('back').onclick=()=>go(frame-1);$('next').onclick=()=>go(frame+1);
+$('seek').oninput=e=>go(Number(e.target.value));
+$('mode').onchange=()=>update(false);
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{fault=b.dataset.f;update(true)});
+update(true);
+</script>
+</html>

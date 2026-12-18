@@ -1,0 +1,194 @@
+{
+  "E/large.always.left": {
+    "n": 16,
+    "sha256": "a3476cf21a42828c3643c789bcdb5bcac67b395bb00574e7f383f8b52cf307e6",
+    "screen": 6,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "E/large.always.none": {
+    "n": 16,
+    "sha256": "d7e3c690abde55f272196486e0f500061da66b5004e058582db281f52898c517",
+    "screen": 6,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "E/large.always.right": {
+    "n": 16,
+    "sha256": "9277e4447f16c0fd2d4326948e9a81b3c2f984edebebc6996233ee0d71dd7e72",
+    "screen": 13,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "E/large.observe.left": {
+    "n": 16,
+    "sha256": "73e1a0d3d60346bf9cbb950cfef0db66fe6284f01c182646b936760b3009989f",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "E/large.observe.none": {
+    "n": 16,
+    "sha256": "7022f9ceee66a78cd97db324c7e121f9467dbb9d65d34cd76c8f727c77878abb",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "E/large.observe.right": {
+    "n": 16,
+    "sha256": "7d48150a64675741aa6208aa46d9cba959aadf1781df58b473dacf8361182425",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "E/large.select.left": {
+    "n": 16,
+    "sha256": "af54ccbc1d6062cfb0d9673b6473a83a18e520fbbec2193e6d4d9fd1e278bbf5",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "E/large.select.none": {
+    "n": 16,
+    "sha256": "765fa2f42aee9b96ecd29148e0707ce44801804c4d94a0ee9c9bcdc722002916",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "E/large.select.right": {
+    "n": 16,
+    "sha256": "30a6f9988a7235f7909df5720dee9e612a31be0e76a00809a9ed6697d562c612",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "E/large.skip.left": {
+    "n": 16,
+    "sha256": "817627ac4ccb6bb7d8908f741b68bbb38d4c615f1e039a7461726aa4d3132f67",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "E/large.skip.none": {
+    "n": 16,
+    "sha256": "ae6353737f1bb27bd8ff3c981fa5ea0f56923ef3e721ca786731e4207497f26f",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "E/large.skip.right": {
+    "n": 16,
+    "sha256": "75faaf103889200a45140ced6077a0b58d7f89716cea5c98c1bd1ffec485b2dd",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "F/large.always.left": {
+    "n": 16,
+    "sha256": "c4cd373d9405e428d2419895d54f6e61c4f3342c9e7c3b1b86d16637a74b84a8",
+    "screen": 9,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "F/large.always.none": {
+    "n": 16,
+    "sha256": "4c43fca9e1ecb7894e5663a0b506c707e7bc56363df93fb98c75b1eec6d21963",
+    "screen": 9,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "F/large.always.right": {
+    "n": 16,
+    "sha256": "97a2b882376eb4594f557302a185645ef1253bc53d7b0714dc96089b975e3760",
+    "screen": 12,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "F/large.observe.left": {
+    "n": 16,
+    "sha256": "99a257b817996db554bf398685ffc71e6ce24baeb835cdedaf49bd9004e50dad",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "F/large.observe.none": {
+    "n": 16,
+    "sha256": "4ffb32975c525e41b60167c12f480347674c511751ed04272c6d016ed757d1cd",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "F/large.observe.right": {
+    "n": 16,
+    "sha256": "bc6cc8104e69d52c789b448f5eebf7f4eed49b8e882136494627464a3dfbfef4",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "F/large.select.left": {
+    "n": 16,
+    "sha256": "600957e6849c9d6dea8f32ab987f4f8f607a276dd15b5ffc658c4bb4ebc5bf23",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "F/large.select.none": {
+    "n": 16,
+    "sha256": "c816314a2db5063002c45c7da1be7654186fb50f392059affce00b84b0fda475",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "F/large.select.right": {
+    "n": 16,
+    "sha256": "03a88564a8bff8ff1c4cb6e5c7f6f25c4b1aed6cfde6832576bd908f5f429613",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "F/large.skip.left": {
+    "n": 16,
+    "sha256": "7d93c572255796bf9c9c5be4a21dc0149a0fa6aaa90750f17616279588d803e5",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "F/large.skip.none": {
+    "n": 16,
+    "sha256": "5e134884a07ec453c294585f156e33818717b90ba2d255736850b19ba3c6a1da",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  },
+  "F/large.skip.right": {
+    "n": 16,
+    "sha256": "2b782d038e9df6013649af8a232c9270647af5fb418790c626e725c4a69684de",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true
+  }
+}

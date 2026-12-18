@@ -1,0 +1,48 @@
+[
+  {
+    "name": "E",
+    "seed": 3118799,
+    "noise": 41500000,
+    "batch": 16,
+    "cycles": 26,
+    "stride": 25,
+    "side": 240,
+    "cases": [
+      "large.skip.none",
+      "large.observe.none",
+      "large.select.none",
+      "large.always.none",
+      "large.skip.left",
+      "large.observe.left",
+      "large.select.left",
+      "large.always.left",
+      "large.skip.right",
+      "large.observe.right",
+      "large.select.right",
+      "large.always.right"
+    ]
+  },
+  {
+    "name": "F",
+    "seed": 3511277,
+    "noise": 44500000,
+    "batch": 16,
+    "cycles": 26,
+    "stride": 25,
+    "side": 240,
+    "cases": [
+      "large.skip.none",
+      "large.observe.none",
+      "large.select.none",
+      "large.always.none",
+      "large.skip.left",
+      "large.observe.left",
+      "large.select.left",
+      "large.always.left",
+      "large.skip.right",
+      "large.observe.right",
+      "large.select.right",
+      "large.always.right"
+    ]
+  }
+]

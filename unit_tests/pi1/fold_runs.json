@@ -1,0 +1,3573 @@
+{
+  "totals": {
+    "runs": 116,
+    "phases": {
+      "red": 55,
+      "green": 55,
+      "regression": 6
+    },
+    "red_with_failure": 46,
+    "red_errors_only": 9,
+    "red_mixed": 6,
+    "tests_with_errors": 27,
+    "exceptions_with_later_or_prior_assertion": 3,
+    "exceptions_with_mutation_check": 24,
+    "exceptions_covered": 27
+  },
+  "steps": [
+    {
+      "phase": "red",
+      "scenario": [
+        "A1"
+      ],
+      "started_utc": "2026-12-18T01:13:18.198044+00:00",
+      "finished_utc": "2026-12-18T01:13:19.388610+00:00",
+      "unittest": [
+        "tests.test_fold_arm.KinematicsTests.test_elbows_forward_in_the_published_table_frame",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_elbows_forward_in_the_published_table_frame (tests.test_fold_arm.KinematicsTests.test_elbows_forward_in_the_published_table_frame)"
+      ],
+      "errors": [],
+      "stderr_sha256": "3e51f12cb1b4e1d1e1ca957cd252a121be8916b6e84d33d202a0f1e76a9d3dd4",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "7390d577897169ac5024f26267e613c3b8f9f032cbcaa458f1c974e62403cf59",
+      "local_folder": "evidence/20261218T011318198044Z-2a79bfab592f454f98a742d1a603b112",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "A1"
+      ],
+      "started_utc": "2026-12-18T01:13:40.028662+00:00",
+      "finished_utc": "2026-12-18T01:13:41.122361+00:00",
+      "unittest": [
+        "tests.test_fold_arm.KinematicsTests.test_elbows_forward_in_the_published_table_frame",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 1,
+      "passed": 1,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "2423b850d923d4fa22d0060f7816f625c11e11a881476fbefd315c784b31f8df",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "d3211cee3483b5853fd3a429cad924edd2ec317c3bc8dd9e6acdb3d57d83ad53",
+      "local_folder": "evidence/20261218T011340028662Z-af3356bf64964436be171796b8ef9859",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "A1"
+      ],
+      "started_utc": "2026-12-18T01:14:28.694802+00:00",
+      "finished_utc": "2026-12-18T01:14:29.793901+00:00",
+      "unittest": [
+        "tests.test_fold_arm",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 3,
+      "passed": 1,
+      "rate": 0.3333333333333333,
+      "failed_cases": 2,
+      "failure_events": 2,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_execution_clamps_speed_range_and_rejects_bad_rows (tests.test_fold_arm.KinematicsTests.test_execution_clamps_speed_range_and_rejects_bad_rows)",
+        "test_next_state_target_is_checked (tests.test_fold_arm.KinematicsTests.test_next_state_target_is_checked)"
+      ],
+      "errors": [],
+      "stderr_sha256": "239832ba57eba0902092c999fd6a5939adc05b0c9ac66404b13ab339b5a06781",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "7bd3e695da31a46c7454907286cd5da5fa59e7a2107a3ab1d140435d75c566ca",
+      "local_folder": "evidence/20261218T011428694802Z-98faf2fa64f5484b8d954ba9fc40ae4a",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "A1"
+      ],
+      "started_utc": "2026-12-18T01:15:30.434216+00:00",
+      "finished_utc": "2026-12-18T01:15:31.993039+00:00",
+      "unittest": [
+        "tests.test_fold_arm",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 3,
+      "passed": 3,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "8f7adeb56d5b33f9458197d4b7eb96cbf640c8c075150b4ee90d7038a62bed49",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "607a5559051b0b0ed6d1528f0f861204cb9efd62bd5550189c55c047a8141823",
+      "local_folder": "evidence/20261218T011530434216Z-391ca1ef489849c3b474a91743923bb1",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C1"
+      ],
+      "started_utc": "2026-12-18T01:16:16.971026+00:00",
+      "finished_utc": "2026-12-18T01:16:17.068356+00:00",
+      "unittest": [
+        "tests.test_fold_policy",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_sequence_and_shape (tests.test_fold_policy.PolicyIOTests.test_sequence_and_shape)"
+      ],
+      "errors": [],
+      "stderr_sha256": "64d8da3eaca20e56701dd9cc4074414dbc08be4373aaf020201388ad86350dc6",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "6a68d47add95c8ae99909b0e0295ffbe3e1451434afb8cf3f7f18c49759f3b5e",
+      "local_folder": "evidence/20261218T011616971026Z-7d94272621f149c48dd9792c4d255a6f",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C1"
+      ],
+      "started_utc": "2026-12-18T01:16:50.023971+00:00",
+      "finished_utc": "2026-12-18T01:16:50.841243+00:00",
+      "unittest": [
+        "tests.test_fold_policy",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 1,
+      "passed": 1,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "329fe8ce5b22a2082851ae5e325f06113aacedf75b41d8b5084be15c76d0416b",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "58240e65c8083c0ccc8c3392ac0c27cfe06440bcd17293f67ee6aa57095d6efe",
+      "local_folder": "evidence/20261218T011650023971Z-8745a786067c456983ecfde4b027f7ee",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "B1"
+      ],
+      "started_utc": "2026-12-18T01:17:40.299296+00:00",
+      "finished_utc": "2026-12-18T01:17:41.126934+00:00",
+      "unittest": [
+        "tests.test_fold_env",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 2,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 2,
+      "failure_events": 2,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_displacement_is_causal_and_forbidden_after_pin (tests.test_fold_env.FeedbackTests.test_displacement_is_causal_and_forbidden_after_pin)",
+        "test_live_steps_match_original_including_delayed_second_grasp (tests.test_fold_env.FeedbackTests.test_live_steps_match_original_including_delayed_second_grasp)"
+      ],
+      "errors": [],
+      "stderr_sha256": "5bd4bc05922e6b7041b2a976c4cd9b4550749d96d741517ad468cb42aaaec534",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "df3b2bb5c5f9ffac27819250a77c4056c404b1a6acb0859c20f0e9702cb08aee",
+      "local_folder": "evidence/20261218T011740299296Z-b8ccb242daa742ee8c41c7d847769f46",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "B1"
+      ],
+      "started_utc": "2026-12-18T01:18:13.916437+00:00",
+      "finished_utc": "2026-12-18T01:18:16.841225+00:00",
+      "unittest": [
+        "tests.test_fold_env",
+        "tests.test_cloth4090",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 8,
+      "passed": 8,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "53aa2be07e42d8f901d0506867e38f4f66bdab00aa68f72fb4b237f35b8c3d65",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "d8c928dc95a17db8fa23c5db1338af2b30a271ab9debb0d148a993cea78e5fdc",
+      "local_folder": "evidence/20261218T011813916437Z-aeb651ae9e5147c9bf9f411228f9e60a",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C1"
+      ],
+      "started_utc": "2026-12-18T01:18:39.754903+00:00",
+      "finished_utc": "2026-12-18T01:18:40.618172+00:00",
+      "unittest": [
+        "tests.test_fold_policy.PolicyIOTests.test_siglip_legacy_name_is_one_to_one_and_checks_contents",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_siglip_legacy_name_is_one_to_one_and_checks_contents (tests.test_fold_policy.PolicyIOTests.test_siglip_legacy_name_is_one_to_one_and_checks_contents)"
+      ],
+      "errors": [],
+      "stderr_sha256": "06c14dc7227f71098abeecd154e0d49788b062611ddf02c23429061316677dfa",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "c428cf64fa571fab93396b1f0f56cac76711f45e62d1cd739a84a888a0a506b3",
+      "local_folder": "evidence/20261218T011839754903Z-5281b77b5d85472fa33fafe1e555b95b",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C1"
+      ],
+      "started_utc": "2026-12-18T01:18:50.142240+00:00",
+      "finished_utc": "2026-12-18T01:18:50.969431+00:00",
+      "unittest": [
+        "tests.test_fold_policy",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 2,
+      "passed": 2,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "1fed25325ab417b1fb3ec9513555a9af0306ed1bc389077e1bb6bf4171c2d170",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "e087cc34c6d0cf050508263fb693451b2f9c92354ccd01f8ae68fb5f53c0f4b7",
+      "local_folder": "evidence/20261218T011850142240Z-8bf32d780a75498993e8e36e27330046",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C1"
+      ],
+      "started_utc": "2026-12-18T01:19:11.237137+00:00",
+      "finished_utc": "2026-12-18T01:19:11.306591+00:00",
+      "unittest": [
+        "tests.test_fold_policy.PolicyIOTests.test_angular_error_excludes_gripper_channels_and_endpoint_is_measured",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_angular_error_excludes_gripper_channels_and_endpoint_is_measured (tests.test_fold_policy.PolicyIOTests.test_angular_error_excludes_gripper_channels_and_endpoint_is_measured)"
+      ],
+      "errors": [],
+      "stderr_sha256": "700a81ccede024b5d4618e7a21840b150f71c17dc5c13eb46bfdb6b1b820766f",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "e7bba58eb2bb0878535b2d2fe1e0c62f7243810de455d98e1ea4a097a63acb46",
+      "local_folder": "evidence/20261218T011911237137Z-f4242f00c7bc431f95f715920ee0ed7f",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C1"
+      ],
+      "started_utc": "2026-12-18T01:19:40.450312+00:00",
+      "finished_utc": "2026-12-18T01:19:41.423091+00:00",
+      "unittest": [
+        "tests.test_fold_policy",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 3,
+      "passed": 3,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "4f677105b8917c7e909029f329b5888a8fa4fe6def785528e1a1fadd6cca4eaf",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "685f3af03ba23eb53f3253aa02e9bf8f9fd1a6bb0d5f27adfae7a66ca1483105",
+      "local_folder": "evidence/20261218T011940450312Z-a9d8d99884b0489b973bcf7e36db0515",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "B1"
+      ],
+      "started_utc": "2026-12-18T01:21:21.743110+00:00",
+      "finished_utc": "2026-12-18T01:21:23.027655+00:00",
+      "unittest": [
+        "tests.test_fold_env.WristTests",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_two_independent_wrist_images_track_the_executed_pose (tests.test_fold_env.WristTests.test_two_independent_wrist_images_track_the_executed_pose)"
+      ],
+      "errors": [],
+      "stderr_sha256": "161bf978173c2b47206a02ec58dad45f3bf6c66a0eb2475f3a2154844a9e8335",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "206c4dce6484f0840e66f397787c8de985fce908d2f47abddbeaf712640b676d",
+      "local_folder": "evidence/20261218T012121743110Z-c42342ab11f14478930258da1c52aa9c",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "B1"
+      ],
+      "started_utc": "2026-12-18T01:28:58.646521+00:00",
+      "finished_utc": "2026-12-18T01:29:07.217516+00:00",
+      "unittest": [
+        "tests.test_fold_env",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 3,
+      "passed": 3,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "da0f442d6af6a2c95b81691095e3005a22f69620638f79aee3da3bed24b72fb7",
+      "stdout_sha256": "eac1f54b860eb626764302df684d9616916ff7eac6c5062d57617eeaceda0690",
+      "run_sha256": "938252244a158c0d930d7da8dd90e5148790c57d2b020f4effc1c47dcf15f946",
+      "local_folder": "evidence/20261218T012858646521Z-f7d82f7c4b1646fb8371991825d725eb",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "B1"
+      ],
+      "started_utc": "2026-12-18T01:29:20.726583+00:00",
+      "finished_utc": "2026-12-18T01:29:22.543893+00:00",
+      "unittest": [
+        "tests.test_fold_env.FrameTests",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 0,
+      "error_events": 1,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [
+        "test_mounted_yaw_and_pre_grasp_shift_use_table_axes (tests.test_fold_env.FrameTests.test_mounted_yaw_and_pre_grasp_shift_use_table_axes)"
+      ],
+      "stderr_sha256": "68eedc89a2c87e7835758c00bb926442fd40614b656bd33733dd4a67064d8e44",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "6d87dd11b3807b4c41e3eb3abcb1143fda17a1ce1faf7075ab46a027716c5418",
+      "local_folder": "evidence/20261218T012920726583Z-8752d0adf1634e3eb2b7d49f9ff5ccbd",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "B1"
+      ],
+      "started_utc": "2026-12-18T01:29:41.241496+00:00",
+      "finished_utc": "2026-12-18T01:29:44.310130+00:00",
+      "unittest": [
+        "tests.test_fold_env",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 4,
+      "passed": 4,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "d79f92b7505d8b571553b51a31d6941228935c1b5e40e58c449d857fe06bc36a",
+      "stdout_sha256": "374c2dfd9e713dfa9c007a250eb620c106770403528e7c19e00e6f87f9b7a7bb",
+      "run_sha256": "106856fab87ddf666e0c505e376be916aa01ba085368a76940418e88c590cd40",
+      "local_folder": "evidence/20261218T012941241496Z-3e87ba6159de4fa99739947d98c06791",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:30:32.558789+00:00",
+      "finished_utc": "2026-12-18T01:30:35.062629+00:00",
+      "unittest": [
+        "tests.test_fold_loop",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 3,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 3,
+      "failure_events": 1,
+      "error_events": 2,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_policy_sees_executed_state_and_only_first_two_frames_run (tests.test_fold_loop.LoopTests.test_policy_sees_executed_state_and_only_first_two_frames_run)"
+      ],
+      "errors": [
+        "test_no_pair_no_release_and_real_fold_are_separated (tests.test_fold_loop.LoopTests.test_no_pair_no_release_and_real_fold_are_separated)",
+        "test_only_vision_is_frozen_disturbance_has_identical_prefix (tests.test_fold_loop.LoopTests.test_only_vision_is_frozen_disturbance_has_identical_prefix)"
+      ],
+      "stderr_sha256": "83f37ade800be3137779969bf081dbaacc0e15949d01670c9205ad69010f692f",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "ae9f22b635ce406c456bea5c337e2fbb97f574220734f60f03fd2b8e409acd60",
+      "local_folder": "evidence/20261218T013032558789Z-a2761449ac464bafbddfcc7cf6d57888",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:31:34.335256+00:00",
+      "finished_utc": "2026-12-18T01:31:40.382440+00:00",
+      "unittest": [
+        "tests.test_fold_loop",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 3,
+      "passed": 3,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "0fe9ee0d045541f17dd41df4220d3707c837ab3db96f85ca28180cccaf117173",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "8676d18f8f98107943a7af05d4d6bb41f168d7a9de2963e80738b52f0147aa82",
+      "local_folder": "evidence/20261218T013134335256Z-ced92255192441ff9c300d0ca82cd8a2",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:31:45.190380+00:00",
+      "finished_utc": "2026-12-18T01:31:48.791321+00:00",
+      "unittest": [
+        "tests.test_fold_loop.LoopTests.test_only_vision_is_frozen_disturbance_has_identical_prefix",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_only_vision_is_frozen_disturbance_has_identical_prefix (tests.test_fold_loop.LoopTests.test_only_vision_is_frozen_disturbance_has_identical_prefix)"
+      ],
+      "errors": [],
+      "stderr_sha256": "a97745daf329b9ca26a7af378b5871d1ed34c6dbad75f01f8a5144c0f855e4d0",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "8186e4e2f5d340460671a30954fa1093bc328a43d1ecf0dbfab40b88b44043b6",
+      "local_folder": "evidence/20261218T013145190380Z-db8848cb072f4e9c88196104a8a00ce7",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:31:55.193945+00:00",
+      "finished_utc": "2026-12-18T01:32:00.848688+00:00",
+      "unittest": [
+        "tests.test_fold_loop",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 3,
+      "passed": 3,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "6e7658f09ee21923fac8007333b2c60ea73835224731474e076ea6b19128787d",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "46165cc30be7f530c3a52369e1f88e1b10194649c6a7ca73cf0d88bf74b91abe",
+      "local_folder": "evidence/20261218T013155193945Z-404546094a9148498c8244cbe098148e",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:33:07.287312+00:00",
+      "finished_utc": "2026-12-18T01:33:08.207240+00:00",
+      "unittest": [
+        "tests.test_fold_loop.AuditTests",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_missing_query_and_wrong_prefix_are_detected (tests.test_fold_loop.AuditTests.test_missing_query_and_wrong_prefix_are_detected)"
+      ],
+      "errors": [],
+      "stderr_sha256": "81b1fe49c2166fdbc224085d94ff54bc502401f43a4c138412678b7e6c079c8d",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "8eaabef4fb50a1b5ae323e3491062a243797ac185b62c95ea4c20c6008ac14de",
+      "local_folder": "evidence/20261218T013307287312Z-6e0261f1be694cee9f35e24a35f31ff0",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:34:20.673771+00:00",
+      "finished_utc": "2026-12-18T01:34:22.146595+00:00",
+      "unittest": [
+        "tests.test_fold_loop.AuditTests",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 1,
+      "passed": 1,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "c282d249abd30d473769aeac5a59912473f0bd6a8ad630718241efd587a3f58f",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "83bd2d94a3a2c63f0b1d1170c2c3426c415a232191a61f5af73d8c4bde50c991",
+      "local_folder": "evidence/20261218T013420673771Z-28c9367b3ebc4db18c4fc2e8923e8d9e",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "B1"
+      ],
+      "started_utc": "2026-12-18T01:35:22.874385+00:00",
+      "finished_utc": "2026-12-18T01:35:23.840905+00:00",
+      "unittest": [
+        "tests.test_fold_env.CameraCalibrationTests",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_mask_requires_red_green_and_blue_exclusion_and_scores_per_arm (tests.test_fold_env.CameraCalibrationTests.test_mask_requires_red_green_and_blue_exclusion_and_scores_per_arm)"
+      ],
+      "errors": [],
+      "stderr_sha256": "ef950405dacee3daecb0b52a0c0d702c42b547973eea277f7e36cc3746470456",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "d6f65a7b8ef51e1be0939544f6b7ef20c422ffdb971fefe79a7b045a801fc2db",
+      "local_folder": "evidence/20261218T013522874385Z-ef34887fb8b94f18991cac00257fa65b",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "B1"
+      ],
+      "started_utc": "2026-12-18T01:35:56.053287+00:00",
+      "finished_utc": "2026-12-18T01:35:57.180036+00:00",
+      "unittest": [
+        "tests.test_fold_env.CameraCalibrationTests",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 1,
+      "passed": 1,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "292bab04938ebda4c305de9e4bbe66715223cb0f2e73eaa5dc5c879389c71a59",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "b5d4ba163227420640c1fb8248486408d3f04348f61f1b9469756baf5afbf1f8",
+      "local_folder": "evidence/20261218T013556053287Z-f4b6c1c2dbe94a96ae9fe73549d614c6",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:37:24.845430+00:00",
+      "finished_utc": "2026-12-18T01:37:26.098620+00:00",
+      "unittest": [
+        "tests.test_fold_servo",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 2,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 2,
+      "failure_events": 2,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_ik_tracks_small_offsets_and_preserves_independent_widths (tests.test_fold_servo.InverseTests.test_ik_tracks_small_offsets_and_preserves_independent_widths)",
+        "test_rgb_vertices_without_grid_or_pose_access (tests.test_fold_servo.LocateTests.test_rgb_vertices_without_grid_or_pose_access)"
+      ],
+      "errors": [],
+      "stderr_sha256": "da7c76217bb141620a542f20051193127098d3d7d8ae0b3025ea51bf499c9ecf",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "93e62f63add106be239c4643893b82f551a9608f99f7be80a482d8b0015173e9",
+      "local_folder": "evidence/20261218T013724845430Z-bb639d98035d45829830dfc83ec392c1",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:37:53.400840+00:00",
+      "finished_utc": "2026-12-18T01:37:55.704768+00:00",
+      "unittest": [
+        "tests.test_fold_servo",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 2,
+      "passed": 2,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "ecb60f108f0ba866a8f2e5eb9384216782c98fee40973fc3fbc3017bebf016f2",
+      "stdout_sha256": "c1dabf342165de73d11723e7c55b1643059c63e031f84ee88e43b16e2f55024f",
+      "run_sha256": "770db021902ad6845d6a086b3be97f2df8c635ce2f04e3b7cb98731b8d73dfbb",
+      "local_folder": "evidence/20261218T013753400840Z-e4b2771d9bd64863af7815bfe6106a03",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:38:31.212289+00:00",
+      "finished_utc": "2026-12-18T01:38:32.155088+00:00",
+      "unittest": [
+        "tests.test_fold_servo.ServoTests",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_hold_never_moves_black_does_not_fabricate_and_no_auto_advance (tests.test_fold_servo.ServoTests.test_hold_never_moves_black_does_not_fabricate_and_no_auto_advance)"
+      ],
+      "errors": [],
+      "stderr_sha256": "0594ffd81498f4b87984c978cd4899db36463213bcf86294b27627dd4b70d356",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "09f32334273c3f9e7dbd9bc9845a389ffabfbe0718e55b7d097587ac2a36d716",
+      "local_folder": "evidence/20261218T013831212289Z-56bd07e9bae9498daa15df5187ec5b14",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:39:02.989526+00:00",
+      "finished_utc": "2026-12-18T01:39:04.356363+00:00",
+      "unittest": [
+        "tests.test_fold_servo",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 3,
+      "passed": 3,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "19cf34227b9727da35066f87cde0d94097811d812928813399866d0d2aa3d7e6",
+      "stdout_sha256": "611f572f54e84cf306345f8289aa952470346abea9c49d5c63f1079024cc87f4",
+      "run_sha256": "261b88a1d9b9c2423bb5409405ea6ab39cdd98300fdcf699dcad990b97a8c60f",
+      "local_folder": "evidence/20261218T013902989526Z-080d1c932b194702afe5e3bbd195f16e",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:39:18.584754+00:00",
+      "finished_utc": "2026-12-18T01:39:19.425230+00:00",
+      "unittest": [
+        "tests.test_fold_servo.ServoTests.test_after_release_never_recloses_on_opposite_edge",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_after_release_never_recloses_on_opposite_edge (tests.test_fold_servo.ServoTests.test_after_release_never_recloses_on_opposite_edge)"
+      ],
+      "errors": [],
+      "stderr_sha256": "61b4915fc466fe8d0c17a31bc7cf61f9da01f8923534a7f3c700e8dc2e71921d",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "b8d6c800d255f1a137f243ddb7ea2335b29ea924fdbb074494efedf7d32a2f39",
+      "local_folder": "evidence/20261218T013918584754Z-b43edb040c8a4c338dcf1a6cfd1a3ae7",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:39:30.810942+00:00",
+      "finished_utc": "2026-12-18T01:39:32.112567+00:00",
+      "unittest": [
+        "tests.test_fold_servo",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 4,
+      "passed": 4,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "ee0de775bc2b0cc556c86f51149d76b2ec6031b5673324e95c4e94a3b1461fc4",
+      "stdout_sha256": "c0ff48c5cf25c60b3f7a36dafbfff4eb681c9b783d02b24743e8f4273e663e96",
+      "run_sha256": "7ecddafec47a910b9f3b9c527ce908fe06fbaee36cf0008495d317c05e68db85",
+      "local_folder": "evidence/20261218T013930810942Z-84bff814876f4f16b6747dc3835555a9",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:42:32.939936+00:00",
+      "finished_utc": "2026-12-18T01:42:34.277899+00:00",
+      "unittest": [
+        "tests.test_fold_servo.ReachTests",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_unreachable_placement_is_bounded_continuously (tests.test_fold_servo.ReachTests.test_unreachable_placement_is_bounded_continuously)"
+      ],
+      "errors": [],
+      "stderr_sha256": "063a73b56501a80adfe9f8372d3cc6fcb05337e4366046199cdbd2b861f9313d",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "ee7bc952d42091ebdb7c529fe056fad9bbcd7c4599c66d6393b55034abfbd8dd",
+      "local_folder": "evidence/20261218T014232939936Z-c895f83748114110958e8cec15ca00a5",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:42:51.868091+00:00",
+      "finished_utc": "2026-12-18T01:42:53.585290+00:00",
+      "unittest": [
+        "tests.test_fold_servo",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 5,
+      "passed": 5,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "61c04b20ce510cc6679b952111dac575b8c57bec814b29033e317f7767bf0139",
+      "stdout_sha256": "1e01e1b7776586a3c5deb62529854f04b6f37a88fba7c0dcba78ef088d666ccc",
+      "run_sha256": "bd56031e0e25b0194e43f0c4a43a48518eff8d8e3b5b40a513e34353d0acece7",
+      "local_folder": "evidence/20261218T014251868091Z-e9a97c63fa5a495498c7a6bba0ac75fe",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:43:26.174866+00:00",
+      "finished_utc": "2026-12-18T01:43:27.154078+00:00",
+      "unittest": [
+        "tests.test_fold_servo.DiagnosticControls",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_predict_hold_and_clocked_plan_are_independent_of_model (tests.test_fold_servo.DiagnosticControls.test_predict_hold_and_clocked_plan_are_independent_of_model)"
+      ],
+      "errors": [],
+      "stderr_sha256": "7ae203653378f29b2001023395c82d56caf7f82047776d826ee6163172304af0",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "3876415458d151064ee35587554c358671939dec3a7c5911f953eb2569e25bed",
+      "local_folder": "evidence/20261218T014326174866Z-9d78aee370994f06b08559aaf6aab908",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:43:51.868304+00:00",
+      "finished_utc": "2026-12-18T01:43:53.371528+00:00",
+      "unittest": [
+        "tests.test_fold_servo",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 6,
+      "passed": 6,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "fc4d8b7ba1ec4299503f1ffe943949791be422da28768403c485b2f6a6318d71",
+      "stdout_sha256": "611f572f54e84cf306345f8289aa952470346abea9c49d5c63f1079024cc87f4",
+      "run_sha256": "b18f25df7c72555aaab3b21e7c2385edf381b69c1c1dda0d3bb92f27693300ea",
+      "local_folder": "evidence/20261218T014351868304Z-7013b4fd9c314423bc0732576b07488b",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:44:26.997957+00:00",
+      "finished_utc": "2026-12-18T01:44:27.911767+00:00",
+      "unittest": [
+        "tests.test_fold_servo.WristRecovery",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_synthetic_wrist_pair_alone_recovers_both_near_and_far_corners (tests.test_fold_servo.WristRecovery.test_synthetic_wrist_pair_alone_recovers_both_near_and_far_corners)"
+      ],
+      "errors": [],
+      "stderr_sha256": "f02d90de6087cc38a05431e663ef297bc480d60437e011f6e5223beadf58d1a0",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "778fbea6c84136946018652b2609e64491313fafbb59ce50fb58b770ead9b8a2",
+      "local_folder": "evidence/20261218T014426997957Z-c504538b7c9249869748bcfa89f14324",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:44:58.002351+00:00",
+      "finished_utc": "2026-12-18T01:44:59.394217+00:00",
+      "unittest": [
+        "tests.test_fold_servo.WristRecovery",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 1,
+      "passed": 1,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "bd00e3975c87b818be1217bf9a4b22326a2bcfee7a99c1ed37540ccb61cb3c49",
+      "stdout_sha256": "7176cf0571f92d678bfa29995d7f4a36bfbefd81b1d576e43e5298d8cd12edd7",
+      "run_sha256": "d6dc8965fc2deb868b6d01c623f7f464821a6c5e7b54f615ba5f0425673b00e0",
+      "local_folder": "evidence/20261218T014458002351Z-3a6852c9f49040aca3a3ea63c46b1a2d",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:45:13.340055+00:00",
+      "finished_utc": "2026-12-18T01:45:14.553816+00:00",
+      "unittest": [
+        "tests.test_fold_loop.WristOnlyTests",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_assist_has_no_overhead_and_uses_only_wrist_stream (tests.test_fold_loop.WristOnlyTests.test_assist_has_no_overhead_and_uses_only_wrist_stream)"
+      ],
+      "errors": [],
+      "stderr_sha256": "3e8f0c855cd295cd9c2666ae7b33e8f9958846b2abb536d4aebfcf1845f192dc",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "f7f225814d3b08fe4677f035674dcf4854b580ddce5627b0a5a58cf0b88e28ab",
+      "local_folder": "evidence/20261218T014513340055Z-b6b97a7d17214fad867f2b7118784ddc",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "B1/C2",
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:45:34.118352+00:00",
+      "finished_utc": "2026-12-18T01:45:35.801921+00:00",
+      "unittest": [
+        "tests.test_fold_loop.WristOnlyTests",
+        "tests.test_fold_servo",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 8,
+      "passed": 8,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "8e8d886b562073ae22c038a993b3350c013ce81fd4572465f8f722b959268465",
+      "stdout_sha256": "611f572f54e84cf306345f8289aa952470346abea9c49d5c63f1079024cc87f4",
+      "run_sha256": "55c5d951e4ac1e55533bf2bd73b11fdf487fc04ea528a95ae6542a0bdde954c5",
+      "local_folder": "evidence/20261218T014534118352Z-c3d88d0dfd064e0c936e80d74d0ab625",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:46:27.358315+00:00",
+      "finished_utc": "2026-12-18T01:46:28.790927+00:00",
+      "unittest": [
+        "tests.test_fold_loop.FoldQuality",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_projected_coverage_and_unsafe_overextension_flagged_separately (tests.test_fold_loop.FoldQuality.test_projected_coverage_and_unsafe_overextension_flagged_separately)"
+      ],
+      "errors": [],
+      "stderr_sha256": "b11a0f44549adafbf83705ac31d2a0539e659254a77f158e0be89d81d1573d60",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "d7deddc2a55adf80dade3d9dde5edcb5f60006d25984dc74069f8b0af69a1de9",
+      "local_folder": "evidence/20261218T014627358315Z-8384aed864a04235a0544ad1b88d1a97",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:47:01.285111+00:00",
+      "finished_utc": "2026-12-18T01:47:02.486149+00:00",
+      "unittest": [
+        "tests.test_fold_loop.FoldQuality",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 1,
+      "passed": 1,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "5853866990ab1ecee344338eab54c559a7b4a4dcc819536a3321ca951c1b6c39",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "fb751e5f4d46b9ee00bcbd8910a8852bd233c1492abadfab43792182391aba87",
+      "local_folder": "evidence/20261218T014701285111Z-6b7414e7649049589a5161528c0a27f4",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:49:21.154504+00:00",
+      "finished_utc": "2026-12-18T01:49:22.054496+00:00",
+      "unittest": [
+        "tests.test_fold_loop.InterventionTests",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 2,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 2,
+      "failure_events": 2,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_only_declared_sensor_and_input_can_reach_assist (tests.test_fold_loop.InterventionTests.test_only_declared_sensor_and_input_can_reach_assist)",
+        "test_pairs_reject_post_hoc_changes_and_nonidentical_prefix (tests.test_fold_loop.InterventionTests.test_pairs_reject_post_hoc_changes_and_nonidentical_prefix)"
+      ],
+      "errors": [],
+      "stderr_sha256": "d589c9145480812ecd4014e05a19b95147056b087adbdf9ea41b902fb39d917a",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "4575f8619cdbb99f2c51a0e0957415f271caac58df1a6ab93385d821e158a08f",
+      "local_folder": "evidence/20261218T014921154504Z-e403d28e3a0043e4b0a8f463672fd42b",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:50:37.983078+00:00",
+      "finished_utc": "2026-12-18T01:50:39.323936+00:00",
+      "unittest": [
+        "tests.test_fold_loop.InterventionTests",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 2,
+      "passed": 2,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "665b430cfe3c5824c1f675dc8ae718472a616185f270495d093ca53b7ac7fb02",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "ca6ade3d35390e5750f2ae9e8a2a9aa0fc1cf1b03a3ca8e8a80667b62dbc74c2",
+      "local_folder": "evidence/20261218T015037983078Z-ecc2b6f1757c4018bbcf8fb7d3f4fd59",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "regression",
+      "scenario": [
+        "whole-suite"
+      ],
+      "started_utc": "2026-12-18T01:52:32.182915+00:00",
+      "finished_utc": "2026-12-18T01:53:02.510341+00:00",
+      "unittest": [
+        "discover",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 213,
+      "passed": 213,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "ef86cfdd375392eea5964d12c4d99f15a4c33c04cf3ffdfc1de2eb04d55d6c14",
+      "stdout_sha256": "281d684a8ddee5751b80c9d2081b2162e68261e943067cedff92aa521ed45a22",
+      "run_sha256": "89ebc9b6b9896d28d329dde6a77f7675db11f1dc614a19e926a7c1adb13df8ef",
+      "local_folder": "evidence/20261218T015232182915Z-d935b8815d2541fba73117f86e3fff1a",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "D1"
+      ],
+      "started_utc": "2026-12-18T01:53:31.519835+00:00",
+      "finished_utc": "2026-12-18T01:53:31.583876+00:00",
+      "unittest": [
+        "tests.test_fold_page",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 2,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 2,
+      "failure_events": 1,
+      "error_events": 1,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_pack_is_little_endian_tenth_millimetres_and_never_wraps (tests.test_fold_page.PageDataTests.test_pack_is_little_endian_tenth_millimetres_and_never_wraps)"
+      ],
+      "errors": [
+        "test_frame_showing_peak_is_between_grasp_and_release (tests.test_fold_page.PageDataTests.test_frame_showing_peak_is_between_grasp_and_release)"
+      ],
+      "stderr_sha256": "e6a7bad44ae370c5186799d9ef9e380bebfb86f1558980edb1280d01dcbcc140",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "f6d2c1f6068c88993ff3d65e73cd2856252864a8bf4c72e4c4f6319ac6f35285",
+      "local_folder": "evidence/20261218T015331519835Z-b8183b86f2564a74bf15ad94f17bb560",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "D1"
+      ],
+      "started_utc": "2026-12-18T01:54:11.227330+00:00",
+      "finished_utc": "2026-12-18T01:54:11.364519+00:00",
+      "unittest": [
+        "tests.test_fold_page",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 2,
+      "passed": 2,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "af375caf79dfb840d716de32755b895c3b70aabb43388c35c19f459421db243f",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "25fac461d7be45465ad5ce8882b1e06963f6920537ff1249edf37a3d511e351b",
+      "local_folder": "evidence/20261218T015411227330Z-ec1a7a73834d49bfa06f8531e6ff9812",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:54:34.463786+00:00",
+      "finished_utc": "2026-12-18T01:54:35.743419+00:00",
+      "unittest": [
+        "tests.test_fold_loop.ComparisonTests",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_direct_and_frozen_groups_are_not_conflated_with_geometry (tests.test_fold_loop.ComparisonTests.test_direct_and_frozen_groups_are_not_conflated_with_geometry)"
+      ],
+      "errors": [],
+      "stderr_sha256": "78df903c847ab2a4c12dea6be899b28c7b5c8beb89501ded326f8964b333ab9c",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "f83d2f4175121551d3e04d197a0907f6d46cf5d78aa17c3840153a964aac75cb",
+      "local_folder": "evidence/20261218T015434463786Z-854d6ccd0cb34257a204b47fc18c07e5",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:54:51.584494+00:00",
+      "finished_utc": "2026-12-18T01:54:52.868572+00:00",
+      "unittest": [
+        "tests.test_fold_loop.ComparisonTests",
+        "tests.test_fold_loop.InterventionTests",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 3,
+      "passed": 3,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "cf264b92a9db55d6c838d5fd4cb17d0c7520703170c231f1f82f349128dc097b",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "a850bc9640e8e2420540570dc09ffa395967eb14eb0c2e2a02b375fff51080af",
+      "local_folder": "evidence/20261218T015451584494Z-2515c15ce9cf4fbaba8d66f6d0353bb9",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:55:48.374992+00:00",
+      "finished_utc": "2026-12-18T01:55:49.481630+00:00",
+      "unittest": [
+        "tests.test_fold_loop.ComparisonTests.test_same_shift_separates_image_path_from_action_path",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_same_shift_separates_image_path_from_action_path (tests.test_fold_loop.ComparisonTests.test_same_shift_separates_image_path_from_action_path)"
+      ],
+      "errors": [],
+      "stderr_sha256": "12d5ae888d21d77d3f06bc9b95e2aa050bb154bc78b18ee3e98386c724019cb8",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "a90af368af2d0660030c4958a2ff2756801fc1cb1654c137902c778779be18ab",
+      "local_folder": "evidence/20261218T015548374992Z-e18ce889db424379889ee4fa2cd9dfca",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:56:10.309855+00:00",
+      "finished_utc": "2026-12-18T01:56:11.492873+00:00",
+      "unittest": [
+        "tests.test_fold_loop.ComparisonTests",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 2,
+      "passed": 2,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "9a69a1c3154010a85a8080650af2c8eeb19420356114aa2a7388dbfe2bf3c643",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "a9e5dd038f32de4febe9d501325dca963433c0c3682952a7d8ea6277a07020d1",
+      "local_folder": "evidence/20261218T015610309855Z-46eb3012f0474bbbb6868e21175dcb79",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:56:23.452843+00:00",
+      "finished_utc": "2026-12-18T01:56:24.584055+00:00",
+      "unittest": [
+        "tests.test_fold_loop.EdgeTests",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 2,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 2,
+      "failure_events": 2,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_camera_table_boundary_is_scored_even_when_solver_supports_cloth (tests.test_fold_loop.EdgeTests.test_camera_table_boundary_is_scored_even_when_solver_supports_cloth)",
+        "test_no_intervention_without_second_query (tests.test_fold_loop.EdgeTests.test_no_intervention_without_second_query)"
+      ],
+      "errors": [],
+      "stderr_sha256": "291dbaadd0fb643ce4377c9641c6e328287a512aac7b4ae90336ceccb821d3d9",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "60519b968beb1470d80ec9f1640b3f13c1161553ff1de365c7f548a7da29239e",
+      "local_folder": "evidence/20261218T015623452843Z-0531a897db66488cac601233107f67b1",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "B1/C2"
+      ],
+      "started_utc": "2026-12-18T01:56:42.388821+00:00",
+      "finished_utc": "2026-12-18T01:56:43.572726+00:00",
+      "unittest": [
+        "tests.test_fold_loop.EdgeTests",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 2,
+      "passed": 2,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "a9bd16f1f33718eac5747a6b11a5b79830dbaa85b2e161e7cb0f80dfae819376",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "9ffc99f8a142d2c7b6500811896e9c7800c20471c334d83959dfafe09ff38042",
+      "local_folder": "evidence/20261218T015642388821Z-23c84d8b52154cffaaefe190cb17a311",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:57:54.624510+00:00",
+      "finished_utc": "2026-12-18T01:57:55.591112+00:00",
+      "unittest": [
+        "tests.test_fold_reach",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 2,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 2,
+      "failure_events": 1,
+      "error_events": 1,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_active_limit_at_first_lift_has_submillimetre_solution (tests.test_fold_reach.JointLimitTests.test_active_limit_at_first_lift_has_submillimetre_solution)"
+      ],
+      "errors": [
+        "test_moving_the_goal_close_to_the_elbow_does_not_force_divergence (tests.test_fold_reach.JointLimitTests.test_moving_the_goal_close_to_the_elbow_does_not_force_divergence)"
+      ],
+      "stderr_sha256": "06c95be46f875c6c74325c80a3bf6f7d90b9faab1168b39a12a4df4bb50f2b54",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "7d5931ba47accb3916ca96873fdef3064faf9cd51491ba042b0ba271c825bf87",
+      "local_folder": "evidence/20261218T015754624510Z-64ec9469d6034132a6048ae1315c028b",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T01:58:22.610432+00:00",
+      "finished_utc": "2026-12-18T01:58:23.597684+00:00",
+      "unittest": [
+        "tests.test_fold_reach",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 2,
+      "passed": 2,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "598d57fdb10d86c91ca5217613fbf4c6c66f29282114d4a84c5a27fc559d5a79",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "d90592f9dad8ae3164e07434d3f9358da4ed08aed026de66761923f6c670df13",
+      "local_folder": "evidence/20261218T015822610432Z-d04427ddd5104e54a125a349e5f7e32b",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C1"
+      ],
+      "started_utc": "2026-12-18T02:01:09.835356+00:00",
+      "finished_utc": "2026-12-18T02:01:09.906164+00:00",
+      "unittest": [
+        "tests.test_fold_policy.RepeatChecks",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_reinference_picks_only_allowed_pixel_source (tests.test_fold_policy.RepeatChecks.test_reinference_picks_only_allowed_pixel_source)"
+      ],
+      "errors": [],
+      "stderr_sha256": "078fffe4ecba38ca27fc19aff73a146a0aa785d5b398ab244f20933b90b39d6f",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "7c37afbd058072268d6d940b431cb02d366106b831219a5d637137de6e70684e",
+      "local_folder": "evidence/20261218T020109835356Z-bf825e1f2d3840f1b6c93648c996e049",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C1"
+      ],
+      "started_utc": "2026-12-18T02:01:30.839440+00:00",
+      "finished_utc": "2026-12-18T02:01:32.020182+00:00",
+      "unittest": [
+        "tests.test_fold_policy.RepeatChecks",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 1,
+      "passed": 1,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "6ebb442f2ab8f30064ea522a212fa6c999ad0454ba44f42cc9921e9f5ec09c11",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "fc633849939e7a17e2b4705dfacc59d8e4160c352df1662a0e595ec372bba68f",
+      "local_folder": "evidence/20261218T020130839440Z-7868e7d8267f4a06a8b9bae6f1b9d308",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T02:11:33.025838+00:00",
+      "finished_utc": "2026-12-18T02:11:34.071851+00:00",
+      "unittest": [
+        "tests.test_fold_reach.TimingTests",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 3,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 3,
+      "failure_events": 2,
+      "error_events": 1,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_forecast_uses_only_the_same_model_call_and_preserves_motion (tests.test_fold_reach.TimingTests.test_forecast_uses_only_the_same_model_call_and_preserves_motion)",
+        "test_height_limit_only_affects_early_carry_and_keeps_targets_visible (tests.test_fold_reach.TimingTests.test_height_limit_only_affects_early_carry_and_keeps_targets_visible)"
+      ],
+      "errors": [
+        "test_refined_controllers_reject_unknown_kind_or_forecasting_for_clock (tests.test_fold_reach.TimingTests.test_refined_controllers_reject_unknown_kind_or_forecasting_for_clock)"
+      ],
+      "stderr_sha256": "9976337979c8d48fa56be5569392e586dd7cb929db46dbc8dbecbc737b5ba848",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "db6c5cdad420277fef7be0b900e712661c409ee951b57cc492663134e91cd22d",
+      "local_folder": "evidence/20261218T021133025838Z-a5d8173437aa4097ba3a4e4157c07e1e",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2"
+      ],
+      "started_utc": "2026-12-18T02:12:06.209098+00:00",
+      "finished_utc": "2026-12-18T02:12:07.278875+00:00",
+      "unittest": [
+        "tests.test_fold_reach",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 5,
+      "passed": 5,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "b150ded8ba88995299462668200a60b5e86ff66e627d6f0d9ec57cbc44091e1d",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "5a08d245d894cc5e095efd8f933486ad2f14af6c3c9f3f82e5160db745ab2c7a",
+      "local_folder": "evidence/20261218T021206209098Z-88a3f1138eee46dcaaf3df917d0cf82a",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2",
+        "D1"
+      ],
+      "started_utc": "2026-12-18T02:15:31.324797+00:00",
+      "finished_utc": "2026-12-18T02:15:32.444285+00:00",
+      "unittest": [
+        "tests.test_fold_reach.TimingTests.test_same_shoulder_branch_keeps_real_actuator_and_proposal_bounds",
+        "tests.test_fold_page.PageDataTests.test_export_refuses_an_incomplete_or_invalid_recording",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 2,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 2,
+      "failure_events": 0,
+      "error_events": 2,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [
+        "test_same_shoulder_branch_keeps_real_actuator_and_proposal_bounds (tests.test_fold_reach.TimingTests.test_same_shoulder_branch_keeps_real_actuator_and_proposal_bounds)",
+        "test_export_refuses_an_incomplete_or_invalid_recording (tests.test_fold_page.PageDataTests.test_export_refuses_an_incomplete_or_invalid_recording)"
+      ],
+      "stderr_sha256": "19e0dcae46cd0eed8aee1249dcd85436e2ee501c670f32516fe117881b54903c",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "601db8e0825dda11442cca430e2db92fec295d3fd84d58ede7c81d01e434f466",
+      "local_folder": "evidence/20261218T021531324797Z-3beda4fec4884449a21b98c7afb32934",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2",
+        "D1"
+      ],
+      "started_utc": "2026-12-18T02:16:03.269023+00:00",
+      "finished_utc": "2026-12-18T02:16:04.408967+00:00",
+      "unittest": [
+        "tests.test_fold_reach",
+        "tests.test_fold_page",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 9,
+      "passed": 9,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "f824f1fee24c12721e0478ddb768c74e344dfce0863e0dc34108593f61765614",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "b2cd7fb8ac0432a254d2b3e32356ce6dd5e0e745bbc15362da76d9ac4e16addd",
+      "local_folder": "evidence/20261218T021603269023Z-0c632ebe3cb9481aa88b91323a388c2e",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2/D2"
+      ],
+      "started_utc": "2026-12-18T02:18:35.116842+00:00",
+      "finished_utc": "2026-12-18T02:18:35.181000+00:00",
+      "unittest": [
+        "tests.test_fold_transfer",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 4,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 4,
+      "failure_events": 0,
+      "error_events": 4,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [
+        "test_pair_requires_same_friction_state_pixels_and_first_proposal (tests.test_fold_transfer.TransferTests.test_pair_requires_same_friction_state_pixels_and_first_proposal)",
+        "test_reject_missing_coverage_and_unverified_reinference (tests.test_fold_transfer.TransferTests.test_reject_missing_coverage_and_unverified_reinference)",
+        "test_shifted_scene_names_do_not_collapse_with_no_disturbance (tests.test_fold_transfer.TransferTests.test_shifted_scene_names_do_not_collapse_with_no_disturbance)",
+        "test_signed_trajectory_changes_remain_separate_from_solver_error (tests.test_fold_transfer.TransferTests.test_signed_trajectory_changes_remain_separate_from_solver_error)"
+      ],
+      "stderr_sha256": "bfc81c7f2a74a67dee64685acc5348395f68eb7b56c545d783db54bdc85ddb34",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "ac44f763ea88d7c5c201e8f6b5dc817c0e899630dd042cdcbf9d078cf1adc86f",
+      "local_folder": "evidence/20261218T021835116842Z-b2626b4a5e71476284ddd42291e32cff",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2/D2"
+      ],
+      "started_utc": "2026-12-18T02:19:32.961426+00:00",
+      "finished_utc": "2026-12-18T02:19:34.052393+00:00",
+      "unittest": [
+        "tests.test_fold_transfer",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 4,
+      "passed": 4,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "5f426fd281ee492d70062c3699578c831692163e84850be92ade034dac1ddee5",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "ae0f337413cf0afe55cab47a2a20198395182335e1f98bbd34e074cfbfcc030c",
+      "local_folder": "evidence/20261218T021932961426Z-983ffec7b0ac438ab9289bbe228c038c",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2/D3"
+      ],
+      "started_utc": "2026-12-18T02:24:32.712774+00:00",
+      "finished_utc": "2026-12-18T02:24:33.557708+00:00",
+      "unittest": [
+        "tests.test_fold_probe",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 4,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 4,
+      "failure_events": 1,
+      "error_events": 3,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_fault_is_once_on_rising_edge_not_sustained_or_cross_hand (tests.test_fold_probe.MissTests.test_fault_is_once_on_rising_edge_not_sustained_or_cross_hand)"
+      ],
+      "errors": [
+        "test_control_path_matches_original_step_when_unperturbed (tests.test_fold_probe.MissTests.test_control_path_matches_original_step_when_unperturbed)",
+        "test_detector_uses_only_present_rgb_pose_and_prior_corner_estimate (tests.test_fold_probe.ProbeTests.test_detector_uses_only_present_rgb_pose_and_prior_corner_estimate)",
+        "test_threshold_and_masking_consume_no_contact_or_scene_id (tests.test_fold_probe.ProbeTests.test_threshold_and_masking_consume_no_contact_or_scene_id)"
+      ],
+      "stderr_sha256": "87729e83211bda64be7751317cd2e2416275af13f90df8764f70ef5f355a54d8",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "fa72201b1df4cd1e6445ac5db66f0cd69660ff3b7b6903e84b8b5a489c34e7d2",
+      "local_folder": "evidence/20261218T022432712774Z-366b131c8d1f4154ab1026e8f03bea0c",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2/D3"
+      ],
+      "started_utc": "2026-12-18T02:25:06.533954+00:00",
+      "finished_utc": "2026-12-18T02:25:07.660926+00:00",
+      "unittest": [
+        "tests.test_fold_probe",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 4,
+      "passed": 4,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "084688daf95904d2da55efee87eecfbed55dc06bfa59d28b8ae37fcfa7b537ec",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "c90d41e003db52951e8e723aaf29074dba5647da7e5ed939de7b5b0fc13563d6",
+      "local_folder": "evidence/20261218T022506533954Z-8825f0c46fb84e59a1fa743b98a1b61f",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2/D3"
+      ],
+      "started_utc": "2026-12-18T02:27:29.976509+00:00",
+      "finished_utc": "2026-12-18T02:27:31.072709+00:00",
+      "unittest": [
+        "tests.test_fold_probe.ProbeTests.test_threshold_and_masking_consume_no_contact_or_scene_id",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_threshold_and_masking_consume_no_contact_or_scene_id (tests.test_fold_probe.ProbeTests.test_threshold_and_masking_consume_no_contact_or_scene_id)"
+      ],
+      "errors": [],
+      "stderr_sha256": "05fd72a9af72af7f1431155e9153f4d668f6f6d16fefea7a4353e02f2e7e7b5a",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "ab552317f03036672346eeee5684b4c613bee3802da555ef15afcafb37e2be43",
+      "local_folder": "evidence/20261218T022729976509Z-4920bdb31ded48e39afe665bbce5e15a",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2/D3"
+      ],
+      "started_utc": "2026-12-18T02:27:41.966519+00:00",
+      "finished_utc": "2026-12-18T02:27:42.964353+00:00",
+      "unittest": [
+        "tests.test_fold_probe",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 4,
+      "passed": 4,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "084688daf95904d2da55efee87eecfbed55dc06bfa59d28b8ae37fcfa7b537ec",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "c02afbf25fb76970a72b5618a82123311eb2a114dbfd9a0022952f5b6a81fa12",
+      "local_folder": "evidence/20261218T022741966519Z-a9c872f7c06c444faabc5d70cc41c28c",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2/D3"
+      ],
+      "started_utc": "2026-12-18T02:28:48.391047+00:00",
+      "finished_utc": "2026-12-18T02:28:49.597905+00:00",
+      "unittest": [
+        "tests.test_fold_probe.ProofTests",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 3,
+      "passed": 1,
+      "rate": 0.3333333333333333,
+      "failed_cases": 2,
+      "failure_events": 0,
+      "error_events": 2,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [
+        "test_check_only_diverges_after_the_inspection_query (tests.test_fold_probe.ProofTests.test_check_only_diverges_after_the_inspection_query)",
+        "test_missing_hand_decision_is_compared_with_actual_pins_only_afterwards (tests.test_fold_probe.ProofTests.test_missing_hand_decision_is_compared_with_actual_pins_only_afterwards)"
+      ],
+      "stderr_sha256": "20ff0d3c1ca71536aa0249803bd7c2670a155e9eb7ba39330821203af72863b7",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "764ee989d8b8ee25829548bfa34a24dbf4775e94d51a911474965e10d05c17b4",
+      "local_folder": "evidence/20261218T022848391047Z-74593aac26c443a8b8961582a8ba7224",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2/D3"
+      ],
+      "started_utc": "2026-12-18T02:30:20.133353+00:00",
+      "finished_utc": "2026-12-18T02:30:21.281739+00:00",
+      "unittest": [
+        "tests.test_fold_probe",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 7,
+      "passed": 7,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "46dfeda2cc10caf86d3e08c46b8aae6d8251b13d58973e27f8cdf9672796a48f",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "ace011e49e284d8e0bd892c6b7da86691f0449ab245fc6711173b5a8ab5faeb8",
+      "local_folder": "evidence/20261218T023020133353Z-b05cfdadc5274ccfb86021d270cf01da",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2/D2"
+      ],
+      "started_utc": "2026-12-18T02:32:44.089277+00:00",
+      "finished_utc": "2026-12-18T02:32:45.981030+00:00",
+      "unittest": [
+        "tests.test_fold_transfer.TransferTests.test_black_model_camera_is_an_intervention_at_query_zero_only",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 0,
+      "error_events": 1,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [
+        "test_black_model_camera_is_an_intervention_at_query_zero_only (tests.test_fold_transfer.TransferTests.test_black_model_camera_is_an_intervention_at_query_zero_only)"
+      ],
+      "stderr_sha256": "51ea5c58a9eb8fbfeda67fe6da7055cfb31b8e7213f2e9c09643b22e673351b2",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "0aa93d9973500c4c0cc3fc2241d431cbcfe61a876aa78ba7f87c1d61a530e5a1",
+      "local_folder": "evidence/20261218T023244089277Z-c06fa6b87df34a139c30571508f344d3",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "B1/C2",
+        "C2/D2"
+      ],
+      "started_utc": "2026-12-18T02:32:59.036424+00:00",
+      "finished_utc": "2026-12-18T02:33:00.458826+00:00",
+      "unittest": [
+        "tests.test_fold_transfer",
+        "tests.test_fold_loop.ComparisonTests",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 7,
+      "passed": 7,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "6a6243aef23685e032622610f4a278a1cc2ff2503b73764f0f1721ec2c7e4866",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "09652cb654da6eee5ad405890655c0b09850b79c1033f440865d4d9addde9f04",
+      "local_folder": "evidence/20261218T023259036424Z-e2103d6cc7b14a97b0b213a75c9640c6",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "C2/D2",
+        "C2/D3"
+      ],
+      "started_utc": "2026-12-18T02:35:42.637757+00:00",
+      "finished_utc": "2026-12-18T02:35:43.867774+00:00",
+      "unittest": [
+        "tests.test_fold_transfer.TransferTests.test_only_first_intent_is_a_commit_and_existing_narrowing_is_not_new",
+        "tests.test_fold_probe.ProofTests.test_observing_a_miss_is_distinct_from_acting_on_it",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 2,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 2,
+      "failure_events": 0,
+      "error_events": 2,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [
+        "test_only_first_intent_is_a_commit_and_existing_narrowing_is_not_new (tests.test_fold_transfer.TransferTests.test_only_first_intent_is_a_commit_and_existing_narrowing_is_not_new)",
+        "test_observing_a_miss_is_distinct_from_acting_on_it (tests.test_fold_probe.ProofTests.test_observing_a_miss_is_distinct_from_acting_on_it)"
+      ],
+      "stderr_sha256": "a2d2240f104490a3ccb4e8c5503dd13a40547ffc50c1328d164a5b860950130c",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "5edbae8f2e34c9afd1d29fed71d166bad33af907d23bd60a74c5d6d41fc365c1",
+      "local_folder": "evidence/20261218T023542637757Z-f0f7517940fd4bf1b2de3da200704447",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2/D2",
+        "C2/D3"
+      ],
+      "started_utc": "2026-12-18T02:36:00.994966+00:00",
+      "finished_utc": "2026-12-18T02:36:02.913625+00:00",
+      "unittest": [
+        "tests.test_fold_probe",
+        "tests.test_fold_transfer",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 14,
+      "passed": 14,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "1aca72b851399326440eff3bbdf585949d13aa51d4ed2e3d1c895272fa28867b",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "8d75b131b041a38893e30b57512bba72af512bd3b4e1dc068cfd7ba8d6f47b5e",
+      "local_folder": "evidence/20261218T023600994966Z-d6972942365e4424af7fe6a477af34cd",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "D3"
+      ],
+      "started_utc": "2026-12-18T02:38:11.850866+00:00",
+      "finished_utc": "2026-12-18T02:38:13.562754+00:00",
+      "unittest": [
+        "tests.test_fold_guard",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 3,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 3,
+      "failure_events": 0,
+      "error_events": 3,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [
+        "test_detects_stuck_previous_image_with_tiny_noise_during_active_motion (tests.test_fold_guard.ViewTests.test_detects_stuck_previous_image_with_tiny_noise_during_active_motion)",
+        "test_if_one_camera_loses_colour_the_other_must_not_be_opened (tests.test_fold_guard.ViewTests.test_if_one_camera_loses_colour_the_other_must_not_be_opened)",
+        "test_plain_grey_spoofs_frozen_gate_and_the_check_must_withhold_both_hands (tests.test_fold_guard.ViewTests.test_plain_grey_spoofs_frozen_gate_and_the_check_must_withhold_both_hands)"
+      ],
+      "stderr_sha256": "f57910f6787dfaf98854189ca486f9523c8fa75294ed60e1223886bfd78cc809",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "74054b914eda5930c1a4c372676e042ff4252acebd69a9b272b0bb2ce566a043",
+      "local_folder": "evidence/20261218T023811850866Z-38f3fca4a1aa479e86e394f6df76bf0c",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "D3"
+      ],
+      "started_utc": "2026-12-18T02:38:29.919254+00:00",
+      "finished_utc": "2026-12-18T02:38:31.266642+00:00",
+      "unittest": [
+        "tests.test_fold_guard",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 3,
+      "passed": 3,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "a1f5d7f4b0fb2126c58e675235c6578356b1043c75bd99b8a4bb557a8fc4c9c6",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "51e26c31fde39179530228df820738065c4d55c9a2bad65a06c89e1d725f6913",
+      "local_folder": "evidence/20261218T023829919254Z-cf85a5541cc244cdbd307ec39af515aa",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "D3"
+      ],
+      "started_utc": "2026-12-18T02:39:38.233299+00:00",
+      "finished_utc": "2026-12-18T02:39:39.227527+00:00",
+      "unittest": [
+        "tests.test_fold_guard.ViewTests.test_same_image_twice_or_swapped_views_are_not_two_independent_checks",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_same_image_twice_or_swapped_views_are_not_two_independent_checks (tests.test_fold_guard.ViewTests.test_same_image_twice_or_swapped_views_are_not_two_independent_checks)"
+      ],
+      "errors": [],
+      "stderr_sha256": "03bc8cbe303096674a30391276c1caf061e9810d8166d25e517889db964b3758",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "d0396ca2e216752ae78bf8054980907536ece45f358b382754ddc6371f928803",
+      "local_folder": "evidence/20261218T023938233299Z-3e2145e0c1064222ab7eb07484619411",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "D3"
+      ],
+      "started_utc": "2026-12-18T02:39:52.772679+00:00",
+      "finished_utc": "2026-12-18T02:39:54.189412+00:00",
+      "unittest": [
+        "tests.test_fold_guard",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 4,
+      "passed": 4,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "09c0b95a1e5cfb6a63b852b64c6a3bcff2e5f4dab0b1f2332d7bfae160250184",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "7ebda849228649973e0b8136493d314c91a2c435e70f0e53c2c9613f6d8e8b2f",
+      "local_folder": "evidence/20261218T023952772679Z-50ffbc6911924478b3695320dffd164a",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "D1"
+      ],
+      "started_utc": "2026-12-18T02:41:26.706085+00:00",
+      "finished_utc": "2026-12-18T02:41:26.800647+00:00",
+      "unittest": [
+        "tests.test_fold_page.PageDataTests.test_recovery_view_links_counterfactuals_to_the_correct_decision_frame",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 0,
+      "error_events": 1,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [
+        "test_recovery_view_links_counterfactuals_to_the_correct_decision_frame (tests.test_fold_page.PageDataTests.test_recovery_view_links_counterfactuals_to_the_correct_decision_frame)"
+      ],
+      "stderr_sha256": "fa2857761dcddc1bf7b8924da6f89e15f0f6b15cc6cead3ce824766008aa5ddb",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "c331c7f9eac8356337a22ad7773736da51052e600b45d37b6352a3a8975139b9",
+      "local_folder": "evidence/20261218T024126706085Z-1406c4e934284a63829679711d408b07",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "D1"
+      ],
+      "started_utc": "2026-12-18T02:42:04.502773+00:00",
+      "finished_utc": "2026-12-18T02:42:06.559155+00:00",
+      "unittest": [
+        "tests.test_fold_page",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 4,
+      "passed": 4,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "bda7b1be1065520e8dc1c2c2190ecaee0fea5f2d45970e6e56d14ad430fd9354",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "8203b4590c1c1f85d4da5cbf1995a92c0defa100d3eae8dd1af6a697b35d0779",
+      "local_folder": "evidence/20261218T024204502773Z-6e92167ed5e7405cb38803ce7da9ab58",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "D3"
+      ],
+      "started_utc": "2026-12-18T02:47:56.994071+00:00",
+      "finished_utc": "2026-12-18T02:47:57.061027+00:00",
+      "unittest": [
+        "tests.test_fold_contact",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 2,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 2,
+      "failure_events": 0,
+      "error_events": 2,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [
+        "test_distances_to_interior_edge_and_designated_corner_under_rigid_motion (tests.test_fold_contact.ContactTests.test_distances_to_interior_edge_and_designated_corner_under_rigid_motion)",
+        "test_initial_closure_and_later_true_edges_count_not_closed_dwell (tests.test_fold_contact.ContactTests.test_initial_closure_and_later_true_edges_count_not_closed_dwell)"
+      ],
+      "stderr_sha256": "394bab296502f07494e248b586789b1e3ee4c11b35d8574f4afecfcc989d273b",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "94b09c7b85bc7f83e19609db97623b17543392827f7ef6015d4e15b9ae6a21e2",
+      "local_folder": "evidence/20261218T024756994071Z-ed709de2acdf449b98e0fb8c9bfba6ee",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "D3"
+      ],
+      "started_utc": "2026-12-18T02:48:33.656300+00:00",
+      "finished_utc": "2026-12-18T02:48:35.041877+00:00",
+      "unittest": [
+        "tests.test_fold_contact",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 2,
+      "passed": 2,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "1c8e0adac8dc6d772fd8ccadfb53afe564712fa37eb2c2a941b58fbbad1db814",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "e49af18238516591f88e45c4ad6bc86f3aad43a3869172b800508505b0411404",
+      "local_folder": "evidence/20261218T024833656300Z-2dabcfa1f4bb49adb0be15e9ba937c8b",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "regression",
+      "scenario": [
+        "whole-suite"
+      ],
+      "started_utc": "2026-12-18T02:52:41.717946+00:00",
+      "finished_utc": "2026-12-18T02:52:57.086425+00:00",
+      "unittest": [
+        "discover",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 248,
+      "passed": 248,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "9bdfcf7faa0f2b54fd5bc48f20428e5fa3a1d5514719436258cefe9644d634b2",
+      "stdout_sha256": "c6282613bfdfbfc02b9a8620aebcab10b1ea7e99446907b1af8e5889fd369f3a",
+      "run_sha256": "8a3a7516633fb059906a9aa1f7c167e353e581b6eedeee196a35e1b8e1f317cd",
+      "local_folder": "evidence/20261218T025241717946Z-a941052367374bda8eced23a1fc3952a",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "E1/E2/E3"
+      ],
+      "started_utc": "2026-12-18T02:56:12.941429+00:00",
+      "finished_utc": "2026-12-18T02:56:13.731709+00:00",
+      "unittest": [
+        "tests.test_fold_wrists",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 3,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 3,
+      "failure_events": 2,
+      "error_events": 1,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_first_edge_inputs_and_target_have_distinct_frame_indices (tests.test_fold_wrists.WristInterventions.test_first_edge_inputs_and_target_have_distinct_frame_indices)",
+        "test_pairing_only_replaces_named_side_and_never_mutates_input (tests.test_fold_wrists.WristInterventions.test_pairing_only_replaces_named_side_and_never_mutates_input)"
+      ],
+      "errors": [
+        "test_missing_late_and_early_closures_keep_the_full_denominator (tests.test_fold_wrists.WristInterventions.test_missing_late_and_early_closures_keep_the_full_denominator)"
+      ],
+      "stderr_sha256": "0ddf33fd82f53441a0ea4eb75ccad7eb511d02c2176749aa24773fe38fbef2b0",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "9b7986473008ce054bcc3e0f2333c56e2db1c91010025be1ea3c89d52777577f",
+      "local_folder": "evidence/20261218T025612941429Z-2a8e232fe6354780b8a6e6afba16d61d",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "E1/E2/E3"
+      ],
+      "started_utc": "2026-12-18T02:56:19.300865+00:00",
+      "finished_utc": "2026-12-18T02:56:20.112221+00:00",
+      "unittest": [
+        "tests.test_fold_wrists",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 3,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 3,
+      "failure_events": 3,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_first_edge_inputs_and_target_have_distinct_frame_indices (tests.test_fold_wrists.WristInterventions.test_first_edge_inputs_and_target_have_distinct_frame_indices)",
+        "test_missing_late_and_early_closures_keep_the_full_denominator (tests.test_fold_wrists.WristInterventions.test_missing_late_and_early_closures_keep_the_full_denominator)",
+        "test_pairing_only_replaces_named_side_and_never_mutates_input (tests.test_fold_wrists.WristInterventions.test_pairing_only_replaces_named_side_and_never_mutates_input)"
+      ],
+      "errors": [],
+      "stderr_sha256": "435bde691bb70caaf25183a537ee32954286aee65a13dbeb86a62e60c09e3c93",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "9bfca8b0e54cc252450fb932fc3592aae2c28f9fd61c39c3bb27969605e5fe22",
+      "local_folder": "evidence/20261218T025619300865Z-d0e7b3dca25e4c32869323bbad7351d7",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "E1/E2/E3"
+      ],
+      "started_utc": "2026-12-18T02:57:12.003209+00:00",
+      "finished_utc": "2026-12-18T02:57:13.298002+00:00",
+      "unittest": [
+        "tests.test_fold_wrists",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 3,
+      "passed": 3,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "2d527cac4335845a8bc4019605bd83cdffa5e197e4fdc9dc603d731d03aa5975",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "c3a284f934b3a041e4459499c41227825b972220d378602a47a409cfc34acce9",
+      "local_folder": "evidence/20261218T025712003209Z-c9a579fe890e4a89a6ab5075cc3ff839",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "E1/E2/E3"
+      ],
+      "started_utc": "2026-12-18T02:57:57.560647+00:00",
+      "finished_utc": "2026-12-18T02:57:58.983375+00:00",
+      "unittest": [
+        "tests.test_fold_wrists",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 4,
+      "passed": 3,
+      "rate": 0.75,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_starting_closed_is_not_an_attempt_before_the_hand_reopens (tests.test_fold_wrists.WristInterventions.test_starting_closed_is_not_an_attempt_before_the_hand_reopens)"
+      ],
+      "errors": [],
+      "stderr_sha256": "d923e708b58090bd03afda6447c045f96332000e60e214bec26210ecafce2603",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "34808bcb48d51be19a1016b4a84ebbdc4c89c0d77af280c19352f44aed5620c8",
+      "local_folder": "evidence/20261218T025757560647Z-58cce40753214ff79ce6541cb465c2b0",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "E1/E2/E3"
+      ],
+      "started_utc": "2026-12-18T02:58:11.791146+00:00",
+      "finished_utc": "2026-12-18T02:58:13.144942+00:00",
+      "unittest": [
+        "tests.test_fold_wrists",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 4,
+      "passed": 4,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "28f0d9f0e4d98f56aa7a1397eb28ec0940d527c45dffc1bbbdb3eac7b3384718",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "9519749cec479dfe17de3196144e331fbeaa7264a890f637c5345d61770ba47f",
+      "local_folder": "evidence/20261218T025811791146Z-5878c5c1dcb74d178a61dfe31bea84e7",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "F1/F2/F3"
+      ],
+      "started_utc": "2026-12-18T03:01:03.841173+00:00",
+      "finished_utc": "2026-12-18T03:01:03.912237+00:00",
+      "unittest": [
+        "tests.test_fold_fixed",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 2,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 2,
+      "failure_events": 2,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_every_block_is_checked_against_initial_pose_and_clock (tests.test_fold_fixed.ConstantControl.test_every_block_is_checked_against_initial_pose_and_clock)",
+        "test_identical_packet_at_every_call_independent_of_inputs (tests.test_fold_fixed.ConstantControl.test_identical_packet_at_every_call_independent_of_inputs)"
+      ],
+      "errors": [],
+      "stderr_sha256": "18ce587fa027c849f756fcfdf485784c79696e71d9357ead88b42e6753730b6b",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "0664dd10328ef6bb03482e3c8ead70da9111e0c1d9109f2575432c9c6f8230b6",
+      "local_folder": "evidence/20261218T030103841173Z-116f1578a04d4d94863717b0b2f70723",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "F1/F2/F3"
+      ],
+      "started_utc": "2026-12-18T03:02:02.386759+00:00",
+      "finished_utc": "2026-12-18T03:02:03.344821+00:00",
+      "unittest": [
+        "tests.test_fold_fixed",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 2,
+      "passed": 2,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "3d3907c762e3423adbdb3e25ddab2b62bcff6f31be7175da8f94c1a440b8657d",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "8b3a1a2ad399e15bb4c185146f9919f80fa637de8755db56da6ed1165b3a05d5",
+      "local_folder": "evidence/20261218T030202386759Z-b0e158d392a84149961a5af39b16286d",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "E4"
+      ],
+      "started_utc": "2026-12-18T03:10:40.834741+00:00",
+      "finished_utc": "2026-12-18T03:10:42.432391+00:00",
+      "unittest": [
+        "tests.test_fold_regions",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_exact_partition_and_untouched_opposite_wrist (tests.test_fold_regions.Patches.test_exact_partition_and_untouched_opposite_wrist)"
+      ],
+      "errors": [],
+      "stderr_sha256": "d26066d6c07fbfa9d525ba3dc220bb3229d2ad982d061bcf81dc2515f97c43e2",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "8a088aa38112d0062215782ddd88e703c4cf112d723189ba86300b2da0445661",
+      "local_folder": "evidence/20261218T031040834741Z-ff96bc86370d4c2290472d567c5ae39e",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "E4"
+      ],
+      "started_utc": "2026-12-18T03:11:17.883508+00:00",
+      "finished_utc": "2026-12-18T03:11:19.415385+00:00",
+      "unittest": [
+        "tests.test_fold_regions",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 1,
+      "passed": 1,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "ac917d17df12e4a5bca98d372c3d58e28e6e05560d678ed80168e8ddd8c101a9",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "0709a662f56c0d2b391897f88f1663b4185a60765b8a2d8d4b959b774716e134",
+      "local_folder": "evidence/20261218T031117883508Z-323b668883374a6fbb74c3085fb9ff60",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "D2/D3"
+      ],
+      "started_utc": "2026-12-18T03:12:15.691765+00:00",
+      "finished_utc": "2026-12-18T03:12:15.737731+00:00",
+      "unittest": [
+        "tests.test_fold_receipt",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_numerators_exclude_unlearned_controls_and_reject_lost_proofs (tests.test_fold_receipt.Receipts.test_numerators_exclude_unlearned_controls_and_reject_lost_proofs)"
+      ],
+      "errors": [],
+      "stderr_sha256": "18c21f6b890f8134d996a31473a7d2375201bf1d5e16d0007219e1d71f659ad3",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "ded555b03420cdaf50b92a226553ecbdc69bbed7a83386edc915c70de71e44a5",
+      "local_folder": "evidence/20261218T031215691765Z-d1fa12a7c7124b9692a088883bfacdab",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "D2/D3"
+      ],
+      "started_utc": "2026-12-18T03:13:09.387188+00:00",
+      "finished_utc": "2026-12-18T03:13:10.412257+00:00",
+      "unittest": [
+        "tests.test_fold_receipt",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 1,
+      "passed": 1,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "302ae77ceb1fc0f9167b78f8a49327ffe55d580a5fc77249a46b20be5f383f86",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "65f72d923a9f17b4cdd257bf95366f15d1b18a88f77b07cfa79eac31db7e4c98",
+      "local_folder": "evidence/20261218T031309387188Z-b75f70db803a407d9d626e50fd1cfada",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "D2/D3"
+      ],
+      "started_utc": "2026-12-18T03:18:32.329402+00:00",
+      "finished_utc": "2026-12-18T03:18:33.651569+00:00",
+      "unittest": [
+        "tests.test_fold_receipt",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 4,
+      "passed": 1,
+      "rate": 0.25,
+      "failed_cases": 3,
+      "failure_events": 3,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_incomplete_coverage_must_fail_before_local_counts (tests.test_fold_receipt.Receipts.test_incomplete_coverage_must_fail_before_local_counts)",
+        "test_paired_boolean_arrays_decide_counts_even_when_aggregate_is_also_forged (tests.test_fold_receipt.Receipts.test_paired_boolean_arrays_decide_counts_even_when_aggregate_is_also_forged)",
+        "test_validation_uses_its_own_proofs_not_development_repeats (tests.test_fold_receipt.Receipts.test_validation_uses_its_own_proofs_not_development_repeats)"
+      ],
+      "errors": [],
+      "stderr_sha256": "7a215aee42ed499b6ef3a0bdce65324dd9bad4dd64372c1c6ba79bd190e91cfd",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "e1afbd2594a23f1c5a92501f1ac3f2e1fec9f789cc56e842e96d8d428c7ad64d",
+      "local_folder": "evidence/20261218T031832329402Z-87591f5aa16a4546adf9526b3a00ba8c",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "D2/D3"
+      ],
+      "started_utc": "2026-12-18T03:19:00.000567+00:00",
+      "finished_utc": "2026-12-18T03:19:02.076041+00:00",
+      "unittest": [
+        "tests.test_fold_receipt",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 4,
+      "passed": 4,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "8b9be944f6e9cb59d239f92183e6c683f177f562c479dc4cd4a5c7fc01222345",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "abb5e078142cba9665f7aad0a9f124e9d1013373c56f058c94f08bb608d70cc2",
+      "local_folder": "evidence/20261218T031900000567Z-8621431fca294c729015a8c9b69a954c",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "G1/G2/G3"
+      ],
+      "started_utc": "2026-12-18T03:24:37.765528+00:00",
+      "finished_utc": "2026-12-18T03:24:38.661550+00:00",
+      "unittest": [
+        "tests.test_fold_optics",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 3,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 3,
+      "failure_events": 3,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_rejects_unmatched_pose_nan_extra_view_and_unknown_sensors (tests.test_fold_optics.Appearance.test_rejects_unmatched_pose_nan_extra_view_and_unknown_sensors)",
+        "test_shadow_decays_continuously_with_height_without_changing_opposite_arm (tests.test_fold_optics.Appearance.test_shadow_decays_continuously_with_height_without_changing_opposite_arm)",
+        "test_unchanged_baseline_current_geometry_and_hand_independence (tests.test_fold_optics.Appearance.test_unchanged_baseline_current_geometry_and_hand_independence)"
+      ],
+      "errors": [],
+      "stderr_sha256": "22e3d373d195f6499ad942729e410868875a330783e03b696e9f8e10cb773141",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "a0c2ba6f9580a922eca61516c37dce307c10b2eeeed7232bf6b25cb3bc620a41",
+      "local_folder": "evidence/20261218T032437765528Z-695e82ef9b0c470c9b1133de6c597224",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "G1/G2/G3"
+      ],
+      "started_utc": "2026-12-18T03:24:59.208082+00:00",
+      "finished_utc": "2026-12-18T03:25:00.163748+00:00",
+      "unittest": [
+        "tests.test_fold_optics",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 3,
+      "passed": 3,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "2ed073d6947885633ce062a9ed18d5e9d29f6170cb281867ae1d6f002b2842c6",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "9531fb6c7ec43725ae672ef6dd725bfae9b7bcca702f069c21a010810c632f5e",
+      "local_folder": "evidence/20261218T032459208082Z-9a883d0e97874dfc81f6fa7310fb22c5",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "G1/G2/G3"
+      ],
+      "started_utc": "2026-12-18T03:25:24.187803+00:00",
+      "finished_utc": "2026-12-18T03:25:25.090703+00:00",
+      "unittest": [
+        "tests.test_fold_optics.IndependentReplay",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 2,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 2,
+      "failure_events": 2,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_dark_row_is_fixed_and_colour_uses_all_three_channels (tests.test_fold_optics.IndependentReplay.test_dark_row_is_fixed_and_colour_uses_all_three_channels)",
+        "test_only_runtime_statistics_are_allowed_to_change (tests.test_fold_optics.IndependentReplay.test_only_runtime_statistics_are_allowed_to_change)"
+      ],
+      "errors": [],
+      "stderr_sha256": "8460f0d6a03530e6e94042688e105c29cfff577defe5af043fb7f7a166c35e2a",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "793efd2b0c86844af4f9da7e5d7bf597b6bea185cef8f850f6e7443101fafa16",
+      "local_folder": "evidence/20261218T032524187803Z-69c0cd62e83440bf8b91460c3bc23903",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "G1/G2/G3"
+      ],
+      "started_utc": "2026-12-18T03:26:27.040706+00:00",
+      "finished_utc": "2026-12-18T03:26:28.179453+00:00",
+      "unittest": [
+        "tests.test_fold_optics",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 5,
+      "passed": 5,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "6b31ac5458a6e2e4fb3ed031b28395a1c4470bd393fdc3c3065e4f6094577478",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "64ad8acc899822b6bd2a8a63fea3cf8de5818c3953f4fdaeec1f90612755a3d1",
+      "local_folder": "evidence/20261218T032627040706Z-06e55def76054b9d9ca472ad517237d0",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "D2/D3"
+      ],
+      "started_utc": "2026-12-18T03:31:01.236649+00:00",
+      "finished_utc": "2026-12-18T03:31:02.443686+00:00",
+      "unittest": [
+        "tests.test_fold_receipt",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 5,
+      "passed": 4,
+      "rate": 0.8,
+      "failed_cases": 1,
+      "failure_events": 5,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_paired_metadata_and_layout_must_match_before_scoring (tests.test_fold_receipt.Receipts.test_paired_metadata_and_layout_must_match_before_scoring) (slot=0)",
+        "test_paired_metadata_and_layout_must_match_before_scoring (tests.test_fold_receipt.Receipts.test_paired_metadata_and_layout_must_match_before_scoring) (slot=1)",
+        "test_paired_metadata_and_layout_must_match_before_scoring (tests.test_fold_receipt.Receipts.test_paired_metadata_and_layout_must_match_before_scoring) (slot=2)",
+        "test_paired_metadata_and_layout_must_match_before_scoring (tests.test_fold_receipt.Receipts.test_paired_metadata_and_layout_must_match_before_scoring) (slot=3)",
+        "test_paired_metadata_and_layout_must_match_before_scoring (tests.test_fold_receipt.Receipts.test_paired_metadata_and_layout_must_match_before_scoring)"
+      ],
+      "errors": [],
+      "stderr_sha256": "c80a47832cc39b1fd81fab4ef536d0a7c1db29314e69a16891ed5668cb8a7bb9",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "fb3e8ca9204fbcb1ae7c92a475bb9788383d9931467966d0b0445076a80d7199",
+      "local_folder": "evidence/20261218T033101236649Z-e6354be3b2724a6f9dae5f97d1de2b43",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "D2/D3"
+      ],
+      "started_utc": "2026-12-18T03:31:25.665450+00:00",
+      "finished_utc": "2026-12-18T03:31:26.766131+00:00",
+      "unittest": [
+        "tests.test_fold_receipt",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 5,
+      "passed": 5,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "c02887e6e4040800d01b5965c564c3cb8c226da6340bc369e55ebb36f1a03ee4",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "d908e5f4e3766ff900d2704ea807baff7e827b5e4c771ffa4d255508d3b3f99e",
+      "local_folder": "evidence/20261218T033125665450Z-43f1b1462c4d4d798ed11189e66aba43",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "H1/H2/H3"
+      ],
+      "started_utc": "2026-12-18T03:33:41.683941+00:00",
+      "finished_utc": "2026-12-18T03:33:43.837102+00:00",
+      "unittest": [
+        "tests.test_fold_relief",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 4,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 4,
+      "failure_events": 4,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_control_requires_exact_mesh_and_finer_replay_requires_same_setup (tests.test_fold_relief.Relief.test_control_requires_exact_mesh_and_finer_replay_requires_same_setup)",
+        "test_only_the_two_step_links_can_change (tests.test_fold_relief.Relief.test_only_the_two_step_links_can_change)",
+        "test_profile_only_uses_the_final_frame_and_retains_the_failed_flat_case (tests.test_fold_relief.Relief.test_profile_only_uses_the_final_frame_and_retains_the_failed_flat_case)",
+        "test_reject_nonfinite_or_even_mesh (tests.test_fold_relief.Relief.test_reject_nonfinite_or_even_mesh)"
+      ],
+      "errors": [],
+      "stderr_sha256": "a98ca3142081a3be1dc8a33c1357840473356831ccb912594814590b11f1c647",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "dd4fe2d857eeef8e0e8e889c48759d585c43563ebb850f45a88d23150e844f56",
+      "local_folder": "evidence/20261218T033341683941Z-19476f3fa22c4d2083cff13d0de0e8ac",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "H1/H2/H3"
+      ],
+      "started_utc": "2026-12-18T03:34:36.806468+00:00",
+      "finished_utc": "2026-12-18T03:34:38.020480+00:00",
+      "unittest": [
+        "tests.test_fold_relief",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 4,
+      "passed": 4,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "a9fce5441ea35f5093f07096b8ad20711b4f37108d55eb3b93a63ba6698fb7be",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "123950d91c3c497994d78889cc3e2be7df0efd63ee91ff4b4e3a33ba229a9fe2",
+      "local_folder": "evidence/20261218T033436806468Z-265d6423e4604efe8c07f4c613a4eaba",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "H1/H2/H3"
+      ],
+      "started_utc": "2026-12-18T03:35:14.216559+00:00",
+      "finished_utc": "2026-12-18T03:35:15.140070+00:00",
+      "unittest": [
+        "tests.test_fold_relief.Relief.test_profile_only_uses_the_final_frame_and_retains_the_failed_flat_case",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_profile_only_uses_the_final_frame_and_retains_the_failed_flat_case (tests.test_fold_relief.Relief.test_profile_only_uses_the_final_frame_and_retains_the_failed_flat_case)"
+      ],
+      "errors": [],
+      "stderr_sha256": "d8d9a2415e320e2a82015d8457606f359b6a41b645ce3d71dce7e58b5961de9a",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "1890af31e3859eed7aaae580c96353360b134d9b2dcbc58068be30336ea5013e",
+      "local_folder": "evidence/20261218T033514216559Z-4a53470117cf4feba0923d5f41828e75",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "H1/H2/H3"
+      ],
+      "started_utc": "2026-12-18T03:35:23.262666+00:00",
+      "finished_utc": "2026-12-18T03:35:24.303359+00:00",
+      "unittest": [
+        "tests.test_fold_relief",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 4,
+      "passed": 4,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "97d38dd1354f78de54f5c3ff95d1121cd92bbdb0763c88c3247a5cbbb811b216",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "e8e8f96fd9404806c71cce4050d8afeca3ecdf152ec7fede1c6d35eed0390d88",
+      "local_folder": "evidence/20261218T033523262666Z-7e292918bced46e580850ec07e544249",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "I1/I2/I3"
+      ],
+      "started_utc": "2026-12-18T03:38:43.294912+00:00",
+      "finished_utc": "2026-12-18T03:38:44.374575+00:00",
+      "unittest": [
+        "tests.test_fold_cadence",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 3,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 3,
+      "failure_events": 8,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_agree_through_frame_ten_and_the_full_first_prediction_only (tests.test_fold_cadence.Cadence.test_agree_through_frame_ten_and_the_full_first_prediction_only) (key='state')",
+        "test_agree_through_frame_ten_and_the_full_first_prediction_only (tests.test_fold_cadence.Cadence.test_agree_through_frame_ten_and_the_full_first_prediction_only) (key='command')",
+        "test_agree_through_frame_ten_and_the_full_first_prediction_only (tests.test_fold_cadence.Cadence.test_agree_through_frame_ten_and_the_full_first_prediction_only) (key='sample')",
+        "test_agree_through_frame_ten_and_the_full_first_prediction_only (tests.test_fold_cadence.Cadence.test_agree_through_frame_ten_and_the_full_first_prediction_only) (key='observed')",
+        "test_agree_through_frame_ten_and_the_full_first_prediction_only (tests.test_fold_cadence.Cadence.test_agree_through_frame_ten_and_the_full_first_prediction_only) (key='friction')",
+        "test_agree_through_frame_ten_and_the_full_first_prediction_only (tests.test_fold_cadence.Cadence.test_agree_through_frame_ten_and_the_full_first_prediction_only) (key='mesh')",
+        "test_only_chosen_first_states_are_used_and_never_already_holding (tests.test_fold_cadence.Cadence.test_only_chosen_first_states_are_used_and_never_already_holding)",
+        "test_release_and_reclose_are_events_not_an_initial_closed_state (tests.test_fold_cadence.Cadence.test_release_and_reclose_are_events_not_an_initial_closed_state)"
+      ],
+      "errors": [],
+      "stderr_sha256": "ee226e4aac622a49556ba4aaf46603c443f22b2d10c7aea8832199b895b222a5",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "285751fd3710062e8ecb28ed003c2a557203a87e9d46f4a0b865396d5d606904",
+      "local_folder": "evidence/20261218T033843294912Z-dbd669434b4a4ea8931bbc9ec21a5c14",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "I1/I2/I3"
+      ],
+      "started_utc": "2026-12-18T03:39:30.497718+00:00",
+      "finished_utc": "2026-12-18T03:39:31.450964+00:00",
+      "unittest": [
+        "tests.test_fold_cadence",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 3,
+      "passed": 3,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "b93d5c21e6e3852cb7734650ab541f6f2de571d62c4e7115e9264a5e8df18a56",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "9b3ce650634456de6f069c2f1f666237a66692feab7f00fb64c2c56b47c598cf",
+      "local_folder": "evidence/20261218T033930497718Z-ff2a5188c3114e7cb4eadb47b790b54c",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "D4"
+      ],
+      "started_utc": "2026-12-18T03:40:51.071255+00:00",
+      "finished_utc": "2026-12-18T03:40:51.937186+00:00",
+      "unittest": [
+        "tests.test_fold_supplement",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 3,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 3,
+      "failure_events": 10,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_only_actual_paired_direct_traces_contribute (tests.test_fold_supplement.Supplement.test_only_actual_paired_direct_traces_contribute) (change={'queries': 415})",
+        "test_only_actual_paired_direct_traces_contribute (tests.test_fold_supplement.Supplement.test_only_actual_paired_direct_traces_contribute) (change={'actions': ''})",
+        "test_only_actual_paired_direct_traces_contribute (tests.test_fold_supplement.Supplement.test_only_actual_paired_direct_traces_contribute) (change={'verified_fields': ['sample']})",
+        "test_only_actual_paired_direct_traces_contribute (tests.test_fold_supplement.Supplement.test_only_actual_paired_direct_traces_contribute) (change={'matches': ''})",
+        "test_only_actual_paired_direct_traces_contribute (tests.test_fold_supplement.Supplement.test_only_actual_paired_direct_traces_contribute)",
+        "test_replay_anchors_all_ten_starts_in_order (tests.test_fold_supplement.Supplement.test_replay_anchors_all_ten_starts_in_order)",
+        "test_shared_appearance_anchors_include_view_names_and_motion (tests.test_fold_supplement.Supplement.test_shared_appearance_anchors_include_view_names_and_motion) (key='views')",
+        "test_shared_appearance_anchors_include_view_names_and_motion (tests.test_fold_supplement.Supplement.test_shared_appearance_anchors_include_view_names_and_motion) (key='prediction')",
+        "test_shared_appearance_anchors_include_view_names_and_motion (tests.test_fold_supplement.Supplement.test_shared_appearance_anchors_include_view_names_and_motion) (key='ids')",
+        "test_shared_appearance_anchors_include_view_names_and_motion (tests.test_fold_supplement.Supplement.test_shared_appearance_anchors_include_view_names_and_motion)"
+      ],
+      "errors": [],
+      "stderr_sha256": "fd71115c522e409d097e106a0fd5d5255957e74f03b10d0f0a7e52d8a770ccd1",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "8a46606cd1068bbf9c6e3cd9a6f38e4e39056a501cc56d3764a9ba9bf96996f3",
+      "local_folder": "evidence/20261218T034051071255Z-c84814da43694eb183c86880fac57850",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "D2/D3",
+        "D4"
+      ],
+      "started_utc": "2026-12-18T03:41:54.498882+00:00",
+      "finished_utc": "2026-12-18T03:41:55.512580+00:00",
+      "unittest": [
+        "tests.test_fold_supplement",
+        "tests.test_fold_receipt",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 8,
+      "passed": 8,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "35c7e1788c5688fe501402449a29797bf9998c2448eb4f60169994b2a0db080c",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "af2d99e35c7811594666edba7e95ef26dd8c4ed2d5f33ec34cbfa21e32a9ed07",
+      "local_folder": "evidence/20261218T034154498882Z-4bdbf99254554c88b19d52e5fead6fd0",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "regression",
+      "scenario": [
+        "whole-suite"
+      ],
+      "started_utc": "2026-12-18T03:42:48.773561+00:00",
+      "finished_utc": "2026-12-18T03:43:12.710481+00:00",
+      "unittest": [
+        "discover",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 275,
+      "passed": 275,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "dd444c6d73874b94051333dc92099fbdd1b86e00863c1e9de7d3a4f802495583",
+      "stdout_sha256": "81cab769045899af585809c5229a5b36f88636c067f4eb3e820f6890aba408cb",
+      "run_sha256": "4c3ea7baf2587a7d790aa13ac0e11ba05339cbeef571a7d924872d166dd430c7",
+      "local_folder": "evidence/20261218T034248773561Z-f89b58e6bcbb46b99c347855991be42f",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "C2/D3"
+      ],
+      "started_utc": "2026-12-18T03:45:33.227860+00:00",
+      "finished_utc": "2026-12-18T03:45:34.446677+00:00",
+      "unittest": [
+        "tests.test_fold_probe.ProofTests.test_observing_a_miss_is_distinct_from_acting_on_it",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 1,
+      "passed": 1,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "de845077a8f9f3635395b6ed6b10d4c676abf87454f57f3fb3a1fae8dab89489",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "04bb4f8f38dcf7e8ce993d6afcdd90b774362c036a5a04c363ee57b1d1396e1b",
+      "local_folder": "evidence/20261218T034533227860Z-3493882fda024ae0a3f8cf293392bb4b",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "regression",
+      "scenario": [
+        "whole-suite"
+      ],
+      "started_utc": "2026-12-18T03:47:39.221468+00:00",
+      "finished_utc": "2026-12-18T03:47:58.281591+00:00",
+      "unittest": [
+        "discover",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 275,
+      "passed": 275,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "0c916af3a4c1ec27b794a81691ab320a96ed4ce2d2bacea67ac03d163e506522",
+      "stdout_sha256": "4b7fb7f56515183f5773f92b10b49ea0fa4a48f0a90e1cac730f75ca7a436ffd",
+      "run_sha256": "75126ab4cdd686b570d76904186b8dab6dee2c86584770abc1eafee2cc3cfcc2",
+      "local_folder": "evidence/20261218T034739221468Z-1bcbbbf3f1d24d9d92eb66ca966723b1",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "I4"
+      ],
+      "started_utc": "2026-12-18T03:51:29.161944+00:00",
+      "finished_utc": "2026-12-18T03:51:29.950798+00:00",
+      "unittest": [
+        "tests.test_fold_timebase",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 2,
+      "passed": 1,
+      "rate": 0.5,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_shorter_prefix_has_identical_geometry_shape_without_extra_actions (tests.test_fold_timebase.GeometryBatch.test_shorter_prefix_has_identical_geometry_shape_without_extra_actions)"
+      ],
+      "errors": [],
+      "stderr_sha256": "f12078748e2ab512a7f2ec3eaf0da631d64aef66af4bced9cc81ec03177f2478",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "a3837d2f839e489e05407b09b55a41ad8a89a3673c969456bd62a79ed89fe43c",
+      "local_folder": "evidence/20261218T035129161944Z-dc2607771d1042928d20cf494ea9fa1e",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "I1/I2/I3",
+        "I4"
+      ],
+      "started_utc": "2026-12-18T03:51:54.442182+00:00",
+      "finished_utc": "2026-12-18T03:51:55.350172+00:00",
+      "unittest": [
+        "tests.test_fold_timebase",
+        "tests.test_fold_cadence",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 5,
+      "passed": 5,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "18ad538fcc2dafa605ed687b2063968b09f51d31f13300688a9560b87a297f3d",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "9d8bedc4c124087c23df7c05f85daeff3a7348ed69feaa6a8f2613bc94573753",
+      "local_folder": "evidence/20261218T035154442182Z-09e5ae56b417447db1371b53c12c1c2e",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "regression",
+      "scenario": [
+        "whole-suite"
+      ],
+      "started_utc": "2026-12-18T03:55:38.388269+00:00",
+      "finished_utc": "2026-12-18T03:55:52.701523+00:00",
+      "unittest": [
+        "discover",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 277,
+      "passed": 277,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "e010c5028de8855f4fdedada219d436dff8dfaecd093598682b19db897c90ddd",
+      "stdout_sha256": "34b7925161cb2e12ccabc24627a801fec5870ebbfbb0dc340e11fc658a4c12d8",
+      "run_sha256": "13302fcd1190c8946576642559e6fda84b808336a371e73fcca7de85c096f633",
+      "local_folder": "evidence/20261218T035538388269Z-6c59e489e3fa4e00b3b527c48bfdd60d",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "red",
+      "scenario": [
+        "D2/D3"
+      ],
+      "started_utc": "2026-12-18T03:57:45.852003+00:00",
+      "finished_utc": "2026-12-18T03:57:46.782463+00:00",
+      "unittest": [
+        "tests.test_fold_receipt.Receipts.test_later_grid_replay_and_unrelated_checks_do_not_change_the_main_receipt",
+        "-v"
+      ],
+      "returncode": 1,
+      "executed": 1,
+      "passed": 0,
+      "rate": 0.0,
+      "failed_cases": 1,
+      "failure_events": 1,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [
+        "test_later_grid_replay_and_unrelated_checks_do_not_change_the_main_receipt (tests.test_fold_receipt.Receipts.test_later_grid_replay_and_unrelated_checks_do_not_change_the_main_receipt)"
+      ],
+      "errors": [],
+      "stderr_sha256": "df2271965eddb1e0d16abd911aefb30b9cf74fd240e8291b5a60f5c113cc7415",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "7cffa3f66fdf18758e083101366cbae02b175af624f79e77a6881fc938636906",
+      "local_folder": "evidence/20261218T035745852003Z-3edd2c0553ea48379e29ea2a601670bb",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "green",
+      "scenario": [
+        "D2/D3"
+      ],
+      "started_utc": "2026-12-18T03:57:57.583578+00:00",
+      "finished_utc": "2026-12-18T03:57:58.621753+00:00",
+      "unittest": [
+        "tests.test_fold_receipt",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 6,
+      "passed": 6,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "3d601ee1e712ea3579b07d2919253b2633021c40e7e4e420b890357a8688d232",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run_sha256": "daa593755c1dc12fe355966dfa07cd14b2aac7f03d2b26145af217b4ab26a3f5",
+      "local_folder": "evidence/20261218T035757583578Z-dc90a30dde1941d080b5a770b4596e95",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    },
+    {
+      "phase": "regression",
+      "scenario": [
+        "whole-suite"
+      ],
+      "started_utc": "2026-12-18T03:57:58.666545+00:00",
+      "finished_utc": "2026-12-18T03:58:13.514847+00:00",
+      "unittest": [
+        "discover",
+        "-v"
+      ],
+      "returncode": 0,
+      "executed": 278,
+      "passed": 278,
+      "rate": 1.0,
+      "failed_cases": 0,
+      "failure_events": 0,
+      "error_events": 0,
+      "skipped": 0,
+      "expected_failures": 0,
+      "unexpected_successes": 0,
+      "failures": [],
+      "errors": [],
+      "stderr_sha256": "d2d4d672c9b33aa7ab193ff8a00ea2c2e18de22c8ab0f9691469ca195491037a",
+      "stdout_sha256": "afabf5d545c2c3b24848359402e55116a3d1476c5fef30ba281ce18c8d50e240",
+      "run_sha256": "e4d4027d3da791e01188498f85ca6c2ed76200a59a3581a8bbf45b1240bb408d",
+      "local_folder": "evidence/20261218T035758666545Z-ad8df5a2a07c4fa3a97fb63b5d4a5257",
+      "scope": "unittest only; no physical deployment, safety test or new policy inference"
+    }
+  ]
+}

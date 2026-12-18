@@ -1,0 +1,37 @@
+{
+  "dev1/demo": {
+    "n": 10,
+    "sha256": "5482b2747e627e0fae8a0b0af191a2bd98e65791d7264aa277e9faadc57fac1c",
+    "screen": 3,
+    "resimulated": true,
+    "cameras": false
+  },
+  "dev1/flat.live.0": {
+    "n": 4,
+    "sha256": "f201e74c5fb1c97b858bbf82e70fff3400319a1dc126651166b966a94e740707",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true
+  },
+  "dev1/vary.frozen.0": {
+    "n": 4,
+    "sha256": "618d6526a62cb8d537f2b986a1d0c95c101866ab065058a43e85792b869c1ee8",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true
+  },
+  "dev1/vary.live.0": {
+    "n": 4,
+    "sha256": "3f57fcf463fb8b675fba15d723cc5a6404691806bd19daeadca0876082cd9871",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true
+  },
+  "dev1/vary.live.30": {
+    "n": 4,
+    "sha256": "b5e42cc8f3f319b9f0d12e8ad421ee78696dc5463f59b7fb0f1c17faaef0366c",
+    "screen": 0,
+    "resimulated": true,
+    "cameras": true
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "artifact": {
+    "filename": "XW_VLA-fold-loop.zip",
+    "bytes": 931924760,
+    "sha256": "8f4204f7741a7ddd8fe060e263436bbdd4be7e4030ca5d8c2d9c51b85ac9bd48",
+    "unpacked_bytes": 1037861332,
+    "manifest_sha256": "b3403bfecd356d3906260eb0a0470cff4ed5026962e53bf58b4a8210442197cf",
+    "manifest_files": 998,
+    "zip_crc": "OK",
+    "all_digests_match": true,
+    "frozen_manifests": 11,
+    "frozen_entries": 80,
+    "markdown_files_checked": 19,
+    "relative_links_checked": 206,
+    "bash_blocks_parsed": 11
+  },
+  "checked_at_utc": "2026-12-18T04:15:10.552585+00:00",
+  "scope": "Local verification in a separate extraction with the pre-existing Python environments and source cache. No fine-tuning, physical device, Isaac Sim or publication of this new package. Rollouts include paired controls and development cases. The strict criterion checks a simulated geometric fold and release, not flatness.",
+  "public_base": {
+    "release": "https://github.com/GChiender/XW_VLA/releases/tag/v0.1.0-4090",
+    "revision": "67c7911f0885465c9ac9dd6c347066aa1f75c8d9",
+    "sha256": "sha256:ffc7c6b2f63c2f798a846f77cafcbb6fe6f9aa34bc6c404de7aaff2a471440dc"
+  },
+  "tests": {
+    "passed": 278,
+    "skipped": 0,
+    "mutations_caught": 27,
+    "restored_passed": 27
+  },
+  "recomputed_receipt_sha256": {
+    "verification.json": "d66758ad4cd0b68b3fa5f5526def8bc9dc01f5c4f2e75d6eb8cc818afea19c4d",
+    "supplement.json": "1d5529147968c11d3acb902208f63bc15ee354fda7f541d72423d40cd34e2111",
+    "timebase-check.json": "5592e831a40cb220bf22f759c355081c203e0b6327270a1de3142748fc78de4a"
+  },
+  "report": {
+    "verified_tables": 9,
+    "verified_rows": 52
+  },
+  "archived_experiments": {
+    "batches": 136,
+    "paired_rollouts_including_controls": 2176,
+    "observation_pairs": 59072,
+    "exact_model_queries": 44096
+  },
+  "documented_GPU_example_included_in_key_conditions": {
+    "n": 16,
+    "sha256": "cf664738843e5996f416b9ec170f387ef13478bc7ba52a747d6fcd9fc4feea89",
+    "screen": 16,
+    "resimulated": true,
+    "cameras": true,
+    "controller": true,
+    "previous": "7ba37d6a164b3295d0e8144131674a56a4b9735190e549335b303a9c886908d6",
+    "action_sha256": "6d114ac366a0d05c731737d4613d31d2a65489e17a7e7dbd905cf19f29f26649",
+    "compared_fields": [
+      "advance",
+      "angle",
+      "anticipated_close",
+      "assist_input",
+      "closed",
+      "command",
+      "detected",
+      "estimate",
+      "extra_pixels",
+      "friction",
+      "grasp",
+      "height_adjustment",
+      "held",
+      "ik_error",
+      "ik_original_error",
+      "invalid",
+      "jaw",
+      "mesh",
+      "noise",
+      "observed",
+      "placed",
+      "probe_inspect",
+      "probe_lift",
+      "probe_visible",
+      "provided",
+      "range",
+      "reach_adjust",
+      "reference",
+      "retry",
+      "sample",
+      "seek",
+      "slew",
+      "state",
+      "suppressed",
+      "tip",
+      "tokens",
+      "toward"
+    ],
+    "queries": 416,
+    "strict": 16,
+    "restored": 32,
+    "wrong_release": 0
+  },
+  "independent_GPU_replication": {
+    "groups": [
+      "C",
+      "D",
+      "G",
+      "H"
+    ],
+    "paired_batches": 14,
+    "rollouts": 224,
+    "model_queries": 4160,
+    "device": "NVIDIA GeForce RTX 4090",
+    "comparison": "Per array byte equality for every trial except ms and peak_bytes. Same initial observations, states, mesh and random seeds within paired conditions. Recalculated kinematics, dynamics, imagery and scores.",
+    "conditions": {
+      "direct": {
+        "n": 32,
+        "both": 0,
+        "strict": 0,
+        "queries": 832,
+        "pair_mm": 279.9999408721924,
+        "end_height_mm": 0.0
+      },
+      "assisted": {
+        "n": 32,
+        "both": 32,
+        "strict": 32,
+        "queries": 832,
+        "pair_mm": 9.103856027126312,
+        "end_height_mm": 61.312686069868505
+      },
+      "geometry": {
+        "n": 32,
+        "both": 32,
+        "strict": 32,
+        "queries": 0,
+        "pair_mm": 8.852526262402534,
+        "end_height_mm": 61.249550082720816
+      },
+      "shift_live": {
+        "n": 32,
+        "both": 32,
+        "strict": 32,
+        "queries": 832,
+        "pair_mm": 9.039465546607971,
+        "end_height_mm": 61.30574503913522
+      },
+      "shift_frozen_locator": {
+        "n": 32,
+        "both": 0,
+        "strict": 0,
+        "queries": 832,
+        "pair_mm": 279.9999408721924,
+        "end_height_mm": 0.0
+      },
+      "learned_both_missed": {
+        "n": 32,
+        "both": 32,
+        "strict": 32,
+        "queries": 832,
+        "pair_mm": 9.262936115264893,
+        "end_height_mm": 61.11668690573424,
+        "restored": 64,
+        "unnecessary_releases": 0
+      },
+      "fixed_both_missed": {
+        "n": 32,
+        "both": 32,
+        "strict": 32,
+        "queries": 0,
+        "pair_mm": 9.321267127990723,
+        "end_height_mm": 61.14248465746641,
+        "restored": 64,
+        "unnecessary_releases": 0
+      }
+    },
+    "shift_comparison": {
+      "paired_scenes": 32,
+      "matching_initial_25_actions": 32,
+      "matching_second_model_prediction": 32,
+      "different_next_command": 32
+    },
+    "details": "runs/fold_package_8f4204f7741a/key/replication.json"
+  },
+  "playback": {
+    "video": {
+      "stream": "h264",
+      "width": 1600,
+      "height": 1000,
+      "fps": 30.0,
+      "sha256": "1823af18e1f8ab7126392e78778b7d8fb6661d2e30213d57830c1f9b1f72d317",
+      "decoded": 681,
+      "probes": 26,
+      "distinct": 26,
+      "clock_matches": true
+    },
+    "standalone": [
+      "1280 px · 5 modes · 260 wrist frames · seek / play / camera / metrics passed",
+      "768 px · 5 modes · 260 wrist frames · seek / play / camera / metrics passed",
+      "390 px · 5 modes · 260 wrist frames · seek / play / camera / metrics passed",
+      "320 px · 5 modes · 260 wrist frames · seek / play / camera / metrics passed",
+      "1280 px · all 12 conditions · wrists / decision / acquisition / playback passed",
+      "768 px · all 12 conditions · wrists / decision / acquisition / playback passed",
+      "390 px · all 12 conditions · wrists / decision / acquisition / playback passed",
+      "320 px · all 12 conditions · wrists / decision / acquisition / playback passed"
+    ],
+    "inline": [
+      "736 px, compared all 12 entries, state event OK",
+      "390 px, compared all 12 entries, state event OK",
+      "320 px, compared all 12 entries, state event OK"
+    ],
+    "fragment_sha256": "62ef707a0f632ef61fdbbbf27407ee8a6d20bf3b4d4f9b207390a34ab1cd6c8b"
+  },
+  "audit_files": {
+    "path": "runs/fold_package_8f4204f7741a",
+    "manifest": "SHA256SUMS",
+    "count": 74,
+    "manifest_sha256": "ef2773c4766970fdcf872fbf9ee1ce06eac7002a83655ca9b2db6327b03599b4"
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "config": {
+    "kind": "servo",
+    "mount": null,
+    "scene": {
+      "width": 0.34,
+      "length": 0.22,
+      "center": [
+        -0.006,
+        0.112
+      ],
+      "angle": 0.066,
+      "spread": 1.0
+    },
+    "seed": 4021,
+    "noise": [
+      8110000,
+      8111000,
+      8112000,
+      8113000
+    ],
+    "mode": "live",
+    "body_mode": "live",
+    "instruction": "Fold the yellow towel",
+    "shift": 0.03,
+    "side": 240,
+    "batch": 4,
+    "cycles": 26,
+    "stride": 25,
+    "seconds": 8.783680505002849,
+    "model": {
+      "torch": "2.11.0+cu130",
+      "lerobot": "0.7.1",
+      "transformers": "5.22.2",
+      "device": "NVIDIA GeForce RTX 4090",
+      "weights": 813,
+      "chunk": 50
+    },
+    "sources": {
+      "data": "3e3ba6d1ab3b3490e4a9ced946374e84797d9860",
+      "policy": "86abb66ab96051f67aaca41e235adf69c6bf5b93"
+    },
+    "torch": "2.7.0+cu128",
+    "device": "NVIDIA GeForce RTX 4090",
+    "elapsed_note": "includes scene, IPC, rendering, worker and trace transfer"
+  },
+  "rows": [
+    {
+      "both": true,
+      "both_at": 247,
+      "both_frames": 434,
+      "first_pin": [
+        247,
+        97
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        true,
+        true
+      ],
+      "end_closed": [
+        true,
+        true
+      ],
+      "closing_at": [
+        [
+          247
+        ],
+        [
+          97
+        ]
+      ],
+      "closing_mm": [
+        [
+          4.466254711151123
+        ],
+        [
+          3.226135015487671
+        ]
+      ],
+      "closest_mm": [
+        2.3904337882995605,
+        2.0853874683380127
+      ],
+      "pair_mm": 33.48387908935547,
+      "corner_mm": [
+        59.90458297729492,
+        60.44691848754883
+      ],
+      "far_max_mm": 0.1290256530046463,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.03631728142499924,
+      "settle_mm": 0.007402594201266766,
+      "max_stretch": 0.043465495109558105,
+      "height_mm": 110.34925079345703,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 0,
+      "slew_frames": 1
+    },
+    {
+      "both": true,
+      "both_at": 272,
+      "both_frames": 409,
+      "first_pin": [
+        272,
+        122
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        true,
+        true
+      ],
+      "end_closed": [
+        true,
+        true
+      ],
+      "closing_at": [
+        [
+          272
+        ],
+        [
+          122
+        ]
+      ],
+      "closing_mm": [
+        [
+          3.2418885231018066
+        ],
+        [
+          2.444387435913086
+        ]
+      ],
+      "closest_mm": [
+        2.1110165119171143,
+        2.000875234603882
+      ],
+      "pair_mm": 69.94235229492188,
+      "corner_mm": [
+        113.24915313720703,
+        113.38729858398438
+      ],
+      "far_max_mm": 0.22499977052211761,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.008496648631989956,
+      "settle_mm": 0.0008080531843006611,
+      "max_stretch": 0.041539788246154785,
+      "height_mm": 110.93570709228516,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 0,
+      "slew_frames": 1
+    },
+    {
+      "both": true,
+      "both_at": 272,
+      "both_frames": 409,
+      "first_pin": [
+        272,
+        123
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        true,
+        true
+      ],
+      "end_closed": [
+        true,
+        true
+      ],
+      "closing_at": [
+        [
+          272
+        ],
+        [
+          123
+        ]
+      ],
+      "closing_mm": [
+        [
+          3.9028818607330322
+        ],
+        [
+          1.954077959060669
+        ]
+      ],
+      "closest_mm": [
+        2.3955154418945312,
+        1.4409123659133911
+      ],
+      "pair_mm": 34.03261184692383,
+      "corner_mm": [
+        61.5620002746582,
+        61.38912582397461
+      ],
+      "far_max_mm": 0.9981560111045837,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.012271085754036903,
+      "settle_mm": 0.0006084438064135611,
+      "max_stretch": 0.046344876289367676,
+      "height_mm": 111.53278350830078,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 0,
+      "slew_frames": 1
+    },
+    {
+      "both": true,
+      "both_at": 347,
+      "both_frames": 334,
+      "first_pin": [
+        347,
+        197
+      ],
+      "released": false,
+      "release_at": null,
+      "released_for_second": false,
+      "stable_release": false,
+      "end_held": [
+        true,
+        true
+      ],
+      "end_closed": [
+        true,
+        true
+      ],
+      "closing_at": [
+        [
+          347
+        ],
+        [
+          197
+        ]
+      ],
+      "closing_mm": [
+        [
+          3.216766834259033
+        ],
+        [
+          3.6525046825408936
+        ]
+      ],
+      "closest_mm": [
+        2.152815341949463,
+        2.071974277496338
+      ],
+      "pair_mm": 56.730716705322266,
+      "corner_mm": [
+        93.79048156738281,
+        93.13734436035156
+      ],
+      "far_max_mm": 0.428478479385376,
+      "support_fraction": 0.0,
+      "end_speed_mm_s": 0.01313450001180172,
+      "settle_mm": 0.0018493656534701586,
+      "max_stretch": 0.04278290271759033,
+      "height_mm": 110.4208755493164,
+      "z_projected_frames": 0,
+      "worst_below_mm": 0.0,
+      "screen": false,
+      "invalid_frames": 0,
+      "range_frames": 0,
+      "slew_frames": 0
+    }
+  ],
+  "sha256": "af33bbb237a76aeb9616c4fa2cbe832f10774c0c4ac2bc1fdb5a0f3057a69864"
+}

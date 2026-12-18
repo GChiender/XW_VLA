@@ -1,0 +1,4 @@
+[
+  {"name":"I","seed":7168009,"noise":71850000,"batch":16,"cycles":26,"side":240,"stride":25,"cases":["base","both"]},
+  {"name":"J","seed":7551271,"noise":73190000,"batch":16,"cycles":26,"side":240,"stride":25,"cases":["base","both"]}
+]

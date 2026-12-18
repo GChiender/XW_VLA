@@ -1,0 +1,47 @@
+{
+  "assets": [
+    {
+      "browser_download_url": "https://github.com/GChiender/XW_VLA/releases/download/v0.1.0-4090/XW_VLA-4090.zip",
+      "digest": "sha256:ffc7c6b2f63c2f798a846f77cafcbb6fe6f9aa34bc6c404de7aaff2a471440dc",
+      "name": "XW_VLA-4090.zip",
+      "size": 113170890
+    },
+    {
+      "browser_download_url": "https://github.com/GChiender/XW_VLA/releases/download/v0.1.0-4090/XW_VLA-4090.zip.sha256",
+      "digest": "sha256:d63a9e17da959e9e004adf749b12eb9d6f44d1e363ab7eb52f5fe6877774729a",
+      "name": "XW_VLA-4090.zip.sha256",
+      "size": 82
+    }
+  ],
+  "draft": false,
+  "html_url": "https://github.com/GChiender/XW_VLA/releases/tag/v0.1.0-4090",
+  "prerelease": false,
+  "published_at": "2026-12-18T01:04:48Z",
+  "tag_name": "v0.1.0-4090",
+  "checked_utc": "2026-12-18T02:20:22.133052+00:00",
+  "refs": {
+    "refs/heads/main": "67c7911f0885465c9ac9dd6c347066aa1f75c8d9",
+    "refs/tags/v0.1.0-4090": "67c7911f0885465c9ac9dd6c347066aa1f75c8d9"
+  },
+  "git_files": 236,
+  "files_with_matching_sha256": 440,
+  "mp4_files": 203,
+  "same_local_package": true,
+  "regressions": {
+    "working": {
+      "passed": 187,
+      "seconds": 16.131,
+      "log_sha256": "a45fc5374b53eead3bf3b104b0d2f857e5b5173aaf0460ae1c4cc6d3c35a3779"
+    },
+    "clean_clone": {
+      "passed": 187,
+      "seconds": 18.575,
+      "log_sha256": "198d23563f75c9e083b7a549f0a13e725089c2fc31c230d3ce6f0c6f5c0278d0"
+    },
+    "extracted": {
+      "passed": 187,
+      "seconds": 14.254,
+      "log_sha256": "ee42f3ca2aee32486baae0ccce12fb8bb5108acc71f2d1b98317ce2ffc6400b8"
+    }
+  }
+}

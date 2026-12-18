@@ -1,0 +1,4470 @@
+{
+  "model": {
+    "python": "3.12.14",
+    "torch": "2.11.0+cu130",
+    "lerobot": "0.7.1",
+    "transformers": "5.22.2",
+    "device": "NVIDIA GeForce RTX 4090",
+    "weights": 813,
+    "chunk": 50
+  },
+  "scope": "paired offline queries on 10 training episodes",
+  "modes": [
+    "recorded",
+    "render_left",
+    "render_right",
+    "render_both"
+  ],
+  "n": 640,
+  "digests": {
+    "ids": "6ea746304d34ec57250d4f0256418630b0669318f31678e5325be0f50a988d91",
+    "target": "e069755cc45cfc27295b0a8e3453accd6d268b1a5611084e245b22df8a2e96bc",
+    "state": "5cf0b4b007dbbc50a353defa40e3c82d840465f0c35d8f22958522539a69e674",
+    "seeds": "2ec5a1441761a10f41a9bb130593251a0d8b4e3ab810b5fe25278a24a4871b7c",
+    "views": "61cbf8173d5939e6a8635bf6f77b027fa18a1a4a0897ab3a71e5cb03ffee44bc",
+    "tokens": "63b559f17d0181346b8d60443c693e82c6b04eeda27f19c433f28a3d734edb79",
+    "prediction": "b11bc95b807eb370438497171894f7bd02c922ef9c582ee1f94fc56e8533f8c2"
+  },
+  "summary": {
+    "left": {
+      "recorded": {
+        "n": 40,
+        "within": 40,
+        "closures": 40,
+        "no_close": 0,
+        "median_delta_frames": -1.0,
+        "premature": 2,
+        "lost": 0,
+        "gained": 0,
+        "mean_tip_mm": 11.754965460300445,
+        "mean_width_mm": 3.4139014475047587,
+        "paired_tip_delta_by_episode_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "render_left": {
+        "n": 40,
+        "within": 0,
+        "closures": 0,
+        "no_close": 40,
+        "median_delta_frames": null,
+        "premature": 0,
+        "lost": 40,
+        "gained": 0,
+        "mean_tip_mm": 18.538476181030273,
+        "mean_width_mm": 35.10586543083191,
+        "paired_tip_delta_by_episode_mm": [
+          2.11446213722229,
+          7.683754324913025,
+          3.497138738632202,
+          1.4935719966888428,
+          17.918381690979004,
+          6.872746467590332,
+          11.641239643096924,
+          8.696241021156311,
+          0.017580866813659668,
+          7.8999903202056885
+        ]
+      },
+      "render_right": {
+        "n": 40,
+        "within": 40,
+        "closures": 40,
+        "no_close": 0,
+        "median_delta_frames": 0.0,
+        "premature": 16,
+        "lost": 0,
+        "gained": 0,
+        "mean_tip_mm": 12.049083054065704,
+        "mean_width_mm": 4.27854099906981,
+        "paired_tip_delta_by_episode_mm": [
+          0.2606393098831177,
+          -0.888308048248291,
+          1.884817123413086,
+          -2.866804838180542,
+          5.382489919662476,
+          11.3798189163208,
+          -1.0981643199920654,
+          2.1625694036483765,
+          -5.818066954612732,
+          -7.457814574241638
+        ]
+      },
+      "render_both": {
+        "n": 40,
+        "within": 2,
+        "closures": 15,
+        "no_close": 25,
+        "median_delta_frames": 9.0,
+        "premature": 17,
+        "lost": 38,
+        "gained": 0,
+        "mean_tip_mm": 39.45669140815735,
+        "mean_width_mm": 28.314411455392836,
+        "paired_tip_delta_by_episode_mm": [
+          32.52705931663513,
+          22.42505943775177,
+          31.0297212600708,
+          27.76200580596924,
+          49.466392517089844,
+          39.77437210083008,
+          19.646557807922363,
+          11.804832100868225,
+          20.64483368396759,
+          21.93642544746399
+        ]
+      }
+    },
+    "right": {
+      "recorded": {
+        "n": 40,
+        "within": 40,
+        "closures": 40,
+        "no_close": 0,
+        "median_delta_frames": 0.0,
+        "premature": 0,
+        "lost": 0,
+        "gained": 0,
+        "mean_tip_mm": 9.95981257557869,
+        "mean_width_mm": 2.0506374564021828,
+        "paired_tip_delta_by_episode_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "render_left": {
+        "n": 40,
+        "within": 36,
+        "closures": 40,
+        "no_close": 0,
+        "median_delta_frames": -4.0,
+        "premature": 25,
+        "lost": 4,
+        "gained": 0,
+        "mean_tip_mm": 14.788576471805573,
+        "mean_width_mm": 2.4480724435299637,
+        "paired_tip_delta_by_episode_mm": [
+          6.50987309217453,
+          1.4835184812545776,
+          1.9452639818191528,
+          2.2108635902404785,
+          3.6022768020629883,
+          4.562025308609009,
+          10.141111373901367,
+          7.973040461540222,
+          4.7009437084198,
+          5.158722162246704
+        ]
+      },
+      "render_right": {
+        "n": 40,
+        "within": 0,
+        "closures": 0,
+        "no_close": 40,
+        "median_delta_frames": null,
+        "premature": 0,
+        "lost": 40,
+        "gained": 0,
+        "mean_tip_mm": 15.83671544790268,
+        "mean_width_mm": 28.559411573410035,
+        "paired_tip_delta_by_episode_mm": [
+          6.18957132101059,
+          3.947425127029419,
+          12.60692310333252,
+          11.756462931632996,
+          -4.356306970119476,
+          5.801663517951965,
+          8.419764518737793,
+          12.396715998649597,
+          -1.2358433604240417,
+          3.2426525354385376
+        ]
+      },
+      "render_both": {
+        "n": 40,
+        "within": 0,
+        "closures": 4,
+        "no_close": 36,
+        "median_delta_frames": 6.5,
+        "premature": 2,
+        "lost": 40,
+        "gained": 0,
+        "mean_tip_mm": 23.756618010997773,
+        "mean_width_mm": 21.243192076683044,
+        "paired_tip_delta_by_episode_mm": [
+          18.164925515651703,
+          9.547401309013367,
+          17.861804723739624,
+          23.42148268222809,
+          12.358803749084473,
+          33.43464279174805,
+          8.919541120529175,
+          8.324991345405579,
+          -0.35489678382873535,
+          6.289357900619507
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "episode": 0,
+      "hand": "left",
+      "frame": 236,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            8,
+            9,
+            12,
+            11
+          ],
+          "offset": [
+            -5,
+            -4,
+            -1,
+            -2
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            9.776692390441895,
+            8.46298599243164,
+            4.3145647048950195,
+            8.860098838806152
+          ],
+          "gap_mm": [
+            4.850337982177734,
+            3.5572853088378906,
+            1.1070892810821533,
+            2.5707826614379883
+          ]
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            6.98963737487793,
+            5.314414024353027,
+            14.944241523742676,
+            12.623897552490234
+          ],
+          "gap_mm": [
+            24.640914916992188,
+            30.873762130737305,
+            30.116872787475586,
+            30.329362869262695
+          ]
+        },
+        "render_right": {
+          "first": [
+            9,
+            9,
+            12,
+            11
+          ],
+          "offset": [
+            -4,
+            -4,
+            -1,
+            -2
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            6.019319534301758,
+            14.42263412475586,
+            6.048129081726074,
+            5.966816425323486
+          ],
+          "gap_mm": [
+            4.8655686378479,
+            3.845423460006714,
+            1.9959081411361694,
+            3.230574607849121
+          ]
+        },
+        "render_both": {
+          "first": [
+            13,
+            24,
+            21,
+            24
+          ],
+          "offset": [
+            0,
+            11,
+            8,
+            11
+          ],
+          "within": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            36.38960647583008,
+            49.00554275512695,
+            37.1075553894043,
+            39.019874572753906
+          ],
+          "gap_mm": [
+            0.6522629261016846,
+            22.8751220703125,
+            21.23920440673828,
+            21.07988739013672
+          ]
+        }
+      }
+    },
+    {
+      "episode": 0,
+      "hand": "left",
+      "frame": 217,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            22,
+            23,
+            24,
+            23
+          ],
+          "offset": [
+            -10,
+            -9,
+            -8,
+            -9
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            17,
+            22,
+            21,
+            20
+          ],
+          "offset": [
+            -15,
+            -10,
+            -11,
+            -12
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 0,
+      "hand": "right",
+      "frame": 108,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            15,
+            12,
+            13,
+            14
+          ],
+          "offset": [
+            2,
+            -1,
+            0,
+            1
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            3.2777702808380127,
+            7.8826212882995605,
+            7.499810695648193,
+            4.983556747436523
+          ],
+          "gap_mm": [
+            2.7027065753936768,
+            0.5042738914489746,
+            1.4106714725494385,
+            0.6819157600402832
+          ]
+        },
+        "render_left": {
+          "first": [
+            9,
+            7,
+            9,
+            7
+          ],
+          "offset": [
+            -4,
+            -6,
+            -4,
+            -6
+          ],
+          "within": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "tip_mm": [
+            9.044087409973145,
+            9.314797401428223,
+            15.477140426635742,
+            15.8472261428833
+          ],
+          "gap_mm": [
+            3.861621141433716,
+            4.575331687927246,
+            5.119472503662109,
+            4.049737453460693
+          ]
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            12.393000602722168,
+            21.121437072753906,
+            6.117966651916504,
+            8.76963996887207
+          ],
+          "gap_mm": [
+            25.883968353271484,
+            24.086990356445312,
+            25.034282684326172,
+            25.947708129882812
+          ]
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            18.37797737121582,
+            17.970977783203125,
+            30.826751708984375,
+            29.12775421142578
+          ],
+          "gap_mm": [
+            18.87624740600586,
+            16.204313278198242,
+            15.907008171081543,
+            17.029390335083008
+          ]
+        }
+      }
+    },
+    {
+      "episode": 0,
+      "hand": "right",
+      "frame": 89,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            22,
+            18,
+            20,
+            18
+          ],
+          "offset": [
+            -10,
+            -14,
+            -12,
+            -14
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 1,
+      "hand": "left",
+      "frame": 212,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            14,
+            13,
+            11,
+            16
+          ],
+          "offset": [
+            1,
+            0,
+            -2,
+            3
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            5.579575061798096,
+            16.364046096801758,
+            10.73633861541748,
+            7.763669967651367
+          ],
+          "gap_mm": [
+            2.9372856616973877,
+            0.7520392537117004,
+            2.36613392829895,
+            6.562594890594482
+          ]
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            15.585947036743164,
+            22.31076431274414,
+            18.850475311279297,
+            14.4314603805542
+          ],
+          "gap_mm": [
+            20.892831802368164,
+            21.06122589111328,
+            19.88230323791504,
+            23.578174591064453
+          ]
+        },
+        "render_right": {
+          "first": [
+            12,
+            11,
+            10,
+            14
+          ],
+          "offset": [
+            -1,
+            -2,
+            -3,
+            1
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            7.750624656677246,
+            12.996049880981445,
+            7.949009418487549,
+            8.194713592529297
+          ],
+          "gap_mm": [
+            1.2181247472763062,
+            2.310131311416626,
+            4.4341254234313965,
+            3.0068507194519043
+          ]
+        },
+        "render_both": {
+          "first": [
+            24,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            11,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            34.74252700805664,
+            29.850482940673828,
+            27.892837524414062,
+            37.65802001953125
+          ],
+          "gap_mm": [
+            20.40778350830078,
+            20.723976135253906,
+            17.658754348754883,
+            24.432086944580078
+          ]
+        }
+      }
+    },
+    {
+      "episode": 1,
+      "hand": "left",
+      "frame": 193,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            24,
+            null,
+            25
+          ],
+          "offset": [
+            null,
+            -8,
+            null,
+            -7
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            25,
+            22,
+            23,
+            22
+          ],
+          "offset": [
+            -7,
+            -10,
+            -9,
+            -10
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 1,
+      "hand": "right",
+      "frame": 98,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            10,
+            11,
+            16,
+            13
+          ],
+          "offset": [
+            -3,
+            -2,
+            3,
+            0
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            11.358875274658203,
+            6.501480579376221,
+            5.4581732749938965,
+            2.789242744445801
+          ],
+          "gap_mm": [
+            3.7696869373321533,
+            2.265458345413208,
+            4.103249549865723,
+            0.7601152062416077
+          ]
+        },
+        "render_left": {
+          "first": [
+            8,
+            9,
+            11,
+            9
+          ],
+          "offset": [
+            -5,
+            -4,
+            -2,
+            -4
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            11.537372589111328,
+            8.048215866088867,
+            6.5858893394470215,
+            5.870368003845215
+          ],
+          "gap_mm": [
+            5.241436004638672,
+            4.54354190826416,
+            0.7923948764801025,
+            3.5535757541656494
+          ]
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            8.148290634155273,
+            13.180792808532715,
+            7.223086357116699,
+            13.34530258178711
+          ],
+          "gap_mm": [
+            23.285499572753906,
+            24.191913604736328,
+            29.672252655029297,
+            27.23586082458496
+          ]
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            30.106035232543945,
+            5.010627269744873,
+            17.834381103515625,
+            11.346333503723145
+          ],
+          "gap_mm": [
+            19.992582321166992,
+            20.848947525024414,
+            27.480161666870117,
+            24.714664459228516
+          ]
+        }
+      }
+    },
+    {
+      "episode": 1,
+      "hand": "right",
+      "frame": 79,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            23,
+            20,
+            25,
+            25
+          ],
+          "offset": [
+            -9,
+            -12,
+            -7,
+            -7
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 2,
+      "hand": "left",
+      "frame": 203,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            18,
+            12,
+            14,
+            13
+          ],
+          "offset": [
+            5,
+            -1,
+            1,
+            0
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            5.434537887573242,
+            6.581920623779297,
+            14.273704528808594,
+            8.15432357788086
+          ],
+          "gap_mm": [
+            12.506844520568848,
+            2.015570640563965,
+            2.580023765563965,
+            0.7778531908988953
+          ]
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            9.481758117675781,
+            11.574736595153809,
+            18.82653045654297,
+            8.550016403198242
+          ],
+          "gap_mm": [
+            29.75577735900879,
+            21.975343704223633,
+            25.27269172668457,
+            25.28628921508789
+          ]
+        },
+        "render_right": {
+          "first": [
+            18,
+            11,
+            13,
+            11
+          ],
+          "offset": [
+            5,
+            -2,
+            0,
+            -2
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            4.30960750579834,
+            11.307989120483398,
+            17.870283126831055,
+            8.495875358581543
+          ],
+          "gap_mm": [
+            10.625530242919922,
+            2.8514161109924316,
+            0.5035516619682312,
+            1.1853253841400146
+          ]
+        },
+        "render_both": {
+          "first": [
+            null,
+            24,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            11,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            27.23771095275879,
+            44.80177688598633,
+            51.0025634765625,
+            35.52132034301758
+          ],
+          "gap_mm": [
+            32.3283576965332,
+            17.54673194885254,
+            23.892539978027344,
+            25.042699813842773
+          ]
+        }
+      }
+    },
+    {
+      "episode": 2,
+      "hand": "left",
+      "frame": 184,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            22,
+            23,
+            25
+          ],
+          "offset": [
+            null,
+            -10,
+            -9,
+            -7
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            24,
+            25,
+            null
+          ],
+          "offset": [
+            null,
+            -8,
+            -7,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 2,
+      "hand": "right",
+      "frame": 93,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            18,
+            15,
+            14,
+            15
+          ],
+          "offset": [
+            5,
+            2,
+            1,
+            2
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            5.594325065612793,
+            6.107987880706787,
+            11.547128677368164,
+            4.594875812530518
+          ],
+          "gap_mm": [
+            5.417807102203369,
+            3.693423271179199,
+            1.7593908309936523,
+            3.5805952548980713
+          ]
+        },
+        "render_left": {
+          "first": [
+            9,
+            9,
+            8,
+            11
+          ],
+          "offset": [
+            -4,
+            -4,
+            -5,
+            -2
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            9.74852180480957,
+            9.071199417114258,
+            2.89378023147583,
+            13.911871910095215
+          ],
+          "gap_mm": [
+            1.5497190952301025,
+            2.5059821605682373,
+            3.1971170902252197,
+            2.6718318462371826
+          ]
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            13.88727855682373,
+            20.905344009399414,
+            20.044795989990234,
+            23.43459129333496
+          ],
+          "gap_mm": [
+            28.276004791259766,
+            27.319482803344727,
+            25.077533721923828,
+            27.273353576660156
+          ]
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            25.630691528320312,
+            23.414730072021484,
+            17.066713333129883,
+            33.17940139770508
+          ],
+          "gap_mm": [
+            25.327354431152344,
+            22.94744873046875,
+            20.262897491455078,
+            20.828556060791016
+          ]
+        }
+      }
+    },
+    {
+      "episode": 2,
+      "hand": "right",
+      "frame": 74,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            23,
+            null,
+            25,
+            23
+          ],
+          "offset": [
+            -9,
+            null,
+            -7,
+            -9
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 3,
+      "hand": "left",
+      "frame": 233,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            11,
+            10,
+            12,
+            11
+          ],
+          "offset": [
+            -2,
+            -3,
+            -1,
+            -2
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            14.471028327941895,
+            18.86307144165039,
+            20.708642959594727,
+            12.365494728088379
+          ],
+          "gap_mm": [
+            4.288637161254883,
+            3.500075578689575,
+            0.92999267578125,
+            1.9533878564834595
+          ]
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            18.58905792236328,
+            19.27427101135254,
+            25.460269927978516,
+            9.058926582336426
+          ],
+          "gap_mm": [
+            38.6243896484375,
+            39.75885009765625,
+            42.49819564819336,
+            42.855010986328125
+          ]
+        },
+        "render_right": {
+          "first": [
+            12,
+            12,
+            15,
+            14
+          ],
+          "offset": [
+            -1,
+            -1,
+            2,
+            1
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            15.72337532043457,
+            15.794296264648438,
+            12.042449951171875,
+            11.38089656829834
+          ],
+          "gap_mm": [
+            2.2057974338531494,
+            0.5872184634208679,
+            4.085943698883057,
+            2.3403279781341553
+          ]
+        },
+        "render_both": {
+          "first": [
+            18,
+            22,
+            23,
+            null
+          ],
+          "offset": [
+            5,
+            9,
+            10,
+            null
+          ],
+          "within": [
+            true,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            54.26460266113281,
+            41.365989685058594,
+            32.97806167602539,
+            48.84760665893555
+          ],
+          "gap_mm": [
+            13.7041654586792,
+            22.288835525512695,
+            28.63203239440918,
+            30.41871452331543
+          ]
+        }
+      }
+    },
+    {
+      "episode": 3,
+      "hand": "left",
+      "frame": 214,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            21,
+            22,
+            24,
+            22
+          ],
+          "offset": [
+            -11,
+            -10,
+            -8,
+            -10
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            21,
+            23,
+            25,
+            22
+          ],
+          "offset": [
+            -11,
+            -9,
+            -7,
+            -10
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 3,
+      "hand": "right",
+      "frame": 98,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            14,
+            16,
+            11,
+            11
+          ],
+          "offset": [
+            1,
+            3,
+            -2,
+            -2
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            6.812366008758545,
+            8.471744537353516,
+            5.568729400634766,
+            6.281316757202148
+          ],
+          "gap_mm": [
+            4.034046649932861,
+            5.003121376037598,
+            1.068259596824646,
+            0.17130188643932343
+          ]
+        },
+        "render_left": {
+          "first": [
+            11,
+            9,
+            9,
+            8
+          ],
+          "offset": [
+            -2,
+            -4,
+            -4,
+            -5
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            3.6573734283447266,
+            12.27298641204834,
+            12.899758338928223,
+            7.1474928855896
+          ],
+          "gap_mm": [
+            0.9898918271064758,
+            0.24916836619377136,
+            2.533341646194458,
+            2.50903058052063
+          ]
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            20.82489776611328,
+            11.722626686096191,
+            21.78841781616211,
+            19.824066162109375
+          ],
+          "gap_mm": [
+            32.43365478515625,
+            34.42210388183594,
+            29.428560256958008,
+            30.353315353393555
+          ]
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            26.26070213317871,
+            32.825157165527344,
+            34.37053298950195,
+            27.36369514465332
+          ],
+          "gap_mm": [
+            22.897478103637695,
+            25.85331916809082,
+            19.60373306274414,
+            21.79738998413086
+          ]
+        }
+      }
+    },
+    {
+      "episode": 3,
+      "hand": "right",
+      "frame": 79,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            18,
+            21,
+            19,
+            17
+          ],
+          "offset": [
+            -14,
+            -11,
+            -13,
+            -15
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 4,
+      "hand": "left",
+      "frame": 176,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            12,
+            12,
+            12,
+            14
+          ],
+          "offset": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            5.580503940582275,
+            7.945730209350586,
+            11.126485824584961,
+            3.7172980308532715
+          ],
+          "gap_mm": [
+            2.9781687259674072,
+            3.849790334701538,
+            2.6279048919677734,
+            1.213565468788147
+          ]
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            25.85495376586914,
+            21.778175354003906,
+            32.73283004760742,
+            19.67758560180664
+          ],
+          "gap_mm": [
+            39.928707122802734,
+            38.073341369628906,
+            39.72426986694336,
+            41.904396057128906
+          ]
+        },
+        "render_right": {
+          "first": [
+            13,
+            13,
+            13,
+            15
+          ],
+          "offset": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            10.402417182922363,
+            10.080998420715332,
+            20.203041076660156,
+            9.213521003723145
+          ],
+          "gap_mm": [
+            0.08339947462081909,
+            1.2689619064331055,
+            0.5007921457290649,
+            5.821447849273682
+          ]
+        },
+        "render_both": {
+          "first": [
+            null,
+            22,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            9,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            53.00797653198242,
+            54.42184066772461,
+            63.30999755859375,
+            55.49577331542969
+          ],
+          "gap_mm": [
+            31.038951873779297,
+            28.18108367919922,
+            32.49834442138672,
+            33.921077728271484
+          ]
+        }
+      }
+    },
+    {
+      "episode": 4,
+      "hand": "left",
+      "frame": 157,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            23,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            -9,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 4,
+      "hand": "right",
+      "frame": 85,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            13,
+            13,
+            10,
+            12
+          ],
+          "offset": [
+            0,
+            0,
+            -3,
+            -1
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            13.839365005493164,
+            12.303403854370117,
+            12.69332504272461,
+            14.117902755737305
+          ],
+          "gap_mm": [
+            2.124309539794922,
+            1.5794727802276611,
+            0.02216082066297531,
+            1.2868000268936157
+          ]
+        },
+        "render_left": {
+          "first": [
+            8,
+            8,
+            6,
+            8
+          ],
+          "offset": [
+            -5,
+            -5,
+            -7,
+            -5
+          ],
+          "within": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "tip_mm": [
+            17.957157135009766,
+            21.524066925048828,
+            18.623966217041016,
+            9.257913589477539
+          ],
+          "gap_mm": [
+            2.4044861793518066,
+            2.401458263397217,
+            2.9252099990844727,
+            2.6899895668029785
+          ]
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            2.8674256801605225,
+            8.941808700561523,
+            7.034286975860596,
+            16.68524742126465
+          ],
+          "gap_mm": [
+            28.930593490600586,
+            29.097806930541992,
+            27.078195571899414,
+            26.783830642700195
+          ]
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            30.790346145629883,
+            30.848573684692383,
+            25.6800594329834,
+            15.070232391357422
+          ],
+          "gap_mm": [
+            24.269201278686523,
+            22.898244857788086,
+            21.068140029907227,
+            20.17079734802246
+          ]
+        }
+      }
+    },
+    {
+      "episode": 4,
+      "hand": "right",
+      "frame": 66,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            22,
+            24,
+            22,
+            23
+          ],
+          "offset": [
+            -10,
+            -8,
+            -10,
+            -9
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 5,
+      "hand": "left",
+      "frame": 139,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            15,
+            13,
+            15,
+            14
+          ],
+          "offset": [
+            2,
+            0,
+            2,
+            1
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            15.262129783630371,
+            13.067133903503418,
+            16.52001953125,
+            17.94959831237793
+          ],
+          "gap_mm": [
+            2.871201753616333,
+            2.150165319442749,
+            4.724923133850098,
+            1.3465243577957153
+          ]
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            25.471006393432617,
+            17.090030670166016,
+            21.227310180664062,
+            26.50152015686035
+          ],
+          "gap_mm": [
+            44.415435791015625,
+            42.311336517333984,
+            44.86239242553711,
+            43.43929672241211
+          ]
+        },
+        "render_right": {
+          "first": [
+            18,
+            15,
+            16,
+            15
+          ],
+          "offset": [
+            5,
+            2,
+            3,
+            2
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            26.207365036010742,
+            25.29719352722168,
+            27.361244201660156,
+            29.452354431152344
+          ],
+          "gap_mm": [
+            10.741429328918457,
+            2.7617762088775635,
+            10.936729431152344,
+            6.3941650390625
+          ]
+        },
+        "render_both": {
+          "first": [
+            null,
+            25,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            12,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            47.81977081298828,
+            55.395286560058594,
+            60.40056610107422,
+            58.28074645996094
+          ],
+          "gap_mm": [
+            40.473934173583984,
+            32.63550567626953,
+            40.63536071777344,
+            36.8248176574707
+          ]
+        }
+      }
+    },
+    {
+      "episode": 5,
+      "hand": "left",
+      "frame": 120,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            23,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            -9,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            21,
+            24,
+            null,
+            24
+          ],
+          "offset": [
+            -11,
+            -8,
+            null,
+            -8
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 5,
+      "hand": "right",
+      "frame": 39,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            9,
+            13,
+            14,
+            10
+          ],
+          "offset": [
+            -4,
+            0,
+            1,
+            -3
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            8.74534797668457,
+            20.156286239624023,
+            14.092947006225586,
+            29.755226135253906
+          ],
+          "gap_mm": [
+            2.422440767288208,
+            3.3744752407073975,
+            4.177253723144531,
+            2.0609521865844727
+          ]
+        },
+        "render_left": {
+          "first": [
+            6,
+            9,
+            10,
+            8
+          ],
+          "offset": [
+            -7,
+            -4,
+            -3,
+            -5
+          ],
+          "within": [
+            false,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            22.059093475341797,
+            11.773699760437012,
+            20.661636352539062,
+            36.50347900390625
+          ],
+          "gap_mm": [
+            2.5233166217803955,
+            1.1244513988494873,
+            1.3169012069702148,
+            2.7302393913269043
+          ]
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            24.30244255065918,
+            28.500293731689453,
+            3.2108044624328613,
+            39.94292068481445
+          ],
+          "gap_mm": [
+            26.659713745117188,
+            35.26328659057617,
+            36.999290466308594,
+            28.28721809387207
+          ]
+        },
+        "render_both": {
+          "first": [
+            19,
+            null,
+            23,
+            19
+          ],
+          "offset": [
+            6,
+            null,
+            10,
+            6
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            53.81067657470703,
+            20.115171432495117,
+            43.225181579589844,
+            89.33734893798828
+          ],
+          "gap_mm": [
+            11.03187370300293,
+            24.746768951416016,
+            29.662256240844727,
+            13.591606140136719
+          ]
+        }
+      }
+    },
+    {
+      "episode": 5,
+      "hand": "right",
+      "frame": 20,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            22,
+            22,
+            20,
+            21
+          ],
+          "offset": [
+            -10,
+            -10,
+            -12,
+            -11
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            24,
+            null,
+            25,
+            null
+          ],
+          "offset": [
+            -8,
+            null,
+            -7,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 6,
+      "hand": "left",
+      "frame": 184,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            11,
+            10,
+            12,
+            10
+          ],
+          "offset": [
+            -2,
+            -3,
+            -1,
+            -3
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            15.382080078125,
+            9.334527015686035,
+            4.16080379486084,
+            11.117271423339844
+          ],
+          "gap_mm": [
+            0.4577329456806183,
+            0.5081053972244263,
+            1.412934422492981,
+            1.6741909980773926
+          ]
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            22.263254165649414,
+            21.621379852294922,
+            18.932348251342773,
+            23.742658615112305
+          ],
+          "gap_mm": [
+            34.32905578613281,
+            34.39674758911133,
+            35.527503967285156,
+            31.606897354125977
+          ]
+        },
+        "render_right": {
+          "first": [
+            13,
+            12,
+            14,
+            11
+          ],
+          "offset": [
+            0,
+            -1,
+            1,
+            -2
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            9.281949996948242,
+            7.603538513183594,
+            7.679821014404297,
+            11.036715507507324
+          ],
+          "gap_mm": [
+            1.8691576719284058,
+            1.5053043365478516,
+            5.105181694030762,
+            0.3617885410785675
+          ]
+        },
+        "render_both": {
+          "first": [
+            22,
+            null,
+            21,
+            20
+          ],
+          "offset": [
+            9,
+            null,
+            8,
+            7
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            23.204242706298828,
+            23.39134407043457,
+            41.89723205566406,
+            30.08809471130371
+          ],
+          "gap_mm": [
+            24.860836029052734,
+            26.20846176147461,
+            26.97905158996582,
+            19.509700775146484
+          ]
+        }
+      }
+    },
+    {
+      "episode": 6,
+      "hand": "left",
+      "frame": 165,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            25,
+            24,
+            20
+          ],
+          "offset": [
+            null,
+            -7,
+            -8,
+            -12
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 6,
+      "hand": "right",
+      "frame": 101,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            14,
+            13,
+            13,
+            12
+          ],
+          "offset": [
+            1,
+            0,
+            0,
+            -1
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            13.159607887268066,
+            8.374701499938965,
+            16.016523361206055,
+            9.661752700805664
+          ],
+          "gap_mm": [
+            2.2401154041290283,
+            0.6193159818649292,
+            1.629561185836792,
+            0.16590487957000732
+          ]
+        },
+        "render_left": {
+          "first": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "offset": [
+            -3,
+            -3,
+            -3,
+            -3
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            21.54517936706543,
+            16.277841567993164,
+            27.12266731262207,
+            22.831342697143555
+          ],
+          "gap_mm": [
+            0.7304744720458984,
+            2.1482608318328857,
+            1.5356091260910034,
+            2.0882201194763184
+          ]
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            23.647119522094727,
+            19.265764236450195,
+            27.433839797973633,
+            10.544919967651367
+          ],
+          "gap_mm": [
+            29.8128719329834,
+            28.33896827697754,
+            29.95653533935547,
+            27.70345687866211
+          ]
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            24.427953720092773,
+            14.804627418518066,
+            26.56193733215332,
+            17.09623146057129
+          ],
+          "gap_mm": [
+            27.145620346069336,
+            26.811161041259766,
+            28.76255226135254,
+            25.278276443481445
+          ]
+        }
+      }
+    },
+    {
+      "episode": 6,
+      "hand": "right",
+      "frame": 82,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 7,
+      "hand": "left",
+      "frame": 162,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            10,
+            11,
+            10,
+            14
+          ],
+          "offset": [
+            -3,
+            -2,
+            -3,
+            1
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            12.89444637298584,
+            12.557868003845215,
+            17.753278732299805,
+            6.8553690910339355
+          ],
+          "gap_mm": [
+            2.3105154037475586,
+            2.2527856826782227,
+            2.61742901802063,
+            4.5196685791015625
+          ]
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            22.215009689331055,
+            14.974193572998047,
+            22.5391845703125,
+            25.117538452148438
+          ],
+          "gap_mm": [
+            38.18678283691406,
+            39.114662170410156,
+            38.288734436035156,
+            44.08514404296875
+          ]
+        },
+        "render_right": {
+          "first": [
+            12,
+            12,
+            11,
+            16
+          ],
+          "offset": [
+            -1,
+            -1,
+            -2,
+            3
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            20.948720932006836,
+            8.62159538269043,
+            11.94909954071045,
+            17.191823959350586
+          ],
+          "gap_mm": [
+            0.31117165088653564,
+            0.22513000667095184,
+            0.8935064673423767,
+            9.304726600646973
+          ]
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            29.793642044067383,
+            14.324142456054688,
+            16.01457977294922,
+            37.147926330566406
+          ],
+          "gap_mm": [
+            35.019622802734375,
+            36.162078857421875,
+            35.16914749145508,
+            42.96244812011719
+          ]
+        }
+      }
+    },
+    {
+      "episode": 7,
+      "hand": "left",
+      "frame": 143,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 7,
+      "hand": "right",
+      "frame": 56,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "offset": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            10.39310359954834,
+            4.676049709320068,
+            9.523247718811035,
+            15.467673301696777
+          ],
+          "gap_mm": [
+            0.23774802684783936,
+            0.6724470257759094,
+            0.892568826675415,
+            0.010953284800052643
+          ]
+        },
+        "render_left": {
+          "first": [
+            8,
+            9,
+            10,
+            10
+          ],
+          "offset": [
+            -5,
+            -4,
+            -3,
+            -3
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            19.928390502929688,
+            12.097814559936523,
+            18.273862838745117,
+            21.65216827392578
+          ],
+          "gap_mm": [
+            2.5553462505340576,
+            2.8040711879730225,
+            2.5784430503845215,
+            1.7880582809448242
+          ]
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            22.78428840637207,
+            19.13494300842285,
+            17.318275451660156,
+            30.40943145751953
+          ],
+          "gap_mm": [
+            26.933551788330078,
+            25.92432403564453,
+            25.443334579467773,
+            27.77570915222168
+          ]
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            21.32444190979004,
+            10.730406761169434,
+            19.983219146728516,
+            21.321971893310547
+          ],
+          "gap_mm": [
+            16.868732452392578,
+            15.301900863647461,
+            13.41141128540039,
+            17.59416961669922
+          ]
+        }
+      }
+    },
+    {
+      "episode": 7,
+      "hand": "right",
+      "frame": 37,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 8,
+      "hand": "left",
+      "frame": 196,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            13,
+            12,
+            12,
+            12
+          ],
+          "offset": [
+            0,
+            -1,
+            -1,
+            -1
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            7.36526346206665,
+            17.607900619506836,
+            11.252464294433594,
+            14.976597785949707
+          ],
+          "gap_mm": [
+            1.7811604738235474,
+            2.1155166625976562,
+            2.3862345218658447,
+            0.8345474600791931
+          ]
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            15.779191970825195,
+            10.373642921447754,
+            11.099555969238281,
+            14.020158767700195
+          ],
+          "gap_mm": [
+            41.23453140258789,
+            39.836421966552734,
+            39.665618896484375,
+            39.92341613769531
+          ]
+        },
+        "render_right": {
+          "first": [
+            15,
+            13,
+            13,
+            14
+          ],
+          "offset": [
+            2,
+            0,
+            0,
+            1
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            4.9294867515563965,
+            9.769163131713867,
+            5.775393009185791,
+            7.455915451049805
+          ],
+          "gap_mm": [
+            5.821591377258301,
+            1.2421365976333618,
+            0.9093647599220276,
+            2.6773996353149414
+          ]
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            47.532928466796875,
+            26.316448211669922,
+            33.827598571777344,
+            26.104585647583008
+          ],
+          "gap_mm": [
+            33.661842346191406,
+            33.21602249145508,
+            32.57464599609375,
+            32.54874038696289
+          ]
+        }
+      }
+    },
+    {
+      "episode": 8,
+      "hand": "left",
+      "frame": 177,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 8,
+      "hand": "right",
+      "frame": 107,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            17,
+            13,
+            18,
+            16
+          ],
+          "offset": [
+            4,
+            0,
+            5,
+            3
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            8.97524642944336,
+            11.717846870422363,
+            8.785834312438965,
+            12.128069877624512
+          ],
+          "gap_mm": [
+            3.7315757274627686,
+            0.4661674499511719,
+            5.269873142242432,
+            3.335942506790161
+          ]
+        },
+        "render_left": {
+          "first": [
+            10,
+            9,
+            11,
+            10
+          ],
+          "offset": [
+            -3,
+            -4,
+            -2,
+            -3
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            15.990724563598633,
+            15.786016464233398,
+            13.587869644165039,
+            15.046161651611328
+          ],
+          "gap_mm": [
+            2.6030807495117188,
+            5.045722007751465,
+            2.153390645980835,
+            2.7660393714904785
+          ]
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            3.6617228984832764,
+            17.499378204345703,
+            8.329168319702148,
+            7.173354625701904
+          ],
+          "gap_mm": [
+            27.870365142822266,
+            22.03952980041504,
+            28.804353713989258,
+            27.88589859008789
+          ]
+        },
+        "render_both": {
+          "first": [
+            null,
+            20,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            7,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            9.483342170715332,
+            10.990005493164062,
+            11.424026489257812,
+            8.29003620147705
+          ],
+          "gap_mm": [
+            17.78386688232422,
+            8.647628784179688,
+            18.95684242248535,
+            17.49297523498535
+          ]
+        }
+      }
+    },
+    {
+      "episode": 8,
+      "hand": "right",
+      "frame": 88,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            25
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            -7
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 9,
+      "hand": "left",
+      "frame": 185,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            16,
+            14,
+            16,
+            15
+          ],
+          "offset": [
+            3,
+            1,
+            3,
+            2
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            9.608065605163574,
+            19.981260299682617,
+            19.465065002441406,
+            16.00676155090332
+          ],
+          "gap_mm": [
+            10.994592666625977,
+            5.077850818634033,
+            15.617443084716797,
+            6.977171421051025
+          ]
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            25.662586212158203,
+            25.200754165649414,
+            26.258615493774414,
+            19.53915786743164
+          ],
+          "gap_mm": [
+            36.62949752807617,
+            34.59760665893555,
+            38.55384826660156,
+            36.19697570800781
+          ]
+        },
+        "render_right": {
+          "first": [
+            17,
+            15,
+            18,
+            18
+          ],
+          "offset": [
+            4,
+            2,
+            5,
+            5
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            2.9592185020446777,
+            12.010029792785645,
+            11.897741317749023,
+            8.36290454864502
+          ],
+          "gap_mm": [
+            15.164265632629395,
+            8.297367095947266,
+            18.91012954711914,
+            10.742898941040039
+          ]
+        },
+        "render_both": {
+          "first": [
+            25,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            12,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            47.766014099121094,
+            29.666057586669922,
+            35.74578094482422,
+            39.62900161743164
+          ],
+          "gap_mm": [
+            33.240779876708984,
+            31.111801147460938,
+            36.7142333984375,
+            33.50481414794922
+          ]
+        }
+      }
+    },
+    {
+      "episode": 9,
+      "hand": "left",
+      "frame": 166,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    },
+    {
+      "episode": 9,
+      "hand": "right",
+      "frame": 101,
+      "lead": 13,
+      "results": {
+        "recorded": {
+          "first": [
+            10,
+            13,
+            13,
+            9
+          ],
+          "offset": [
+            -3,
+            0,
+            0,
+            -4
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            10.771599769592285,
+            14.251832962036133,
+            6.282641410827637,
+            7.77296257019043
+          ],
+          "gap_mm": [
+            0.2876950800418854,
+            2.63100266456604,
+            1.5115491151809692,
+            0.3491891622543335
+          ]
+        },
+        "render_left": {
+          "first": [
+            9,
+            10,
+            11,
+            8
+          ],
+          "offset": [
+            -4,
+            -3,
+            -2,
+            -5
+          ],
+          "within": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "tip_mm": [
+            18.667495727539062,
+            13.124326705932617,
+            12.574612617492676,
+            15.347490310668945
+          ],
+          "gap_mm": [
+            1.3833173513412476,
+            0.3159532845020294,
+            0.08183763921260834,
+            1.2858268022537231
+          ]
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            13.639131546020508,
+            24.363662719726562,
+            9.830309867858887,
+            4.216542720794678
+          ],
+          "gap_mm": [
+            33.48819351196289,
+            33.635772705078125,
+            34.87380599975586,
+            32.86737060546875
+          ]
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "tip_mm": [
+            20.831724166870117,
+            21.103912353515625,
+            10.973467826843262,
+            11.327363967895508
+          ],
+          "gap_mm": [
+            26.876354217529297,
+            26.808433532714844,
+            27.67945671081543,
+            26.29792022705078
+          ]
+        }
+      }
+    },
+    {
+      "episode": 9,
+      "hand": "right",
+      "frame": 82,
+      "lead": 32,
+      "results": {
+        "recorded": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_left": {
+          "first": [
+            null,
+            null,
+            25,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            -7,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_right": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        },
+        "render_both": {
+          "first": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "offset": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "within": null,
+          "tip_mm": null,
+          "gap_mm": null
+        }
+      }
+    }
+  ],
+  "matches_archive": "c22b5f472f8a56485b681735ac54c2ad15203557fdccf75fb3fead3de68e59b5",
+  "sha256": "c22b5f472f8a56485b681735ac54c2ad15203557fdccf75fb3fead3de68e59b5"
+}

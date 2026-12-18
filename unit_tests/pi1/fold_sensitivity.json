@@ -1,0 +1,152 @@
+{
+  "mutants": [
+    {
+      "file": "pi1/cloth4090.py",
+      "original": "+ angle).sin()",
+      "changed": "- angle).sin()",
+      "sha256": "fa96e4ac2b0eeb92b8799b8e25819de9a295de99e22eb9b1375661033e7787f8",
+      "test": "tests.test_fold_env.FrameTests.test_mounted_yaw_and_pre_grasp_shift_use_table_axes",
+      "caught": true,
+      "exit": 1,
+      "stderr": "test_mounted_yaw_and_pre_grasp_shift_use_table_axes (tests.test_fold_env.FrameTests.test_mounted_yaw_and_pre_grasp_shift_use_table_axes) ... FAIL\n\n======================================================================\nFAIL: test_mounted_yaw_and_pre_grasp_shift_use_table_axes (tests.test_fold_env.FrameTests.test_mounted_yaw_and_pre_grasp_shift_use_table_axes)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/fold-test/tests/test_fold_env.py\", line 73, in test_mounted_yaw_and_pre_grasp_shift_use_table_axes\n    torch.testing.assert_close(env.mesh[0, 0, 0], torch.tensor([0.121, -0.065, 0.0]))\n  File \"~/miniconda3/envs/isaaclab/lib/python3.11/site-packages/torch/testing/_comparison.py\", line 1519, in assert_close\n    raise error_metas[0].to_error(msg)\nAssertionError: Tensor-likes are not close!\n\nMismatched elements: 2 / 3 (66.7%)\nGreatest absolute difference: 0.35887593030929565 at index (1,) (up to 1e-05 allowed)\nGreatest relative difference: 5.521168231964111 at index (1,) (up to 1.3e-06 allowed)\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "stdout": ""
+    },
+    {
+      "file": "pi1/fold_env.py",
+      "original": "command = sample[:, :stride]",
+      "changed": "command = sample[:, -stride:]",
+      "sha256": "491c09b5d8c5935c4e27aa0418e793cfe617bfd9a7996a1836098e6638834a46",
+      "test": "tests.test_fold_loop.LoopTests.test_policy_sees_executed_state_and_only_first_two_frames_run",
+      "caught": true,
+      "exit": 1,
+      "stderr": "test_policy_sees_executed_state_and_only_first_two_frames_run (tests.test_fold_loop.LoopTests.test_policy_sees_executed_state_and_only_first_two_frames_run) ... FAIL\n\n======================================================================\nFAIL: test_policy_sees_executed_state_and_only_first_two_frames_run (tests.test_fold_loop.LoopTests.test_policy_sees_executed_state_and_only_first_two_frames_run)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/fold-test/tests/test_fold_loop.py\", line 59, in test_policy_sees_executed_state_and_only_first_two_frames_run\n    self.assertTrue(t[\"slew\"][:, 1].all())\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 1 test in 0.174s\n\nFAILED (failures=1)\n",
+      "stdout": ""
+    },
+    {
+      "file": "evidence/fold_page.py",
+      "original": "return start + int(np.argmax",
+      "changed": "return 1 + start + int(np.argmax",
+      "sha256": "e4012d15b056bd936c133a1f3b05c9ff62095428a80c6baa09f5d9de9872fdb0",
+      "test": "tests.test_fold_page.PageDataTests.test_frame_showing_peak_is_between_grasp_and_release",
+      "caught": true,
+      "exit": 1,
+      "stderr": "test_frame_showing_peak_is_between_grasp_and_release (tests.test_fold_page.PageDataTests.test_frame_showing_peak_is_between_grasp_and_release) ... FAIL\n\n======================================================================\nFAIL: test_frame_showing_peak_is_between_grasp_and_release (tests.test_fold_page.PageDataTests.test_frame_showing_peak_is_between_grasp_and_release)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/fold-test/tests/test_fold_page.py\", line 74, in test_frame_showing_peak_is_between_grasp_and_release\n    self.assertEqual(keyframe(p, 5, 10), 7)\nAssertionError: 8 != 7\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n",
+      "stdout": ""
+    },
+    {
+      "file": "pi1/fold_reach.py",
+      "original": "-0.4 * math.pi, 0.4 * math.pi",
+      "changed": "-0.5 * math.pi, 0.5 * math.pi",
+      "sha256": "1950115fdfd09c5d2f6b4236d51cd32f073f54a847baa60c0d1802dd22f2008e",
+      "test": "tests.test_fold_reach.TimingTests.test_same_shoulder_branch_keeps_real_actuator_and_proposal_bounds",
+      "caught": true,
+      "exit": 1,
+      "stderr": "test_same_shoulder_branch_keeps_real_actuator_and_proposal_bounds (tests.test_fold_reach.TimingTests.test_same_shoulder_branch_keeps_real_actuator_and_proposal_bounds) ... FAIL\n\n======================================================================\nFAIL: test_same_shoulder_branch_keeps_real_actuator_and_proposal_bounds (tests.test_fold_reach.TimingTests.test_same_shoulder_branch_keeps_real_actuator_and_proposal_bounds)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/fold-test/tests/test_fold_reach.py\", line 80, in test_same_shoulder_branch_keeps_real_actuator_and_proposal_bounds\n    self.assertGreater(a[1], -1.56)\nAssertionError: tensor(-1.5708) not greater than -1.56\n\n----------------------------------------------------------------------\nRan 1 test in 0.203s\n\nFAILED (failures=1)\n",
+      "stdout": ""
+    },
+    {
+      "file": "pi1/fold_reach.py",
+      "original": "(ahead < 0.009)",
+      "changed": "(ahead < 0.0)",
+      "sha256": "1950115fdfd09c5d2f6b4236d51cd32f073f54a847baa60c0d1802dd22f2008e",
+      "test": "tests.test_fold_reach.TimingTests.test_forecast_uses_only_the_same_model_call_and_preserves_motion",
+      "caught": true,
+      "exit": 1,
+      "stderr": "test_forecast_uses_only_the_same_model_call_and_preserves_motion (tests.test_fold_reach.TimingTests.test_forecast_uses_only_the_same_model_call_and_preserves_motion) ... FAIL\n\n======================================================================\nFAIL: test_forecast_uses_only_the_same_model_call_and_preserves_motion (tests.test_fold_reach.TimingTests.test_forecast_uses_only_the_same_model_call_and_preserves_motion)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/fold-test/tests/test_fold_reach.py\", line 100, in test_forecast_uses_only_the_same_model_call_and_preserves_motion\n    self.assertEqual(event.tolist(), [[True, False], [False, False], [False, False]])\nAssertionError: Lists differ: [[False, False], [False, False], [False, False]] != [[True, False], [False, False], [False, False]]\n\nFirst differing element 0:\n[False, False]\n[True, False]\n\n- [[False, False], [False, False], [False, False]]\n+ [[True, False], [False, False], [False, False]]\n\n----------------------------------------------------------------------\nRan 1 test in 0.003s\n\nFAILED (failures=1)\n",
+      "stdout": ""
+    },
+    {
+      "file": "evidence/fold_transfer.py",
+      "original": "\"noise\", \"friction\"]",
+      "changed": "\"noise\"]",
+      "sha256": "04b0f0ff389305013b1d29efe7b0a1143aed142a00c674a9b18fea6d4fee4f41",
+      "test": "tests.test_fold_transfer.TransferTests.test_pair_requires_same_friction_state_pixels_and_first_proposal",
+      "caught": true,
+      "exit": 1,
+      "stderr": "test_pair_requires_same_friction_state_pixels_and_first_proposal (tests.test_fold_transfer.TransferTests.test_pair_requires_same_friction_state_pixels_and_first_proposal) ... FAIL\n\n======================================================================\nFAIL: test_pair_requires_same_friction_state_pixels_and_first_proposal (tests.test_fold_transfer.TransferTests.test_pair_requires_same_friction_state_pixels_and_first_proposal)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/fold-test/tests/test_fold_transfer.py\", line 69, in test_pair_requires_same_friction_state_pixels_and_first_proposal\n    with self.assertRaises(ValueError):\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 1 test in 1.243s\n\nFAILED (failures=1)\n",
+      "stdout": ""
+    },
+    {
+      "file": "evidence/fold_transfer.py",
+      "original": "transition = grasp & ~prior",
+      "changed": "transition = grasp",
+      "sha256": "04b0f0ff389305013b1d29efe7b0a1143aed142a00c674a9b18fea6d4fee4f41",
+      "test": "tests.test_fold_transfer.TransferTests.test_only_first_intent_is_a_commit_and_existing_narrowing_is_not_new",
+      "caught": true,
+      "exit": 1,
+      "stderr": "test_only_first_intent_is_a_commit_and_existing_narrowing_is_not_new (tests.test_fold_transfer.TransferTests.test_only_first_intent_is_a_commit_and_existing_narrowing_is_not_new) ... FAIL\n\n======================================================================\nFAIL: test_only_first_intent_is_a_commit_and_existing_narrowing_is_not_new (tests.test_fold_transfer.TransferTests.test_only_first_intent_is_a_commit_and_existing_narrowing_is_not_new)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/fold-test/tests/test_fold_transfer.py\", line 20, in test_only_first_intent_is_a_commit_and_existing_narrowing_is_not_new\n    self.assertEqual(rows[0][\"intent_changes\"], 2)\nAssertionError: 5 != 2\n\n----------------------------------------------------------------------\nRan 1 test in 1.306s\n\nFAILED (failures=1)\n",
+      "stdout": ""
+    },
+    {
+      "file": "evidence/fold_summary.py",
+      "original": "result = dict(query=query)",
+      "changed": "result = dict(query=query+1)",
+      "sha256": "124907430f16acd71f97717687713446c7ebf3c7ef9af0ead3dfed8c05c483a7",
+      "test": "tests.test_fold_transfer.TransferTests.test_black_model_camera_is_an_intervention_at_query_zero_only",
+      "caught": true,
+      "exit": 1,
+      "stderr": "test_black_model_camera_is_an_intervention_at_query_zero_only (tests.test_fold_transfer.TransferTests.test_black_model_camera_is_an_intervention_at_query_zero_only) ... FAIL\n\n======================================================================\nFAIL: test_black_model_camera_is_an_intervention_at_query_zero_only (tests.test_fold_transfer.TransferTests.test_black_model_camera_is_an_intervention_at_query_zero_only)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/fold-test/tests/test_fold_transfer.py\", line 38, in test_black_model_camera_is_an_intervention_at_query_zero_only\n    self.assertEqual(report[\"query\"], 0)\nAssertionError: 1 != 0\n\n----------------------------------------------------------------------\nRan 1 test in 1.124s\n\nFAILED (failures=1)\n",
+      "stdout": ""
+    },
+    {
+      "file": "pi1/fold_probe.py",
+      "original": "self.intent & ~self.suppressed",
+      "changed": "self.intent",
+      "sha256": "8fffc6fde014b44e44896227ede8ec2df0d0eaea832f1aad224ff2c8f3b123e0",
+      "test": "tests.test_fold_probe.MissTests.test_fault_is_once_on_rising_edge_not_sustained_or_cross_hand",
+      "caught": true,
+      "exit": 1,
+      "stderr": "test_fault_is_once_on_rising_edge_not_sustained_or_cross_hand (tests.test_fold_probe.MissTests.test_fault_is_once_on_rising_edge_not_sustained_or_cross_hand) ... FAIL\n\n======================================================================\nFAIL: test_fault_is_once_on_rising_edge_not_sustained_or_cross_hand (tests.test_fold_probe.MissTests.test_fault_is_once_on_rising_edge_not_sustained_or_cross_hand)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/fold-test/tests/test_fold_probe.py\", line 106, in test_fault_is_once_on_rising_edge_not_sustained_or_cross_hand\n    self.assertTrue(s.held.all())\nAssertionError: tensor(False) is not true\n\n----------------------------------------------------------------------\nRan 1 test in 0.262s\n\nFAILED (failures=1)\n",
+      "stdout": ""
+    },
+    {
+      "file": "evidence/fold_recovery_summary.py",
+      "original": "else k + 1",
+      "changed": "else k",
+      "sha256": "5809854f12bb3ccae739f069e1abe748b6105f6c232a271d5f8cacd3419f759c",
+      "test": "tests.test_fold_probe.ProofTests.test_check_only_diverges_after_the_inspection_query",
+      "caught": true,
+      "exit": 1,
+      "stderr": "test_check_only_diverges_after_the_inspection_query (tests.test_fold_probe.ProofTests.test_check_only_diverges_after_the_inspection_query) ... FAIL\n\n======================================================================\nFAIL: test_check_only_diverges_after_the_inspection_query (tests.test_fold_probe.ProofTests.test_check_only_diverges_after_the_inspection_query)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/fold-test/tests/test_fold_probe.py\", line 72, in test_check_only_diverges_after_the_inspection_query\n    with self.assertRaises(ValueError):\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 1 test in 0.230s\n\nFAILED (failures=1)\n",
+      "stdout": ""
+    },
+    {
+      "file": "pi1/fold_guard.py",
+      "original": "(changed >= 80)",
+      "changed": "(changed >= 0)",
+      "sha256": "171d6a5c7d5fa6e28345c2e035515df8c30b43533e756c52397e5c10f5a965af",
+      "test": "tests.test_fold_guard.ViewTests.test_detects_stuck_previous_image_with_tiny_noise_during_active_motion",
+      "caught": true,
+      "exit": 1,
+      "stderr": "test_detects_stuck_previous_image_with_tiny_noise_during_active_motion (tests.test_fold_guard.ViewTests.test_detects_stuck_previous_image_with_tiny_noise_during_active_motion) ... FAIL\n\n======================================================================\nFAIL: test_detects_stuck_previous_image_with_tiny_noise_during_active_motion (tests.test_fold_guard.ViewTests.test_detects_stuck_previous_image_with_tiny_noise_during_active_motion)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/fold-test/tests/test_fold_guard.py\", line 47, in test_detects_stuck_previous_image_with_tiny_noise_during_active_motion\n    self.assertTrue(result[\"pause\"].all())\nAssertionError: tensor(False) is not true\n\n----------------------------------------------------------------------\nRan 1 test in 0.005s\n\nFAILED (failures=1)\n",
+      "stdout": ""
+    },
+    {
+      "file": "evidence/fold_recovery_page.py",
+      "original": "frame=step,",
+      "changed": "frame=step+1,",
+      "sha256": "e9f3f69a1ba3035b4556ba9f281ce33f1cd5b2906c349b4832c22ecb3ca971af",
+      "test": "tests.test_fold_page.PageDataTests.test_recovery_view_links_counterfactuals_to_the_correct_decision_frame",
+      "caught": true,
+      "exit": 1,
+      "stderr": "test_recovery_view_links_counterfactuals_to_the_correct_decision_frame (tests.test_fold_page.PageDataTests.test_recovery_view_links_counterfactuals_to_the_correct_decision_frame) ... FAIL\n\n======================================================================\nFAIL: test_recovery_view_links_counterfactuals_to_the_correct_decision_frame (tests.test_fold_page.PageDataTests.test_recovery_view_links_counterfactuals_to_the_correct_decision_frame)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/fold-test/tests/test_fold_page.py\", line 25, in test_recovery_view_links_counterfactuals_to_the_correct_decision_frame\n    self.assertEqual(\nAssertionError: {'frame': 51, 'after': 75, 'pixels': [61, 153], 'act[64 chars]rue]} != {'frame': 50, 'after': 75, 'pixels': [61, 153], 'act[64 chars]rue]}\n  {'action': [True, False],\n   'actual': [True, True],\n   'after': 75,\n   'before': [False, True],\n-  'frame': 51,\n?            ^\n\n+  'frame': 50,\n?            ^\n\n   'pixels': [61, 153]}\n\n----------------------------------------------------------------------\nRan 1 test in 1.040s\n\nFAILED (failures=1)\n",
+      "stdout": ""
+    },
+    {
+      "file": "evidence/fold_contact.py",
+      "original": "sheet=norm(near - along(y))",
+      "changed": "sheet=norm(near)",
+      "sha256": "fd351c72ecd23d586e9868428361d04b242e18687ae42cba1690905927cc7c8f",
+      "test": "tests.test_fold_contact.ContactTests.test_distances_to_interior_edge_and_designated_corner_under_rigid_motion",
+      "caught": true,
+      "exit": 1,
+      "stderr": "test_distances_to_interior_edge_and_designated_corner_under_rigid_motion (tests.test_fold_contact.ContactTests.test_distances_to_interior_edge_and_designated_corner_under_rigid_motion) ... FAIL\n\n======================================================================\nFAIL: test_distances_to_interior_edge_and_designated_corner_under_rigid_motion (tests.test_fold_contact.ContactTests.test_distances_to_interior_edge_and_designated_corner_under_rigid_motion)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/fold-test/tests/test_fold_contact.py\", line 19, in test_distances_to_interior_edge_and_designated_corner_under_rigid_motion\n    np.testing.assert_allclose(d[\"sheet\"], [0.004, 0.005])\n  File \"~/miniconda3/envs/isaaclab/lib/python3.11/site-packages/numpy/testing/_private/utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"~/miniconda3/envs/isaaclab/lib/python3.11/contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"~/miniconda3/envs/isaaclab/lib/python3.11/site-packages/numpy/testing/_private/utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=0\n\nMismatched elements: 1 / 2 (50%)\nMax absolute difference: 0.14605332\nMax relative difference: 36.51333096\n x: array([0.150053, 0.005   ])\n y: array([0.004, 0.005])\n\n----------------------------------------------------------------------\nRan 1 test in 1.051s\n\nFAILED (failures=1)\n",
+      "stdout": ""
+    }
+  ],
+  "restored": {
+    "exit": 0,
+    "stderr": "test_mounted_yaw_and_pre_grasp_shift_use_table_axes (tests.test_fold_env.FrameTests.test_mounted_yaw_and_pre_grasp_shift_use_table_axes) ... ok\ntest_policy_sees_executed_state_and_only_first_two_frames_run (tests.test_fold_loop.LoopTests.test_policy_sees_executed_state_and_only_first_two_frames_run) ... ok\ntest_frame_showing_peak_is_between_grasp_and_release (tests.test_fold_page.PageDataTests.test_frame_showing_peak_is_between_grasp_and_release) ... ok\ntest_same_shoulder_branch_keeps_real_actuator_and_proposal_bounds (tests.test_fold_reach.TimingTests.test_same_shoulder_branch_keeps_real_actuator_and_proposal_bounds) ... ok\ntest_forecast_uses_only_the_same_model_call_and_preserves_motion (tests.test_fold_reach.TimingTests.test_forecast_uses_only_the_same_model_call_and_preserves_motion) ... ok\ntest_pair_requires_same_friction_state_pixels_and_first_proposal (tests.test_fold_transfer.TransferTests.test_pair_requires_same_friction_state_pixels_and_first_proposal) ... ok\ntest_only_first_intent_is_a_commit_and_existing_narrowing_is_not_new (tests.test_fold_transfer.TransferTests.test_only_first_intent_is_a_commit_and_existing_narrowing_is_not_new) ... ok\ntest_black_model_camera_is_an_intervention_at_query_zero_only (tests.test_fold_transfer.TransferTests.test_black_model_camera_is_an_intervention_at_query_zero_only) ... ok\ntest_fault_is_once_on_rising_edge_not_sustained_or_cross_hand (tests.test_fold_probe.MissTests.test_fault_is_once_on_rising_edge_not_sustained_or_cross_hand) ... ok\ntest_check_only_diverges_after_the_inspection_query (tests.test_fold_probe.ProofTests.test_check_only_diverges_after_the_inspection_query) ... ok\ntest_detects_stuck_previous_image_with_tiny_noise_during_active_motion (tests.test_fold_guard.ViewTests.test_detects_stuck_previous_image_with_tiny_noise_during_active_motion) ... ok\ntest_recovery_view_links_counterfactuals_to_the_correct_decision_frame (tests.test_fold_page.PageDataTests.test_recovery_view_links_counterfactuals_to_the_correct_decision_frame) ... ok\ntest_distances_to_interior_edge_and_designated_corner_under_rigid_motion (tests.test_fold_contact.ContactTests.test_distances_to_interior_edge_and_designated_corner_under_rigid_motion) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 0.610s\n\nOK\n",
+    "stdout": ""
+  }
+}

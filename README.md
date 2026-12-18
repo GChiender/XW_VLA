@@ -4,11 +4,29 @@
 
 本工程用 PyTorch 从随机初始化训练了 **321,677 个参数**的缩小版。附带的权重只适用于这里的红蓝目标任务。没有取得 π₁ 权重、私有训练数据或 API 轨迹，无法检验与官方模型逐输入一致，也未做真实机器人测试。官方 [OpenPI](https://github.com/Physical-Intelligence/openpi) 目前列出的公开模型到 π₀.₅。
 
-## RTX 4090 单卡推理和布巾仿真
+## 双腕折布闭环验证 · RTX 4090
+
+**在 32 个新的大布巾仿真场景里，直接执行 HandUMI π₀.₅ 的动作，双手同时抓住布角 0 次。** 加入实时双腕定位、轨迹规划和逆运动学后，32 次都通过了对折与释放检查。去掉模型的定时几何控制也通过了 32 次。实验验证了辅助控制的效果，仍未证明模型能独立折布。
+
+[实验报告与失败分析](FOLD_LOOP.md) · [完整实验包，约 889 MiB](https://github.com/GChiender/XW_VLA/releases/download/v0.2.0-fold-loop/XW_VLA-fold-loop.zip) · [SHA-256](XW_VLA-fold-loop.zip.sha256) · [复核命令](evidence/FOLD_RUN.md) · [数据来源与许可](evidence/FOLD_SOURCES.md)
+
+| 同一组场景中的对照 | 结果 | 记录 |
+|---|---|---|
+| C/D 大布巾横移 30 毫米 | 实时定位通过 32/32，定位冻结在首帧通过 0/32 | [横移与对照](runs/fold_loop/transfer-summary.json) |
+| G/H 两手首次都抓空 | 使用相同视觉辅助时，模型建议与固定张合信号各通过 32/32，各补抓 64/64 手，均无误放 | [补抓结果](runs/fold_loop/fixed-summary.json) |
+| G/H 两手抓空后，模型加辅助控制 | 两半平均水平间距 9.26 毫米，最高点平均仍为 61.12 毫米。通过几何检查不能说明布已铺平 | [网格与高度](runs/fold_loop/grid.json) |
+
+下载 [横移回放](https://github.com/GChiender/XW_VLA/releases/download/v0.2.0-fold-loop/FOLD_LOOP.html) 或 [补抓对照回放](https://github.com/GChiender/XW_VLA/releases/download/v0.2.0-fold-loop/FOLD_RECOVERY.html)，用浏览器离线打开。下图取自 [四路同步视频](FOLD_LOOP.mp4) 的 A 组小布巾场景，展示同一时刻的四种控制条件。
+
+![A 组第 332 帧的双腕视图、布面状态和夹持结果](runs/fold_loop/preview.jpg)
+
+共记录 2,176 条含开发与对照的轨迹、44,096 次在线模型查询。多种条件复用同一场景。完整包提供原始数值轨迹和冻结清单，Git 仓库保留代码、逐场指标和回放。[独立解包核验](XW_VLA-fold-loop.verified.json)包括 278 项测试和 [14 批复跑](runs/fold_package_8f4204f7741a/key/replication.json)。本轮用公开的 π₀.₅ 权重和简化布料仿真，没有微调或操作实体机械臂。
+
+## 上一阶段 · RTX 4090 单卡推理和布巾仿真
 
 [完整离线包，含 200 段合成示教](https://github.com/GChiender/XW_VLA/releases/download/v0.1.0-4090/XW_VLA-4090.zip) · [SHA-256](https://github.com/GChiender/XW_VLA/releases/download/v0.1.0-4090/XW_VLA-4090.zip.sha256) · [实验报告与复跑命令](VLA4090.md) · [离线交互回放](VLA4090.html) · [SimWeaver 论文与开源项目核查](evidence/SIMWEAVER_SOURCES.md)
 
-本地 π₁ 原型在二维任务完成 512/512 次正常回合。公开 OpenArm SmolVLA 在 40 条实录上归一化动作误差 6.27%，单例模型前向中位数 58.68 ms。另生成 200 条三机位折布示教。折布使用几何规划，尚未实现 VLA 折布闭环。
+本地 π₁ 原型在二维任务完成 512/512 次正常回合。公开 OpenArm SmolVLA 在 40 条实录上归一化动作误差 6.27%，单例模型前向中位数 58.68 ms。该版用几何规划生成 200 条三机位折布示教，作为后续双腕闭环的基准。
 
 解压完整包后，直接打开 `VLA4090.html` 查看 4 种抓取条件。Git 主分支保留代码、逐场指标、交互回放和复跑说明。合成视频与张量可从上方完整包获取。
 
@@ -55,7 +73,7 @@
 
 ## 直接运行
 
-从 GitHub 克隆后在仓库根目录执行。离线 HTML 请下载后用浏览器打开。GitHub 代码页不会执行页面脚本。可选第三方数据集和模型需要按各自的使用条款另行获取。仓库仅包含本项目合成小模型、统计结果和复现实验所需的代码与索引。
+从 GitHub 克隆后在仓库根目录执行。离线 HTML 请下载后用浏览器打开。GitHub 代码页不会执行页面脚本。第三方权重和原始录像需要按各自的使用条款另行获取。
 
 ```bash
 git clone https://github.com/GChiender/XW_VLA.git
@@ -63,10 +81,10 @@ cd XW_VLA
 python3.11 -m venv .venv
 source .venv/bin/activate
 python -m pip install --index-url https://download.pytorch.org/whl/cpu "torch==2.7.0+cpu"
-python -m pip install -r requirements.txt
+python -m pip install -r requirements.txt numpy==1.26.0 warp-lang==1.17.0 opencv-python-headless==4.11.0.86 safetensors==0.8.0
 ```
 
-基础环境为 Python 3.11、PyTorch 2.7 CPU 和 NumPy。另建环境时可安装 `requirements.txt`，将下方 `$PY` 换成该环境的 Python。安装后，小模型推理、单测和合成重放均可断网运行。只有从源视频和第三方权重计算预测时才需要[额外依赖与输入文件](OPENARM_REPLAY.md)。
+基础小模型需要 Python 3.11、PyTorch 2.7 CPU 和 NumPy。上述命令还安装了折布测试所用的 Warp、OpenCV 和 safetensors。单元测试和小模型推理可离线执行。复算公开示教和单卡折布另见 [OpenArm 离线回放](OPENARM_REPLAY.md) 与 [折布复核环境](evidence/FOLD_RUN.md)。
 
 ```bash
 PY=python

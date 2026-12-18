@@ -1,0 +1,12 @@
+947c5767f319e6082771e5c31c2e37a09b0632724e25a2d1e1d94d9f615f8937  docs/superpowers/specs/2026-12-17-fold-timebase.md
+afadf53221826c703cadf342f8e6adca7bbaf3e9c816cf1fd8be2599f2665d8d  evidence/fold_timebase.py
+7f1bb8258bc6253aac9ab990a0aa08eed63b725cf07581e5a5da44b1bb8ab905  tests/test_fold_timebase.py
+0cbc6234ed858065d381bb10d7a1fcc95469286f7c701f4e1d9424232c8b4f4a  runs/fold_loop/cadence.sha256
+7d9b4c18589b587ee21e3d4ba73a495eb3792e34a777b735a4277b16501adb17  runs/fold_loop/cadence-pilot/K/common.10/trace.npz
+641e636a7f366a472a2140078281ab30afb9d385bd927e299a4a6b713b049fdb  runs/fold_loop/cadence-pilot/K/common.25/trace.npz
+f402527399c2a6c650cc084761b437657681e11f140f681320a0ec361f0b7479  runs/fold_loop/cadence-pilot/K/varied.10/trace.npz
+53a46fe1e84c4d125a128f5360b96ea869b4eb8242b73a2fcc27fafdf510fd02  runs/fold_loop/cadence-pilot/K/varied.25/trace.npz
+b8dce9f3d613a639b17fbdaf1e535dc76f8f6feffbf1227f727087e06e1948ce  runs/fold_loop/cadence-pilot/L/common.10/trace.npz
+23c80831f759c85f46303e7ce01e32392162c4a98a435c2938271fd6fca5ae52  runs/fold_loop/cadence-pilot/L/common.25/trace.npz
+dd7a51291be4ae760aec3b987fd7a768e93cc2526fbe8be20a14857ec60fc6b4  runs/fold_loop/cadence-pilot/L/varied.10/trace.npz
+78e743fd836ff2c02b1e1b47e15323497d8117ee381fd4eb519ed661b1e9d3ad  runs/fold_loop/cadence-pilot/L/varied.25/trace.npz

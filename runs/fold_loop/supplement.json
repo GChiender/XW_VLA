@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "offline_optics": 640,
+    "optics": 1664,
+    "cadence": 5824,
+    "open_loop_grid": 384
+  },
+  "sha256": {
+    "verification.json": "d66758ad4cd0b68b3fa5f5526def8bc9dc01f5c4f2e75d6eb8cc818afea19c4d",
+    "relief.json": "100c6b3604b9e0e9a6958cb865e335f4064d56cf8904a0b8d27155d9301a9d93",
+    "grid.json": "254fba2a7b23ddad98469716e8e656c2f0bce31ce83b72fd935c659d0cd17f3a",
+    "grid-repeat.json": "254fba2a7b23ddad98469716e8e656c2f0bce31ce83b72fd935c659d0cd17f3a",
+    "optics/report.json": "cb182e92ed81c62d687a7af7391955564fd76afaab552b419a32768fe48cff61",
+    "optics-repeat/report.json": "cb182e92ed81c62d687a7af7391955564fd76afaab552b419a32768fe48cff61",
+    "optics/summary.json": "4ff6a303ba573a0ef7c8836b0a8f592b0922dc764bdbdb5b4eced95d50687b0f",
+    "optics-repeat/summary.json": "01f79159c3c81540b473903fcac729dfbce18c855251743337b409b46ccfb084",
+    "cadence/summary.json": "d605dca0a9e5c65a03a6bae8fff758832f5c7611b3c92cb4b8faa563c3e9ffa7",
+    "cadence-repeat/summary.json": "f9892230e9dbf9e9cf1044e5e205dff37e51a50542d624054aea505e75b8e529"
+  },
+  "scope": "Offline check of separate paired trials. Re-run fold_receipt for original stages and fold_relief --replay for grid physics."
+}

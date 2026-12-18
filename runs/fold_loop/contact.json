@@ -1,0 +1,5182 @@
+{
+  "large": {
+    "rows": [
+      {
+        "edges": [
+          [],
+          [
+            155,
+            304,
+            409,
+            555
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 155,
+              "sheet_mm": 19.300162792229962,
+              "near_mm": 250.67654439487396,
+              "designated_mm": 254.11407541097063,
+              "before_projection_mm": 19.300162792229962
+            },
+            {
+              "step": 304,
+              "sheet_mm": 66.147074103364,
+              "near_mm": 283.2052800016044,
+              "designated_mm": 283.3111521083974,
+              "before_projection_mm": 66.147074103364
+            },
+            {
+              "step": 409,
+              "sheet_mm": 51.0312765836822,
+              "near_mm": 274.63851977989367,
+              "designated_mm": 275.1473189236981,
+              "before_projection_mm": 51.0312765836822
+            },
+            {
+              "step": 555,
+              "sheet_mm": 32.22007447101222,
+              "near_mm": 291.26956749941786,
+              "designated_mm": 291.26956749941786,
+              "before_projection_mm": 32.22007447101222
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          true
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 0
+      },
+      {
+        "edges": [
+          [],
+          [
+            198,
+            260,
+            355,
+            482,
+            511,
+            601,
+            633
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 198,
+              "sheet_mm": 3.7069246173328136,
+              "near_mm": 250.5285721780196,
+              "designated_mm": 253.54831985284676,
+              "before_projection_mm": 3.7069246173328136
+            },
+            {
+              "step": 260,
+              "sheet_mm": 18.66286993027593,
+              "near_mm": 256.48000339018466,
+              "designated_mm": 259.1767394531806,
+              "before_projection_mm": 18.66286993027593
+            },
+            {
+              "step": 355,
+              "sheet_mm": 28.76181155443737,
+              "near_mm": 251.08744008443102,
+              "designated_mm": 253.98140126661917,
+              "before_projection_mm": 28.76181155443737
+            },
+            {
+              "step": 482,
+              "sheet_mm": 45.846931636337196,
+              "near_mm": 257.5862811904386,
+              "designated_mm": 258.22776538904264,
+              "before_projection_mm": 45.846931636337196
+            },
+            {
+              "step": 511,
+              "sheet_mm": 36.687040116880716,
+              "near_mm": 255.25809093253787,
+              "designated_mm": 255.25809093253787,
+              "before_projection_mm": 36.687040116880716
+            },
+            {
+              "step": 601,
+              "sheet_mm": 33.74513246768238,
+              "near_mm": 264.1934287020138,
+              "designated_mm": 264.1934287020138,
+              "before_projection_mm": 33.74513246768238
+            },
+            {
+              "step": 633,
+              "sheet_mm": 28.36479454374432,
+              "near_mm": 264.3330198657038,
+              "designated_mm": 264.3330198657038,
+              "before_projection_mm": 28.36479454374432
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          true
+        ],
+        "eligible_9mm": [
+          false,
+          true
+        ],
+        "eligible_20mm": [
+          false,
+          true
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          true
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 1
+      },
+      {
+        "edges": [
+          [],
+          [
+            145,
+            420
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 145,
+              "sheet_mm": 54.649207599735036,
+              "near_mm": 269.5558425298394,
+              "designated_mm": 269.5558425298394,
+              "before_projection_mm": 54.649207599735036
+            },
+            {
+              "step": 420,
+              "sheet_mm": 112.84560867264717,
+              "near_mm": 333.0787031908995,
+              "designated_mm": 333.0787031908995,
+              "before_projection_mm": 112.84560867264717
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 2
+      },
+      {
+        "edges": [
+          [],
+          [
+            188,
+            218,
+            301,
+            387,
+            493,
+            544,
+            592,
+            650
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 188,
+              "sheet_mm": 26.260919868948132,
+              "near_mm": 236.44622699036697,
+              "designated_mm": 237.00939847602183,
+              "before_projection_mm": 26.260919868948132
+            },
+            {
+              "step": 218,
+              "sheet_mm": 29.588006436826674,
+              "near_mm": 245.46779317867953,
+              "designated_mm": 245.93713466630425,
+              "before_projection_mm": 29.588006436826674
+            },
+            {
+              "step": 301,
+              "sheet_mm": 42.48785227537278,
+              "near_mm": 248.02819376011803,
+              "designated_mm": 249.9856205208875,
+              "before_projection_mm": 42.48785227537278
+            },
+            {
+              "step": 387,
+              "sheet_mm": 71.45814455652163,
+              "near_mm": 258.6152595469489,
+              "designated_mm": 258.6152595469489,
+              "before_projection_mm": 71.45814455652163
+            },
+            {
+              "step": 493,
+              "sheet_mm": 44.71434051400271,
+              "near_mm": 257.5499431535067,
+              "designated_mm": 257.5499431535067,
+              "before_projection_mm": 44.71434051400271
+            },
+            {
+              "step": 544,
+              "sheet_mm": 59.829029486902236,
+              "near_mm": 265.3357197040443,
+              "designated_mm": 265.3357197040443,
+              "before_projection_mm": 59.829029486902236
+            },
+            {
+              "step": 592,
+              "sheet_mm": 67.06240773201074,
+              "near_mm": 263.05279045075144,
+              "designated_mm": 263.7813570364287,
+              "before_projection_mm": 67.06240773201074
+            },
+            {
+              "step": 650,
+              "sheet_mm": 73.31307232379997,
+              "near_mm": 282.4724941300283,
+              "designated_mm": 282.68248900608734,
+              "before_projection_mm": 73.31307232379997
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 3
+      },
+      {
+        "edges": [
+          [],
+          [
+            124,
+            140,
+            171,
+            292,
+            350,
+            500,
+            589,
+            645
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 124,
+              "sheet_mm": 59.44783240556732,
+              "near_mm": 292.1427784766833,
+              "designated_mm": 294.50696545136947,
+              "before_projection_mm": 59.44783240556732
+            },
+            {
+              "step": 140,
+              "sheet_mm": 54.893814027309574,
+              "near_mm": 289.36124944708683,
+              "designated_mm": 291.8125684012551,
+              "before_projection_mm": 54.893814027309574
+            },
+            {
+              "step": 171,
+              "sheet_mm": 48.286825418472496,
+              "near_mm": 303.80613595107826,
+              "designated_mm": 304.33154314871257,
+              "before_projection_mm": 48.286825418472496
+            },
+            {
+              "step": 292,
+              "sheet_mm": 53.144827485084726,
+              "near_mm": 304.5489506394552,
+              "designated_mm": 304.60180839078976,
+              "before_projection_mm": 53.144827485084726
+            },
+            {
+              "step": 350,
+              "sheet_mm": 56.37003753800066,
+              "near_mm": 293.5983843785466,
+              "designated_mm": 293.5983843785466,
+              "before_projection_mm": 56.37003753800066
+            },
+            {
+              "step": 500,
+              "sheet_mm": 101.50051543490132,
+              "near_mm": 328.8580534297568,
+              "designated_mm": 328.8580534297568,
+              "before_projection_mm": 101.50051543490132
+            },
+            {
+              "step": 589,
+              "sheet_mm": 117.09286866860725,
+              "near_mm": 332.42174375882655,
+              "designated_mm": 332.42174375882655,
+              "before_projection_mm": 117.09286866860725
+            },
+            {
+              "step": 645,
+              "sheet_mm": 93.87679964603441,
+              "near_mm": 327.21992203483177,
+              "designated_mm": 327.21992203483177,
+              "before_projection_mm": 93.87679964603441
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 4
+      },
+      {
+        "edges": [
+          [],
+          [
+            475,
+            547
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 475,
+              "sheet_mm": 102.25555422385705,
+              "near_mm": 258.96253743637493,
+              "designated_mm": 258.96253743637493,
+              "before_projection_mm": 102.25555422385705
+            },
+            {
+              "step": 547,
+              "sheet_mm": 89.8320358975853,
+              "near_mm": 242.79911714481742,
+              "designated_mm": 242.79911714481742,
+              "before_projection_mm": 89.8320358975853
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 5
+      },
+      {
+        "edges": [
+          [],
+          [
+            207,
+            522
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 207,
+              "sheet_mm": 37.02883422374749,
+              "near_mm": 238.00998390541218,
+              "designated_mm": 241.1285244365149,
+              "before_projection_mm": 37.02883422374749
+            },
+            {
+              "step": 522,
+              "sheet_mm": 73.75519415925179,
+              "near_mm": 256.42105396213225,
+              "designated_mm": 256.42105396213225,
+              "before_projection_mm": 73.75519415925179
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 6
+      },
+      {
+        "edges": [
+          [],
+          [
+            176,
+            356
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 176,
+              "sheet_mm": 51.29858478904257,
+              "near_mm": 211.3872226128327,
+              "designated_mm": 211.8272479713177,
+              "before_projection_mm": 51.29858478904257
+            },
+            {
+              "step": 356,
+              "sheet_mm": 79.10389453173003,
+              "near_mm": 211.44459789501656,
+              "designated_mm": 211.531336978655,
+              "before_projection_mm": 79.10389453173003
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 7
+      },
+      {
+        "edges": [
+          [],
+          [
+            150,
+            287,
+            427,
+            536,
+            607
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 150,
+              "sheet_mm": 1.0175810441199361e-05,
+              "near_mm": 231.83927471693968,
+              "designated_mm": 231.97516844035974,
+              "before_projection_mm": 1.1713877320731596
+            },
+            {
+              "step": 287,
+              "sheet_mm": 82.21385964702948,
+              "near_mm": 273.62989488925257,
+              "designated_mm": 273.62989488925257,
+              "before_projection_mm": 82.21385964702948
+            },
+            {
+              "step": 427,
+              "sheet_mm": 145.59272210744066,
+              "near_mm": 290.5906758238898,
+              "designated_mm": 290.5906758238898,
+              "before_projection_mm": 145.59272210744066
+            },
+            {
+              "step": 536,
+              "sheet_mm": 96.94025887291873,
+              "near_mm": 268.690933539887,
+              "designated_mm": 268.690933539887,
+              "before_projection_mm": 96.94025887291873
+            },
+            {
+              "step": 607,
+              "sheet_mm": 51.41230360362528,
+              "near_mm": 246.04831646991548,
+              "designated_mm": 246.04831646991548,
+              "before_projection_mm": 51.41230360362528
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          true
+        ],
+        "eligible_9mm": [
+          false,
+          true
+        ],
+        "eligible_20mm": [
+          false,
+          true
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          true
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 8
+      },
+      {
+        "edges": [
+          [],
+          [
+            225,
+            326,
+            375,
+            473,
+            573,
+            641
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 225,
+              "sheet_mm": 41.87427461147444,
+              "near_mm": 258.19473979481313,
+              "designated_mm": 260.1512235414293,
+              "before_projection_mm": 41.87427461147444
+            },
+            {
+              "step": 326,
+              "sheet_mm": 40.630392730237546,
+              "near_mm": 256.78255501339635,
+              "designated_mm": 257.1226272960476,
+              "before_projection_mm": 40.630392730237546
+            },
+            {
+              "step": 375,
+              "sheet_mm": 32.41074085235773,
+              "near_mm": 246.04046325801062,
+              "designated_mm": 246.8434163988418,
+              "before_projection_mm": 32.41074085235773
+            },
+            {
+              "step": 473,
+              "sheet_mm": 68.8633417243298,
+              "near_mm": 261.72323046614963,
+              "designated_mm": 261.72323046614963,
+              "before_projection_mm": 68.8633417243298
+            },
+            {
+              "step": 573,
+              "sheet_mm": 78.88902723789295,
+              "near_mm": 260.4354144643649,
+              "designated_mm": 260.46552327975814,
+              "before_projection_mm": 78.88902723789295
+            },
+            {
+              "step": 641,
+              "sheet_mm": 95.91436386108458,
+              "near_mm": 266.1643344186068,
+              "designated_mm": 267.31212611226454,
+              "before_projection_mm": 95.91436386108458
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 9
+      },
+      {
+        "edges": [
+          [],
+          [
+            330,
+            369,
+            397,
+            437,
+            455,
+            568
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 330,
+              "sheet_mm": 75.79116561920951,
+              "near_mm": 277.2362942107005,
+              "designated_mm": 277.2362942107005,
+              "before_projection_mm": 75.79116561920951
+            },
+            {
+              "step": 369,
+              "sheet_mm": 88.41571612815679,
+              "near_mm": 279.659412437453,
+              "designated_mm": 279.659412437453,
+              "before_projection_mm": 88.41571612815679
+            },
+            {
+              "step": 397,
+              "sheet_mm": 121.0581345534457,
+              "near_mm": 291.51337640981626,
+              "designated_mm": 291.51337640981626,
+              "before_projection_mm": 121.0581345534457
+            },
+            {
+              "step": 437,
+              "sheet_mm": 92.95288004535287,
+              "near_mm": 274.63281434242316,
+              "designated_mm": 274.63281434242316,
+              "before_projection_mm": 92.95288004535287
+            },
+            {
+              "step": 455,
+              "sheet_mm": 120.1717043074024,
+              "near_mm": 285.1374802323731,
+              "designated_mm": 285.1374802323731,
+              "before_projection_mm": 120.1717043074024
+            },
+            {
+              "step": 568,
+              "sheet_mm": 117.98372011866542,
+              "near_mm": 283.20131150864233,
+              "designated_mm": 283.20131150864233,
+              "before_projection_mm": 117.98372011866542
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 10
+      },
+      {
+        "edges": [
+          [],
+          [
+            186,
+            291,
+            374,
+            445,
+            547
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 186,
+              "sheet_mm": 38.940533208471514,
+              "near_mm": 281.84900109852407,
+              "designated_mm": 281.84900109852407,
+              "before_projection_mm": 38.940533208471514
+            },
+            {
+              "step": 291,
+              "sheet_mm": 86.03341459930544,
+              "near_mm": 296.86717808115503,
+              "designated_mm": 296.86717808115503,
+              "before_projection_mm": 86.03341459930544
+            },
+            {
+              "step": 374,
+              "sheet_mm": 52.31769136865474,
+              "near_mm": 288.098757880903,
+              "designated_mm": 288.098757880903,
+              "before_projection_mm": 52.31769136865474
+            },
+            {
+              "step": 445,
+              "sheet_mm": 61.04503282009958,
+              "near_mm": 299.8218783639002,
+              "designated_mm": 299.8218783639002,
+              "before_projection_mm": 61.04503282009958
+            },
+            {
+              "step": 547,
+              "sheet_mm": 57.01608455599449,
+              "near_mm": 299.69219510992616,
+              "designated_mm": 299.69219510992616,
+              "before_projection_mm": 57.01608455599449
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 11
+      },
+      {
+        "edges": [
+          [],
+          [
+            181
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 181,
+              "sheet_mm": 92.98152076654536,
+              "near_mm": 291.8040496568174,
+              "designated_mm": 291.8040496568174,
+              "before_projection_mm": 92.98152076654536
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 12
+      },
+      {
+        "edges": [
+          [],
+          [
+            145,
+            174,
+            208,
+            343,
+            381,
+            434,
+            535,
+            594,
+            648
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 145,
+              "sheet_mm": 57.525499515951296,
+              "near_mm": 265.127896900335,
+              "designated_mm": 265.127896900335,
+              "before_projection_mm": 57.525499515951296
+            },
+            {
+              "step": 174,
+              "sheet_mm": 66.84252747726318,
+              "near_mm": 272.90930654387074,
+              "designated_mm": 272.90930654387074,
+              "before_projection_mm": 66.84252747726318
+            },
+            {
+              "step": 208,
+              "sheet_mm": 49.35162934107394,
+              "near_mm": 258.10513913419396,
+              "designated_mm": 258.10513913419396,
+              "before_projection_mm": 49.35162934107394
+            },
+            {
+              "step": 343,
+              "sheet_mm": 93.42156846710472,
+              "near_mm": 299.681805824672,
+              "designated_mm": 299.681805824672,
+              "before_projection_mm": 93.42156846710472
+            },
+            {
+              "step": 381,
+              "sheet_mm": 74.83605868061129,
+              "near_mm": 293.15305904401794,
+              "designated_mm": 293.15305904401794,
+              "before_projection_mm": 74.83605868061129
+            },
+            {
+              "step": 434,
+              "sheet_mm": 122.94270229760001,
+              "near_mm": 318.86396298762656,
+              "designated_mm": 318.86396298762656,
+              "before_projection_mm": 122.94270229760001
+            },
+            {
+              "step": 535,
+              "sheet_mm": 127.1349084391996,
+              "near_mm": 311.5152850708328,
+              "designated_mm": 311.5152850708328,
+              "before_projection_mm": 127.1349084391996
+            },
+            {
+              "step": 594,
+              "sheet_mm": 108.49905064406782,
+              "near_mm": 305.44153505699677,
+              "designated_mm": 305.44153505699677,
+              "before_projection_mm": 108.49905064406782
+            },
+            {
+              "step": 648,
+              "sheet_mm": 94.55587735175085,
+              "near_mm": 280.58660892938883,
+              "designated_mm": 280.58660892938883,
+              "before_projection_mm": 94.55587735175085
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 13
+      },
+      {
+        "edges": [
+          [],
+          [
+            170,
+            311,
+            398
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 170,
+              "sheet_mm": 9.589269757271857,
+              "near_mm": 242.82909954191857,
+              "designated_mm": 245.4885002553427,
+              "before_projection_mm": 9.589269757271857
+            },
+            {
+              "step": 311,
+              "sheet_mm": 101.83792585516323,
+              "near_mm": 308.9346586343406,
+              "designated_mm": 308.9346586343406,
+              "before_projection_mm": 101.83792585516323
+            },
+            {
+              "step": 398,
+              "sheet_mm": 50.32860487699532,
+              "near_mm": 281.27209679138224,
+              "designated_mm": 281.6449905727828,
+              "before_projection_mm": 50.32860487699532
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          true
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 14
+      },
+      {
+        "edges": [
+          [],
+          [
+            224
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 224,
+              "sheet_mm": 40.11810943484401,
+              "near_mm": 305.79189416181305,
+              "designated_mm": 306.8799668486092,
+              "before_projection_mm": 40.11810943484401
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 15
+      },
+      {
+        "edges": [
+          [],
+          [
+            73,
+            194,
+            263,
+            348,
+            454,
+            501
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 73,
+              "sheet_mm": 68.71094547076544,
+              "near_mm": 310.74913296558685,
+              "designated_mm": 310.74913296558685,
+              "before_projection_mm": 68.71094547076544
+            },
+            {
+              "step": 194,
+              "sheet_mm": 36.28896921873285,
+              "near_mm": 300.36423236877187,
+              "designated_mm": 302.08491083829796,
+              "before_projection_mm": 36.28896921873285
+            },
+            {
+              "step": 263,
+              "sheet_mm": 52.8500899672522,
+              "near_mm": 309.41835421158174,
+              "designated_mm": 310.36929441676347,
+              "before_projection_mm": 52.8500899672522
+            },
+            {
+              "step": 348,
+              "sheet_mm": 64.51766192913176,
+              "near_mm": 317.46459616005893,
+              "designated_mm": 317.5887191333557,
+              "before_projection_mm": 64.51766192913176
+            },
+            {
+              "step": 454,
+              "sheet_mm": 95.0483586626168,
+              "near_mm": 320.72999227652735,
+              "designated_mm": 320.72999227652735,
+              "before_projection_mm": 95.0483586626168
+            },
+            {
+              "step": 501,
+              "sheet_mm": 91.53206556602508,
+              "near_mm": 315.64729283591737,
+              "designated_mm": 315.64729283591737,
+              "before_projection_mm": 91.53206556602508
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 0
+      },
+      {
+        "edges": [
+          [],
+          [
+            75,
+            98,
+            144,
+            235,
+            366,
+            471,
+            570,
+            650
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 75,
+              "sheet_mm": 92.21863703514019,
+              "near_mm": 244.0165882584797,
+              "designated_mm": 244.0165882584797,
+              "before_projection_mm": 92.21863703514019
+            },
+            {
+              "step": 98,
+              "sheet_mm": 76.5773903638253,
+              "near_mm": 242.18701845375634,
+              "designated_mm": 242.18701845375634,
+              "before_projection_mm": 76.5773903638253
+            },
+            {
+              "step": 144,
+              "sheet_mm": 41.309197149008405,
+              "near_mm": 231.86638712895686,
+              "designated_mm": 231.86638712895686,
+              "before_projection_mm": 41.309197149008405
+            },
+            {
+              "step": 235,
+              "sheet_mm": 73.19911981839736,
+              "near_mm": 235.50768670079586,
+              "designated_mm": 235.50768670079586,
+              "before_projection_mm": 73.19911981839736
+            },
+            {
+              "step": 366,
+              "sheet_mm": 110.27795498678398,
+              "near_mm": 266.30999447196234,
+              "designated_mm": 266.30999447196234,
+              "before_projection_mm": 110.27795498678398
+            },
+            {
+              "step": 471,
+              "sheet_mm": 140.60616975223456,
+              "near_mm": 278.57686958127266,
+              "designated_mm": 278.57686958127266,
+              "before_projection_mm": 140.60616975223456
+            },
+            {
+              "step": 570,
+              "sheet_mm": 112.56303095320304,
+              "near_mm": 265.5390363774067,
+              "designated_mm": 265.5390363774067,
+              "before_projection_mm": 112.56303095320304
+            },
+            {
+              "step": 650,
+              "sheet_mm": 62.207570995444996,
+              "near_mm": 250.8199363248199,
+              "designated_mm": 250.8199363248199,
+              "before_projection_mm": 62.207570995444996
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 1
+      },
+      {
+        "edges": [
+          [],
+          [
+            124,
+            175,
+            228,
+            487,
+            550,
+            617
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 124,
+              "sheet_mm": 23.983135819441344,
+              "near_mm": 220.70925465586,
+              "designated_mm": 223.53487673117357,
+              "before_projection_mm": 23.983135819441344
+            },
+            {
+              "step": 175,
+              "sheet_mm": 26.548415422444915,
+              "near_mm": 221.76852799128767,
+              "designated_mm": 226.9362236255419,
+              "before_projection_mm": 26.548415422444915
+            },
+            {
+              "step": 228,
+              "sheet_mm": 41.83293879032505,
+              "near_mm": 231.8044712011456,
+              "designated_mm": 234.12400907234897,
+              "before_projection_mm": 41.83293879032505
+            },
+            {
+              "step": 487,
+              "sheet_mm": 41.88290238380856,
+              "near_mm": 238.89339289659054,
+              "designated_mm": 238.9130259714881,
+              "before_projection_mm": 41.88290238380856
+            },
+            {
+              "step": 550,
+              "sheet_mm": 35.58867424726959,
+              "near_mm": 230.3946291365345,
+              "designated_mm": 230.71869501301558,
+              "before_projection_mm": 35.58867424726959
+            },
+            {
+              "step": 617,
+              "sheet_mm": 40.94534367323341,
+              "near_mm": 231.24003219423443,
+              "designated_mm": 231.35036498977811,
+              "before_projection_mm": 40.94534367323341
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 2
+      },
+      {
+        "edges": [
+          [],
+          [
+            222,
+            283,
+            331,
+            408,
+            563,
+            647
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 222,
+              "sheet_mm": 35.77789802142722,
+              "near_mm": 264.44781295575194,
+              "designated_mm": 264.44781295575194,
+              "before_projection_mm": 35.77789802142722
+            },
+            {
+              "step": 283,
+              "sheet_mm": 66.78091869848484,
+              "near_mm": 270.9610722064059,
+              "designated_mm": 270.9610722064059,
+              "before_projection_mm": 66.78091869848484
+            },
+            {
+              "step": 331,
+              "sheet_mm": 103.77000575519105,
+              "near_mm": 286.4800158179982,
+              "designated_mm": 286.4800158179982,
+              "before_projection_mm": 103.77000575519105
+            },
+            {
+              "step": 408,
+              "sheet_mm": 140.1425306146773,
+              "near_mm": 296.07588939249143,
+              "designated_mm": 296.07588939249143,
+              "before_projection_mm": 140.1425306146773
+            },
+            {
+              "step": 563,
+              "sheet_mm": 35.787105722897,
+              "near_mm": 241.27283679772037,
+              "designated_mm": 241.27283679772037,
+              "before_projection_mm": 35.787105722897
+            },
+            {
+              "step": 647,
+              "sheet_mm": 98.24933473778906,
+              "near_mm": 284.78573373724976,
+              "designated_mm": 284.78573373724976,
+              "before_projection_mm": 98.24933473778906
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 3
+      },
+      {
+        "edges": [
+          [],
+          [
+            209,
+            331,
+            399,
+            525,
+            620
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 209,
+              "sheet_mm": 43.82493346929932,
+              "near_mm": 241.20984474934738,
+              "designated_mm": 242.27384465576867,
+              "before_projection_mm": 43.82493346929932
+            },
+            {
+              "step": 331,
+              "sheet_mm": 63.0907490849522,
+              "near_mm": 263.42250035690563,
+              "designated_mm": 265.26877366681583,
+              "before_projection_mm": 63.0907490849522
+            },
+            {
+              "step": 399,
+              "sheet_mm": 74.21384751796967,
+              "near_mm": 274.9119939191161,
+              "designated_mm": 275.7903245891202,
+              "before_projection_mm": 74.21384751796967
+            },
+            {
+              "step": 525,
+              "sheet_mm": 77.51208543777706,
+              "near_mm": 276.6751521623481,
+              "designated_mm": 277.06583275653514,
+              "before_projection_mm": 77.51208543777706
+            },
+            {
+              "step": 620,
+              "sheet_mm": 120.93395697729014,
+              "near_mm": 287.8523889505453,
+              "designated_mm": 287.8523889505453,
+              "before_projection_mm": 120.93395697729014
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 4
+      },
+      {
+        "edges": [
+          [],
+          [
+            197,
+            418,
+            483,
+            573
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 197,
+              "sheet_mm": 39.64372724294967,
+              "near_mm": 231.51116229683714,
+              "designated_mm": 232.97194703458916,
+              "before_projection_mm": 39.64372724294967
+            },
+            {
+              "step": 418,
+              "sheet_mm": 73.06936574177367,
+              "near_mm": 248.65502376417894,
+              "designated_mm": 248.65502376417894,
+              "before_projection_mm": 73.06936574177367
+            },
+            {
+              "step": 483,
+              "sheet_mm": 133.17288767791553,
+              "near_mm": 286.05800162624035,
+              "designated_mm": 286.05800162624035,
+              "before_projection_mm": 133.17288767791553
+            },
+            {
+              "step": 573,
+              "sheet_mm": 121.67337984972833,
+              "near_mm": 276.0624398380746,
+              "designated_mm": 276.0624398380746,
+              "before_projection_mm": 121.67337984972833
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 5
+      },
+      {
+        "edges": [
+          [],
+          [
+            173,
+            355,
+            417,
+            514
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 173,
+              "sheet_mm": 49.290862344125976,
+              "near_mm": 288.9695856841066,
+              "designated_mm": 288.9695856841066,
+              "before_projection_mm": 49.290862344125976
+            },
+            {
+              "step": 355,
+              "sheet_mm": 100.09618601266048,
+              "near_mm": 293.21262663710917,
+              "designated_mm": 293.21262663710917,
+              "before_projection_mm": 100.09618601266048
+            },
+            {
+              "step": 417,
+              "sheet_mm": 101.98071582241337,
+              "near_mm": 303.178255137704,
+              "designated_mm": 303.178255137704,
+              "before_projection_mm": 101.98071582241337
+            },
+            {
+              "step": 514,
+              "sheet_mm": 156.3719389087679,
+              "near_mm": 316.9321523302234,
+              "designated_mm": 316.9321523302234,
+              "before_projection_mm": 156.3719389087679
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 6
+      },
+      {
+        "edges": [
+          [],
+          [
+            134,
+            296,
+            400,
+            438,
+            599
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 134,
+              "sheet_mm": 15.478312969217896,
+              "near_mm": 216.32789448600803,
+              "designated_mm": 216.3962291255342,
+              "before_projection_mm": 15.478312969217896
+            },
+            {
+              "step": 296,
+              "sheet_mm": 80.25164254073086,
+              "near_mm": 255.10127539182625,
+              "designated_mm": 255.10127539182625,
+              "before_projection_mm": 80.25164254073086
+            },
+            {
+              "step": 400,
+              "sheet_mm": 67.04886520531771,
+              "near_mm": 265.8809005698422,
+              "designated_mm": 265.8809005698422,
+              "before_projection_mm": 67.04886520531771
+            },
+            {
+              "step": 438,
+              "sheet_mm": 67.1557807754641,
+              "near_mm": 264.6273417505607,
+              "designated_mm": 264.6273417505607,
+              "before_projection_mm": 67.1557807754641
+            },
+            {
+              "step": 599,
+              "sheet_mm": 34.94364047467947,
+              "near_mm": 254.73944515288883,
+              "designated_mm": 254.73944515288883,
+              "before_projection_mm": 34.94364047467947
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          true
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 7
+      },
+      {
+        "edges": [
+          [],
+          [
+            325,
+            525,
+            572,
+            643
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 325,
+              "sheet_mm": 61.916299164297826,
+              "near_mm": 242.10007814594775,
+              "designated_mm": 242.2819147250841,
+              "before_projection_mm": 61.916299164297826
+            },
+            {
+              "step": 525,
+              "sheet_mm": 95.32121536386644,
+              "near_mm": 271.9546684846216,
+              "designated_mm": 271.9546684846216,
+              "before_projection_mm": 95.32121536386644
+            },
+            {
+              "step": 572,
+              "sheet_mm": 92.22927338100664,
+              "near_mm": 270.6688355039899,
+              "designated_mm": 270.6688355039899,
+              "before_projection_mm": 92.22927338100664
+            },
+            {
+              "step": 643,
+              "sheet_mm": 49.12717480484752,
+              "near_mm": 226.0611995077936,
+              "designated_mm": 226.0611995077936,
+              "before_projection_mm": 49.12717480484752
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 8
+      },
+      {
+        "edges": [
+          [],
+          [
+            196,
+            396,
+            515
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 196,
+              "sheet_mm": 15.375740826129919,
+              "near_mm": 252.18897440199507,
+              "designated_mm": 252.34959913715582,
+              "before_projection_mm": 15.375740826129919
+            },
+            {
+              "step": 396,
+              "sheet_mm": 37.08607903625558,
+              "near_mm": 268.41959502441796,
+              "designated_mm": 268.41959502441796,
+              "before_projection_mm": 37.08607903625558
+            },
+            {
+              "step": 515,
+              "sheet_mm": 59.77519504999138,
+              "near_mm": 261.1829545625138,
+              "designated_mm": 261.1829545625138,
+              "before_projection_mm": 59.77519504999138
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          true
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 9
+      },
+      {
+        "edges": [
+          [],
+          [
+            249,
+            270,
+            420
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 249,
+              "sheet_mm": 33.76195579769208,
+              "near_mm": 305.2763648777707,
+              "designated_mm": 310.4755358862477,
+              "before_projection_mm": 33.76195579769208
+            },
+            {
+              "step": 270,
+              "sheet_mm": 47.19133302570867,
+              "near_mm": 310.1926537356881,
+              "designated_mm": 313.7400053089257,
+              "before_projection_mm": 47.19133302570867
+            },
+            {
+              "step": 420,
+              "sheet_mm": 76.54116302729709,
+              "near_mm": 336.25410931338666,
+              "designated_mm": 336.8639391808178,
+              "before_projection_mm": 76.54116302729709
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 10
+      },
+      {
+        "edges": [
+          [],
+          [
+            573
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 573,
+              "sheet_mm": 93.1929311122943,
+              "near_mm": 198.48894719193103,
+              "designated_mm": 198.48894719193103,
+              "before_projection_mm": 93.1929311122943
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 11
+      },
+      {
+        "edges": [
+          [],
+          [
+            268,
+            329,
+            422,
+            575,
+            623
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 268,
+              "sheet_mm": 51.68450284511267,
+              "near_mm": 256.1074934177005,
+              "designated_mm": 256.1074934177005,
+              "before_projection_mm": 51.68450284511267
+            },
+            {
+              "step": 329,
+              "sheet_mm": 86.09673539017312,
+              "near_mm": 268.61917877762886,
+              "designated_mm": 268.61917877762886,
+              "before_projection_mm": 86.09673539017312
+            },
+            {
+              "step": 422,
+              "sheet_mm": 92.87093034642233,
+              "near_mm": 264.6781358434884,
+              "designated_mm": 264.6781358434884,
+              "before_projection_mm": 92.87093034642233
+            },
+            {
+              "step": 575,
+              "sheet_mm": 152.94167507483107,
+              "near_mm": 266.5985640078283,
+              "designated_mm": 266.5985640078283,
+              "before_projection_mm": 152.94167507483107
+            },
+            {
+              "step": 623,
+              "sheet_mm": 165.18181783658602,
+              "near_mm": 282.4209895191895,
+              "designated_mm": 282.4209895191895,
+              "before_projection_mm": 165.18181783658602
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 12
+      },
+      {
+        "edges": [
+          [],
+          [
+            181,
+            251,
+            439,
+            513
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 181,
+              "sheet_mm": 17.756491899539643,
+              "near_mm": 225.15061301915802,
+              "designated_mm": 226.02000373343324,
+              "before_projection_mm": 17.756491899539643
+            },
+            {
+              "step": 251,
+              "sheet_mm": 40.48230499031521,
+              "near_mm": 246.12880873710628,
+              "designated_mm": 246.33026475164888,
+              "before_projection_mm": 40.48230499031521
+            },
+            {
+              "step": 439,
+              "sheet_mm": 55.57182779515025,
+              "near_mm": 228.4535953039773,
+              "designated_mm": 228.4535953039773,
+              "before_projection_mm": 55.57182779515025
+            },
+            {
+              "step": 513,
+              "sheet_mm": 36.82026267054093,
+              "near_mm": 210.9202410168324,
+              "designated_mm": 211.05123476953548,
+              "before_projection_mm": 36.82026267054093
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          true
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 13
+      },
+      {
+        "edges": [
+          [],
+          [
+            151,
+            380,
+            407
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 151,
+              "sheet_mm": 19.87668126822005,
+              "near_mm": 226.2752370844129,
+              "designated_mm": 233.28126078948745,
+              "before_projection_mm": 19.87668126822005
+            },
+            {
+              "step": 380,
+              "sheet_mm": 50.25066435337308,
+              "near_mm": 240.93030142645574,
+              "designated_mm": 241.09711563278404,
+              "before_projection_mm": 50.25066435337308
+            },
+            {
+              "step": 407,
+              "sheet_mm": 48.10233414173388,
+              "near_mm": 244.2437914922533,
+              "designated_mm": 244.24995813633123,
+              "before_projection_mm": 48.10233414173388
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          true
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 14
+      },
+      {
+        "edges": [
+          [],
+          [
+            173,
+            437,
+            559
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 173,
+              "sheet_mm": 35.49061715603672,
+              "near_mm": 257.7985060091081,
+              "designated_mm": 257.9430082346021,
+              "before_projection_mm": 35.49061715603672
+            },
+            {
+              "step": 437,
+              "sheet_mm": 42.30785369873682,
+              "near_mm": 245.26733236627942,
+              "designated_mm": 245.57900551391577,
+              "before_projection_mm": 42.30785369873682
+            },
+            {
+              "step": 559,
+              "sheet_mm": 53.461685776715655,
+              "near_mm": 248.55492089583592,
+              "designated_mm": 248.66325453758571,
+              "before_projection_mm": 53.461685776715655
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 15
+      }
+    ],
+    "summary": {
+      "n": 32,
+      "ever_9mm": {
+        "left": 0,
+        "right": 17,
+        "any": 17,
+        "both": 0
+      },
+      "closing_9mm": {
+        "left": 0,
+        "right": 2,
+        "any": 2,
+        "both": 0
+      },
+      "eligible_9mm": {
+        "left": 0,
+        "right": 2,
+        "any": 2,
+        "both": 0
+      },
+      "eligible_20mm": {
+        "left": 0,
+        "right": 8,
+        "any": 8,
+        "both": 0
+      },
+      "eligible_40mm": {
+        "left": 0,
+        "right": 18,
+        "any": 18,
+        "both": 0
+      },
+      "nominal_9mm": {
+        "left": 0,
+        "right": 2,
+        "any": 2,
+        "both": 0
+      },
+      "near_9mm": {
+        "left": 0,
+        "right": 0,
+        "any": 0,
+        "both": 0
+      },
+      "designated_9mm": {
+        "left": 0,
+        "right": 0,
+        "any": 0,
+        "both": 0
+      },
+      "closure_count": 141,
+      "sheet_mm": {
+        "min": 1.0175810441199361e-05,
+        "median": 61.916299164297826,
+        "max": 165.18181783658602
+      },
+      "near_mm": {
+        "min": 198.48894719193103,
+        "median": 265.8809005698422,
+        "max": 336.25410931338666
+      },
+      "designated_mm": {
+        "min": 198.48894719193103,
+        "median": 265.8809005698422,
+        "max": 336.8639391808178
+      }
+    },
+    "proof": {
+      "C/large.pi05.base.live.live.0": "db704f698203d0683ded4355cfad42ae0d97db2429b3ca92f13d86307bf9a26d",
+      "D/large.pi05.base.live.live.0": "325b9cdea57552ea637e8944dfe47742e0f6f9f789d50e5643ac89f4da5d10d1"
+    }
+  },
+  "vary": {
+    "rows": [
+      {
+        "edges": [
+          [],
+          [
+            153,
+            297,
+            429,
+            463,
+            552,
+            643
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 153,
+              "sheet_mm": 20.9330413020735,
+              "near_mm": 20.9330413020735,
+              "designated_mm": 46.92534716047738,
+              "before_projection_mm": 20.9330413020735
+            },
+            {
+              "step": 297,
+              "sheet_mm": 56.28964304925012,
+              "near_mm": 63.33564328413113,
+              "designated_mm": 63.36786303715851,
+              "before_projection_mm": 56.28964304925012
+            },
+            {
+              "step": 429,
+              "sheet_mm": 52.56179114283633,
+              "near_mm": 62.3094146091876,
+              "designated_mm": 62.3094146091876,
+              "before_projection_mm": 52.56179114283633
+            },
+            {
+              "step": 463,
+              "sheet_mm": 56.72581263502896,
+              "near_mm": 68.14830621210152,
+              "designated_mm": 68.14830621210152,
+              "before_projection_mm": 56.72581263502896
+            },
+            {
+              "step": 552,
+              "sheet_mm": 46.95957154036743,
+              "near_mm": 58.615884421538695,
+              "designated_mm": 58.935596173586774,
+              "before_projection_mm": 46.95957154036743
+            },
+            {
+              "step": 643,
+              "sheet_mm": 37.38192746516512,
+              "near_mm": 46.61364827492074,
+              "designated_mm": 46.61364827492074,
+              "before_projection_mm": 37.38192746516512
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 0
+      },
+      {
+        "edges": [
+          [],
+          [
+            189,
+            307,
+            379,
+            458,
+            506,
+            535
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 189,
+              "sheet_mm": 17.715823211427146,
+              "near_mm": 17.715823211427146,
+              "designated_mm": 89.34194368475617,
+              "before_projection_mm": 25.344709845320263
+            },
+            {
+              "step": 307,
+              "sheet_mm": 16.450440060153017,
+              "near_mm": 16.450440060153017,
+              "designated_mm": 88.5732347474934,
+              "before_projection_mm": 16.84638142917729
+            },
+            {
+              "step": 379,
+              "sheet_mm": 21.492931847880545,
+              "near_mm": 21.492931847880545,
+              "designated_mm": 95.82896114970306,
+              "before_projection_mm": 21.492931847880545
+            },
+            {
+              "step": 458,
+              "sheet_mm": 6.7518069711614865,
+              "near_mm": 6.7518069711614865,
+              "designated_mm": 86.44704855103875,
+              "before_projection_mm": 6.7518069711614865
+            },
+            {
+              "step": 506,
+              "sheet_mm": 11.838763952279326,
+              "near_mm": 12.378382136876802,
+              "designated_mm": 67.38204697795368,
+              "before_projection_mm": 11.838763952279326
+            },
+            {
+              "step": 535,
+              "sheet_mm": 6.495169429755421,
+              "near_mm": 6.495169429755421,
+              "designated_mm": 56.81912046637884,
+              "before_projection_mm": 6.495169429755421
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          true
+        ],
+        "eligible_9mm": [
+          false,
+          true
+        ],
+        "eligible_20mm": [
+          false,
+          true
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          true
+        ],
+        "near_9mm": [
+          false,
+          true
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 1
+      },
+      {
+        "edges": [
+          [],
+          [
+            160,
+            347,
+            443
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 160,
+              "sheet_mm": 56.24823756480727,
+              "near_mm": 56.24823756480727,
+              "designated_mm": 56.24823756480727,
+              "before_projection_mm": 56.24823756480727
+            },
+            {
+              "step": 347,
+              "sheet_mm": 95.66987412451336,
+              "near_mm": 102.30068871453032,
+              "designated_mm": 102.30068871453032,
+              "before_projection_mm": 95.66987412451336
+            },
+            {
+              "step": 443,
+              "sheet_mm": 112.55532371606976,
+              "near_mm": 123.37478834326507,
+              "designated_mm": 123.37478834326507,
+              "before_projection_mm": 112.55532371606976
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 2
+      },
+      {
+        "edges": [
+          [],
+          [
+            221,
+            273,
+            386
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 221,
+              "sheet_mm": 20.174615917252837,
+              "near_mm": 20.174615917252837,
+              "designated_mm": 60.35018415469246,
+              "before_projection_mm": 20.174615917252837
+            },
+            {
+              "step": 273,
+              "sheet_mm": 18.52623907472939,
+              "near_mm": 18.52623907472939,
+              "designated_mm": 69.84492035442882,
+              "before_projection_mm": 18.52623907472939
+            },
+            {
+              "step": 386,
+              "sheet_mm": 31.20271910824211,
+              "near_mm": 31.20271910824211,
+              "designated_mm": 61.81968191685864,
+              "before_projection_mm": 31.20271910824211
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          true
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 3
+      },
+      {
+        "edges": [
+          [],
+          [
+            179,
+            342,
+            512,
+            596
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 179,
+              "sheet_mm": 21.879166364670034,
+              "near_mm": 35.12662389864113,
+              "designated_mm": 52.159573661891265,
+              "before_projection_mm": 21.879166364670034
+            },
+            {
+              "step": 342,
+              "sheet_mm": 66.86972826719294,
+              "near_mm": 77.701320881821,
+              "designated_mm": 78.52446805328204,
+              "before_projection_mm": 66.86972826719294
+            },
+            {
+              "step": 512,
+              "sheet_mm": 41.46838933229461,
+              "near_mm": 51.32290735038675,
+              "designated_mm": 52.840012334028536,
+              "before_projection_mm": 41.46838933229461
+            },
+            {
+              "step": 596,
+              "sheet_mm": 48.470035195350775,
+              "near_mm": 52.908733919534484,
+              "designated_mm": 54.89337534743493,
+              "before_projection_mm": 48.470035195350775
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 4
+      },
+      {
+        "edges": [
+          [],
+          [
+            172,
+            221,
+            475,
+            525
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 172,
+              "sheet_mm": 60.04522235982362,
+              "near_mm": 60.04522235982362,
+              "designated_mm": 101.83462111902328,
+              "before_projection_mm": 60.04522235982362
+            },
+            {
+              "step": 221,
+              "sheet_mm": 58.74942137973024,
+              "near_mm": 58.74942137973024,
+              "designated_mm": 74.1649507842815,
+              "before_projection_mm": 58.74942137973024
+            },
+            {
+              "step": 475,
+              "sheet_mm": 76.25940192070043,
+              "near_mm": 76.25940192070043,
+              "designated_mm": 85.6896258058837,
+              "before_projection_mm": 76.25940192070043
+            },
+            {
+              "step": 525,
+              "sheet_mm": 81.41604142337458,
+              "near_mm": 81.41604142337458,
+              "designated_mm": 85.87668842396134,
+              "before_projection_mm": 81.41604142337458
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 5
+      },
+      {
+        "edges": [
+          [],
+          [
+            211,
+            267,
+            290,
+            391,
+            520,
+            623
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 211,
+              "sheet_mm": 29.518262383767222,
+              "near_mm": 29.518262383767222,
+              "designated_mm": 85.36329890887056,
+              "before_projection_mm": 29.518262383767222
+            },
+            {
+              "step": 267,
+              "sheet_mm": 53.796032831231564,
+              "near_mm": 53.796032831231564,
+              "designated_mm": 91.36193069872317,
+              "before_projection_mm": 53.796032831231564
+            },
+            {
+              "step": 290,
+              "sheet_mm": 76.45205758147402,
+              "near_mm": 76.45205758147402,
+              "designated_mm": 94.42155904824374,
+              "before_projection_mm": 76.45205758147402
+            },
+            {
+              "step": 391,
+              "sheet_mm": 50.53312249598702,
+              "near_mm": 50.53312249598702,
+              "designated_mm": 51.483382102485564,
+              "before_projection_mm": 50.53312249598702
+            },
+            {
+              "step": 520,
+              "sheet_mm": 88.3672110041253,
+              "near_mm": 88.3672110041253,
+              "designated_mm": 92.44532785548601,
+              "before_projection_mm": 88.3672110041253
+            },
+            {
+              "step": 623,
+              "sheet_mm": 97.56000930851367,
+              "near_mm": 97.56000930851367,
+              "designated_mm": 98.00547851309696,
+              "before_projection_mm": 97.56000930851367
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 6
+      },
+      {
+        "edges": [
+          [],
+          [
+            149,
+            201
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 149,
+              "sheet_mm": 53.776711568490384,
+              "near_mm": 53.776711568490384,
+              "designated_mm": 77.6370160106441,
+              "before_projection_mm": 53.776711568490384
+            },
+            {
+              "step": 201,
+              "sheet_mm": 87.63855845084501,
+              "near_mm": 87.63855845084501,
+              "designated_mm": 92.86591133571044,
+              "before_projection_mm": 87.63855845084501
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 7
+      },
+      {
+        "edges": [
+          [],
+          [
+            368
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 368,
+              "sheet_mm": 92.84087493669097,
+              "near_mm": 92.85433612590485,
+              "designated_mm": 92.85433612590485,
+              "before_projection_mm": 92.84087493669097
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 8
+      },
+      {
+        "edges": [
+          [],
+          [
+            158,
+            187,
+            376
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 158,
+              "sheet_mm": 26.485903469728058,
+              "near_mm": 26.485903469728058,
+              "designated_mm": 86.20049166691952,
+              "before_projection_mm": 26.485903469728058
+            },
+            {
+              "step": 187,
+              "sheet_mm": 31.357314483047954,
+              "near_mm": 31.357314483047954,
+              "designated_mm": 92.44350013119042,
+              "before_projection_mm": 31.357314483047954
+            },
+            {
+              "step": 376,
+              "sheet_mm": 40.11024426163723,
+              "near_mm": 40.11024426163723,
+              "designated_mm": 61.39119666593122,
+              "before_projection_mm": 40.11024426163723
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 9
+      },
+      {
+        "edges": [
+          [],
+          [
+            275,
+            324,
+            598
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 275,
+              "sheet_mm": 15.967382771183287,
+              "near_mm": 15.967382771183287,
+              "designated_mm": 78.57246320694011,
+              "before_projection_mm": 15.967382771183287
+            },
+            {
+              "step": 324,
+              "sheet_mm": 20.10015153058706,
+              "near_mm": 20.10015153058706,
+              "designated_mm": 67.50806344755418,
+              "before_projection_mm": 20.10015153058706
+            },
+            {
+              "step": 598,
+              "sheet_mm": 100.35370290279559,
+              "near_mm": 103.44069714273519,
+              "designated_mm": 106.36219839499583,
+              "before_projection_mm": 100.35370290279559
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          true
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 10
+      },
+      {
+        "edges": [
+          [],
+          [
+            242,
+            289
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 242,
+              "sheet_mm": 5.845420062558194,
+              "near_mm": 19.71714724334722,
+              "designated_mm": 44.706850587855776,
+              "before_projection_mm": 5.845420062558194
+            },
+            {
+              "step": 289,
+              "sheet_mm": 2.6578903198617687,
+              "near_mm": 14.229757356041905,
+              "designated_mm": 35.16586431984766,
+              "before_projection_mm": 2.6578903198617687
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          true
+        ],
+        "eligible_9mm": [
+          false,
+          true
+        ],
+        "eligible_20mm": [
+          false,
+          true
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          true
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 11
+      },
+      {
+        "edges": [
+          [],
+          []
+        ],
+        "events": [
+          [],
+          []
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 12
+      },
+      {
+        "edges": [
+          [],
+          [
+            174,
+            242,
+            448
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 174,
+              "sheet_mm": 30.09181962171134,
+              "near_mm": 30.09181962171134,
+              "designated_mm": 30.09181962171134,
+              "before_projection_mm": 30.09181962171134
+            },
+            {
+              "step": 242,
+              "sheet_mm": 72.46343975860437,
+              "near_mm": 74.59806646487756,
+              "designated_mm": 74.59806646487756,
+              "before_projection_mm": 72.46343975860437
+            },
+            {
+              "step": 448,
+              "sheet_mm": 95.05516266614549,
+              "near_mm": 95.18634651848504,
+              "designated_mm": 95.18634651848504,
+              "before_projection_mm": 95.05516266614549
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 13
+      },
+      {
+        "edges": [
+          [],
+          [
+            160,
+            386,
+            532,
+            617
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 160,
+              "sheet_mm": 18.1524353311216,
+              "near_mm": 18.1524353311216,
+              "designated_mm": 47.674456591642745,
+              "before_projection_mm": 18.1524353311216
+            },
+            {
+              "step": 386,
+              "sheet_mm": 61.30428612232326,
+              "near_mm": 63.126510943529155,
+              "designated_mm": 63.908574722965085,
+              "before_projection_mm": 61.30428612232326
+            },
+            {
+              "step": 532,
+              "sheet_mm": 44.342316687108685,
+              "near_mm": 44.58786773588789,
+              "designated_mm": 46.48753673687136,
+              "before_projection_mm": 44.342316687108685
+            },
+            {
+              "step": 617,
+              "sheet_mm": 46.32794111967246,
+              "near_mm": 48.2569280289672,
+              "designated_mm": 48.73389601675688,
+              "before_projection_mm": 46.32794111967246
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          true
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 14
+      },
+      {
+        "edges": [
+          [],
+          [
+            263
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 263,
+              "sheet_mm": 25.305047631267914,
+              "near_mm": 39.27307925675055,
+              "designated_mm": 71.6605564696375,
+              "before_projection_mm": 25.305047631267914
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "C",
+        "index": 15
+      },
+      {
+        "edges": [
+          [],
+          [
+            146,
+            233,
+            261,
+            383,
+            465,
+            515,
+            546,
+            611
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 146,
+              "sheet_mm": 39.444851737947616,
+              "near_mm": 50.185553273036426,
+              "designated_mm": 50.185553273036426,
+              "before_projection_mm": 39.444851737947616
+            },
+            {
+              "step": 233,
+              "sheet_mm": 52.21116757853042,
+              "near_mm": 68.10991763300585,
+              "designated_mm": 68.10991763300585,
+              "before_projection_mm": 52.21116757853042
+            },
+            {
+              "step": 261,
+              "sheet_mm": 56.533459192656984,
+              "near_mm": 71.71234914524946,
+              "designated_mm": 71.71234914524946,
+              "before_projection_mm": 56.533459192656984
+            },
+            {
+              "step": 383,
+              "sheet_mm": 80.32354172510149,
+              "near_mm": 99.55002846151709,
+              "designated_mm": 99.55002846151709,
+              "before_projection_mm": 80.32354172510149
+            },
+            {
+              "step": 465,
+              "sheet_mm": 103.57416375574365,
+              "near_mm": 120.16272308184323,
+              "designated_mm": 120.16272308184323,
+              "before_projection_mm": 103.57416375574365
+            },
+            {
+              "step": 515,
+              "sheet_mm": 77.53345436581917,
+              "near_mm": 88.26375806322176,
+              "designated_mm": 88.26375806322176,
+              "before_projection_mm": 77.53345436581917
+            },
+            {
+              "step": 546,
+              "sheet_mm": 75.64689683193684,
+              "near_mm": 91.10884986206324,
+              "designated_mm": 91.10884986206324,
+              "before_projection_mm": 75.64689683193684
+            },
+            {
+              "step": 611,
+              "sheet_mm": 92.51292399728517,
+              "near_mm": 103.86035026537886,
+              "designated_mm": 103.86035026537886,
+              "before_projection_mm": 92.51292399728517
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 0
+      },
+      {
+        "edges": [
+          [],
+          [
+            99,
+            155,
+            208,
+            465
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 99,
+              "sheet_mm": 117.81892234305352,
+              "near_mm": 117.81892234305352,
+              "designated_mm": 117.81892234305352,
+              "before_projection_mm": 117.81892234305352
+            },
+            {
+              "step": 155,
+              "sheet_mm": 64.83452894581642,
+              "near_mm": 64.83452894581642,
+              "designated_mm": 64.83452894581642,
+              "before_projection_mm": 64.83452894581642
+            },
+            {
+              "step": 208,
+              "sheet_mm": 90.42198291838815,
+              "near_mm": 90.42198291838815,
+              "designated_mm": 90.42198291838815,
+              "before_projection_mm": 90.42198291838815
+            },
+            {
+              "step": 465,
+              "sheet_mm": 176.534295573776,
+              "near_mm": 176.534295573776,
+              "designated_mm": 176.534295573776,
+              "before_projection_mm": 176.534295573776
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 1
+      },
+      {
+        "edges": [
+          [],
+          [
+            131,
+            175,
+            229,
+            410,
+            488,
+            526,
+            607
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 131,
+              "sheet_mm": 46.83302315395556,
+              "near_mm": 46.83302315395556,
+              "designated_mm": 49.34272200382418,
+              "before_projection_mm": 46.83302315395556
+            },
+            {
+              "step": 175,
+              "sheet_mm": 42.94469216553034,
+              "near_mm": 42.94469216553034,
+              "designated_mm": 54.666107252749946,
+              "before_projection_mm": 42.94469216553034
+            },
+            {
+              "step": 229,
+              "sheet_mm": 45.34294967144856,
+              "near_mm": 45.34294967144856,
+              "designated_mm": 48.91921350051816,
+              "before_projection_mm": 45.34294967144856
+            },
+            {
+              "step": 410,
+              "sheet_mm": 59.84643584416489,
+              "near_mm": 59.84643584416489,
+              "designated_mm": 59.84643584416489,
+              "before_projection_mm": 59.84643584416489
+            },
+            {
+              "step": 488,
+              "sheet_mm": 59.81387041849724,
+              "near_mm": 59.81387041849724,
+              "designated_mm": 59.81387041849724,
+              "before_projection_mm": 59.81387041849724
+            },
+            {
+              "step": 526,
+              "sheet_mm": 57.041775323150475,
+              "near_mm": 57.041775323150475,
+              "designated_mm": 57.041775323150475,
+              "before_projection_mm": 57.041775323150475
+            },
+            {
+              "step": 607,
+              "sheet_mm": 60.57295112695286,
+              "near_mm": 60.57295112695286,
+              "designated_mm": 60.57295112695286,
+              "before_projection_mm": 60.57295112695286
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 2
+      },
+      {
+        "edges": [
+          [],
+          [
+            208,
+            331,
+            391,
+            475,
+            564
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 208,
+              "sheet_mm": 45.10259931455111,
+              "near_mm": 45.634318537861525,
+              "designated_mm": 45.634318537861525,
+              "before_projection_mm": 45.10259931455111
+            },
+            {
+              "step": 331,
+              "sheet_mm": 103.62731454419334,
+              "near_mm": 104.9475981338828,
+              "designated_mm": 104.9475981338828,
+              "before_projection_mm": 103.62731454419334
+            },
+            {
+              "step": 391,
+              "sheet_mm": 151.93011828929528,
+              "near_mm": 152.40584934564745,
+              "designated_mm": 152.40584934564745,
+              "before_projection_mm": 151.93011828929528
+            },
+            {
+              "step": 475,
+              "sheet_mm": 141.3008127223423,
+              "near_mm": 142.05495050146152,
+              "designated_mm": 142.05495050146152,
+              "before_projection_mm": 141.3008127223423
+            },
+            {
+              "step": 564,
+              "sheet_mm": 63.25167018721245,
+              "near_mm": 63.25167018721245,
+              "designated_mm": 63.25167018721245,
+              "before_projection_mm": 63.25167018721245
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 3
+      },
+      {
+        "edges": [
+          [],
+          [
+            152,
+            471,
+            624
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 152,
+              "sheet_mm": 66.11733976099764,
+              "near_mm": 66.11733976099764,
+              "designated_mm": 66.11733976099764,
+              "before_projection_mm": 66.11733976099764
+            },
+            {
+              "step": 471,
+              "sheet_mm": 57.737227463031175,
+              "near_mm": 57.737227463031175,
+              "designated_mm": 57.737227463031175,
+              "before_projection_mm": 57.737227463031175
+            },
+            {
+              "step": 624,
+              "sheet_mm": 88.12763554309402,
+              "near_mm": 88.25228519316259,
+              "designated_mm": 88.25228519316259,
+              "before_projection_mm": 88.12763554309402
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 4
+      },
+      {
+        "edges": [
+          [],
+          [
+            229,
+            260,
+            406,
+            474,
+            574
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 229,
+              "sheet_mm": 50.87050611631874,
+              "near_mm": 50.87050611631874,
+              "designated_mm": 50.87050611631874,
+              "before_projection_mm": 50.87050611631874
+            },
+            {
+              "step": 260,
+              "sheet_mm": 50.868528344325426,
+              "near_mm": 50.868528344325426,
+              "designated_mm": 50.868528344325426,
+              "before_projection_mm": 50.868528344325426
+            },
+            {
+              "step": 406,
+              "sheet_mm": 69.64272132443533,
+              "near_mm": 69.64272132443533,
+              "designated_mm": 69.64272132443533,
+              "before_projection_mm": 69.64272132443533
+            },
+            {
+              "step": 474,
+              "sheet_mm": 94.34925120649777,
+              "near_mm": 94.34925120649777,
+              "designated_mm": 94.34925120649777,
+              "before_projection_mm": 94.34925120649777
+            },
+            {
+              "step": 574,
+              "sheet_mm": 96.6671727618249,
+              "near_mm": 96.6671727618249,
+              "designated_mm": 96.6671727618249,
+              "before_projection_mm": 96.6671727618249
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 5
+      },
+      {
+        "edges": [
+          [],
+          [
+            191,
+            260,
+            380,
+            412
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 191,
+              "sheet_mm": 87.19876895244376,
+              "near_mm": 92.05791468061227,
+              "designated_mm": 92.05791468061227,
+              "before_projection_mm": 87.19876895244376
+            },
+            {
+              "step": 260,
+              "sheet_mm": 97.98272430516658,
+              "near_mm": 100.71801201278765,
+              "designated_mm": 100.71801201278765,
+              "before_projection_mm": 97.98272430516658
+            },
+            {
+              "step": 380,
+              "sheet_mm": 101.76081695966677,
+              "near_mm": 104.47353450516178,
+              "designated_mm": 104.47353450516178,
+              "before_projection_mm": 101.76081695966677
+            },
+            {
+              "step": 412,
+              "sheet_mm": 98.75735999434438,
+              "near_mm": 100.26085239152698,
+              "designated_mm": 100.26085239152698,
+              "before_projection_mm": 98.75735999434438
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 6
+      },
+      {
+        "edges": [
+          [],
+          [
+            131,
+            184,
+            232,
+            449,
+            561,
+            634
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 131,
+              "sheet_mm": 63.54170981419446,
+              "near_mm": 63.54170981419446,
+              "designated_mm": 63.54170981419446,
+              "before_projection_mm": 63.54170981419446
+            },
+            {
+              "step": 184,
+              "sheet_mm": 59.396881354476264,
+              "near_mm": 59.396881354476264,
+              "designated_mm": 59.396881354476264,
+              "before_projection_mm": 59.396881354476264
+            },
+            {
+              "step": 232,
+              "sheet_mm": 83.07323489727641,
+              "near_mm": 83.07323489727641,
+              "designated_mm": 83.07323489727641,
+              "before_projection_mm": 83.07323489727641
+            },
+            {
+              "step": 449,
+              "sheet_mm": 112.45376587759466,
+              "near_mm": 112.6304160887557,
+              "designated_mm": 112.6304160887557,
+              "before_projection_mm": 112.45376587759466
+            },
+            {
+              "step": 561,
+              "sheet_mm": 153.93802650055366,
+              "near_mm": 153.9381978985087,
+              "designated_mm": 153.9381978985087,
+              "before_projection_mm": 153.93802650055366
+            },
+            {
+              "step": 634,
+              "sheet_mm": 179.00083337506192,
+              "near_mm": 179.00083337506192,
+              "designated_mm": 179.00083337506192,
+              "before_projection_mm": 179.00083337506192
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 7
+      },
+      {
+        "edges": [
+          [],
+          [
+            229,
+            274,
+            310,
+            438,
+            525
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 229,
+              "sheet_mm": 58.836383176143485,
+              "near_mm": 58.836383176143485,
+              "designated_mm": 58.836383176143485,
+              "before_projection_mm": 58.836383176143485
+            },
+            {
+              "step": 274,
+              "sheet_mm": 85.22337339900548,
+              "near_mm": 85.22337339900548,
+              "designated_mm": 85.22337339900548,
+              "before_projection_mm": 85.22337339900548
+            },
+            {
+              "step": 310,
+              "sheet_mm": 68.22902835661347,
+              "near_mm": 68.22902835661347,
+              "designated_mm": 68.22902835661347,
+              "before_projection_mm": 68.22902835661347
+            },
+            {
+              "step": 438,
+              "sheet_mm": 83.25996087058272,
+              "near_mm": 83.25996087058272,
+              "designated_mm": 83.25996087058272,
+              "before_projection_mm": 83.25996087058272
+            },
+            {
+              "step": 525,
+              "sheet_mm": 81.77889872578513,
+              "near_mm": 81.77889872578513,
+              "designated_mm": 81.77889872578513,
+              "before_projection_mm": 81.77889872578513
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 8
+      },
+      {
+        "edges": [
+          [],
+          []
+        ],
+        "events": [
+          [],
+          []
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 9
+      },
+      {
+        "edges": [
+          [],
+          [
+            250
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 250,
+              "sheet_mm": 15.41683077812737,
+              "near_mm": 50.95169263931636,
+              "designated_mm": 51.11795144416966,
+              "before_projection_mm": 15.41683077812737
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          true
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 10
+      },
+      {
+        "edges": [
+          [
+            501
+          ],
+          [
+            207,
+            234,
+            268
+          ]
+        ],
+        "events": [
+          [
+            {
+              "step": 501,
+              "sheet_mm": 129.7757038734914,
+              "near_mm": 132.8868557048879,
+              "designated_mm": 132.8868557048879,
+              "before_projection_mm": 129.7757038734914
+            }
+          ],
+          [
+            {
+              "step": 207,
+              "sheet_mm": 99.16657789646472,
+              "near_mm": 99.16657789646472,
+              "designated_mm": 99.16729258317635,
+              "before_projection_mm": 99.16657789646472
+            },
+            {
+              "step": 234,
+              "sheet_mm": 95.79936977742464,
+              "near_mm": 95.79936977742464,
+              "designated_mm": 95.79936977742464,
+              "before_projection_mm": 95.79936977742464
+            },
+            {
+              "step": 268,
+              "sheet_mm": 101.8935553254036,
+              "near_mm": 101.8935553254036,
+              "designated_mm": 101.8935553254036,
+              "before_projection_mm": 101.8935553254036
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 11
+      },
+      {
+        "edges": [
+          [],
+          [
+            156,
+            328,
+            357,
+            397
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 156,
+              "sheet_mm": 50.2924209634843,
+              "near_mm": 50.2924209634843,
+              "designated_mm": 50.2924209634843,
+              "before_projection_mm": 50.2924209634843
+            },
+            {
+              "step": 328,
+              "sheet_mm": 99.22823569512924,
+              "near_mm": 99.22823569512924,
+              "designated_mm": 99.22823569512924,
+              "before_projection_mm": 99.22823569512924
+            },
+            {
+              "step": 357,
+              "sheet_mm": 90.66370201751101,
+              "near_mm": 90.66370201751101,
+              "designated_mm": 90.66370201751101,
+              "before_projection_mm": 90.66370201751101
+            },
+            {
+              "step": 397,
+              "sheet_mm": 121.02610867938097,
+              "near_mm": 121.02610867938097,
+              "designated_mm": 121.02610867938097,
+              "before_projection_mm": 121.02610867938097
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          false
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 12
+      },
+      {
+        "edges": [
+          [],
+          [
+            176,
+            249,
+            434,
+            513,
+            586
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 176,
+              "sheet_mm": 33.658502816553124,
+              "near_mm": 33.658502816553124,
+              "designated_mm": 33.658502816553124,
+              "before_projection_mm": 33.658502816553124
+            },
+            {
+              "step": 249,
+              "sheet_mm": 38.451165958896546,
+              "near_mm": 38.451165958896546,
+              "designated_mm": 38.45853786756847,
+              "before_projection_mm": 38.451165958896546
+            },
+            {
+              "step": 434,
+              "sheet_mm": 86.89995562671483,
+              "near_mm": 86.89995562671483,
+              "designated_mm": 86.89995562671483,
+              "before_projection_mm": 86.89995562671483
+            },
+            {
+              "step": 513,
+              "sheet_mm": 71.43176548347212,
+              "near_mm": 71.43176548347212,
+              "designated_mm": 71.43176548347212,
+              "before_projection_mm": 71.43176548347212
+            },
+            {
+              "step": 586,
+              "sheet_mm": 62.89708138816017,
+              "near_mm": 62.89708138816017,
+              "designated_mm": 62.89708138816017,
+              "before_projection_mm": 62.89708138816017
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 13
+      },
+      {
+        "edges": [
+          [],
+          [
+            151,
+            330,
+            379,
+            430
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 151,
+              "sheet_mm": 32.061801503506224,
+              "near_mm": 32.061801503506224,
+              "designated_mm": 32.560545421703324,
+              "before_projection_mm": 32.061801503506224
+            },
+            {
+              "step": 330,
+              "sheet_mm": 82.54512000124981,
+              "near_mm": 82.54512000124981,
+              "designated_mm": 82.54512000124981,
+              "before_projection_mm": 82.54512000124981
+            },
+            {
+              "step": 379,
+              "sheet_mm": 77.09940445707642,
+              "near_mm": 77.09940445707642,
+              "designated_mm": 77.09940445707642,
+              "before_projection_mm": 77.09940445707642
+            },
+            {
+              "step": 430,
+              "sheet_mm": 65.71267983844537,
+              "near_mm": 65.71267983844537,
+              "designated_mm": 65.71267983844537,
+              "before_projection_mm": 65.71267983844537
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          false
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 14
+      },
+      {
+        "edges": [
+          [],
+          [
+            121,
+            177,
+            540,
+            596
+          ]
+        ],
+        "events": [
+          [],
+          [
+            {
+              "step": 121,
+              "sheet_mm": 29.679921590183874,
+              "near_mm": 29.679921590183874,
+              "designated_mm": 29.679921590183874,
+              "before_projection_mm": 29.679921590183874
+            },
+            {
+              "step": 177,
+              "sheet_mm": 20.865264338152677,
+              "near_mm": 20.865264338152677,
+              "designated_mm": 21.207106786276867,
+              "before_projection_mm": 20.865264338152677
+            },
+            {
+              "step": 540,
+              "sheet_mm": 40.88327722326434,
+              "near_mm": 40.88327722326434,
+              "designated_mm": 40.88327722326434,
+              "before_projection_mm": 40.88327722326434
+            },
+            {
+              "step": 596,
+              "sheet_mm": 39.35698358854879,
+              "near_mm": 39.35698358854879,
+              "designated_mm": 39.35698358854879,
+              "before_projection_mm": 39.35698358854879
+            }
+          ]
+        ],
+        "ever_9mm": [
+          false,
+          true
+        ],
+        "closing_9mm": [
+          false,
+          false
+        ],
+        "eligible_9mm": [
+          false,
+          false
+        ],
+        "eligible_20mm": [
+          false,
+          false
+        ],
+        "eligible_40mm": [
+          false,
+          true
+        ],
+        "nominal_9mm": [
+          false,
+          false
+        ],
+        "near_9mm": [
+          false,
+          false
+        ],
+        "designated_9mm": [
+          false,
+          false
+        ],
+        "group": "D",
+        "index": 15
+      }
+    ],
+    "summary": {
+      "n": 32,
+      "ever_9mm": {
+        "left": 0,
+        "right": 7,
+        "any": 7,
+        "both": 0
+      },
+      "closing_9mm": {
+        "left": 0,
+        "right": 2,
+        "any": 2,
+        "both": 0
+      },
+      "eligible_9mm": {
+        "left": 0,
+        "right": 2,
+        "any": 2,
+        "both": 0
+      },
+      "eligible_20mm": {
+        "left": 0,
+        "right": 6,
+        "any": 6,
+        "both": 0
+      },
+      "eligible_40mm": {
+        "left": 0,
+        "right": 16,
+        "any": 16,
+        "both": 0
+      },
+      "nominal_9mm": {
+        "left": 0,
+        "right": 2,
+        "any": 2,
+        "both": 0
+      },
+      "near_9mm": {
+        "left": 0,
+        "right": 1,
+        "any": 1,
+        "both": 0
+      },
+      "designated_9mm": {
+        "left": 0,
+        "right": 0,
+        "any": 0,
+        "both": 0
+      },
+      "closure_count": 120,
+      "sheet_mm": {
+        "min": 2.6578903198617687,
+        "median": 59.94582910199425,
+        "max": 179.00083337506192
+      },
+      "near_mm": {
+        "min": 6.495169429755421,
+        "median": 63.189090565370805,
+        "max": 179.00083337506192
+      },
+      "designated_mm": {
+        "min": 21.207106786276867,
+        "median": 72.93864996476549,
+        "max": 179.00083337506192
+      }
+    },
+    "proof": {
+      "C/vary.pi05.base.live.live.30": "329db4c742b7cc650524e619030f6eea72cf170b5d3fcf25c25b62615ed7ed30",
+      "D/vary.pi05.base.live.live.-30": "8b5a52e170e90541d1fd5ed695847fb9d3c080d8f8fc8d6333fafa8591ba735a"
+    }
+  }
+}
