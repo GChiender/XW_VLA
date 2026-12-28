@@ -1,0 +1,9 @@
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.2
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4090" (23 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     $HOME/.cache/warp/1.17.0
+Module pi1.fold_camera 687bae0 load on device 'cpu' took 16.28 ms  (cached)
+Module pi1.cloth_view 52c4ebd load on device 'cpu' took 0.93 ms  (cached)

@@ -1,0 +1,16 @@
+{
+  "task": "pi1",
+  "phase": "green",
+  "cwd": ".",
+  "command": [
+    "$HOME/miniconda3/envs/isaaclab/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "tests.test_wrist_timing.TimingTest.test_wrist_interventions",
+    "-v"
+  ],
+  "started_utc": "2026-12-28T01:59:46.836196+00:00",
+  "finished_utc": "2026-12-28T01:59:48.279162+00:00",
+  "returncode": 0
+}

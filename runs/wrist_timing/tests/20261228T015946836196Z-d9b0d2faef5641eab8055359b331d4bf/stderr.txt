@@ -1,0 +1,6 @@
+test_wrist_interventions (tests.test_wrist_timing.TimingTest.test_wrist_interventions) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.012s
+
+OK

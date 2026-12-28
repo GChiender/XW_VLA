@@ -1,0 +1,6 @@
+test_first_event (tests.test_wrist_timing.TimingTest.test_first_event) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

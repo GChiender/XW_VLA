@@ -1,0 +1,22 @@
+Warp 1.17.0 initialized:
+   CUDA Toolkit 12.9, Driver 13.2
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4090" (23 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     $HOME/.cache/warp/1.17.0
+Module pi1.fold_camera ad31732 load on device 'cuda:0' took 0.67 ms  (cached)
+Matched source frames. Starting paired inference.
+4/144 states, 8.6s inference
+12/144 states, 25.5s inference
+24/144 states, 50.9s inference
+36/144 states, 76.7s inference
+48/144 states, 103.8s inference
+60/144 states, 130.4s inference
+72/144 states, 157.2s inference
+84/144 states, 184.2s inference
+96/144 states, 212.7s inference
+108/144 states, 239.5s inference
+120/144 states, 266.3s inference
+132/144 states, 293.0s inference
+144/144 states, 319.4s inference

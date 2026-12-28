@@ -106,3 +106,11 @@
 沿用单卡原有合成布面与基准。按 2023-12-17 至 2026-12-17 的滚动窗口检查了公开模型、作者标定、关节和腕图顺序、视觉干预、受限逆运动学、主动试提、几何质量、网格和动作执行间隔。每次围绕上一组失败或不能区分的因素制定对照，[十二组来源与版本](evidence/FOLD_SOURCES.md)列出实际取舍及许可。直接策略使用公开的任务专用 π₀.₅。没有取得官方 π₁ 权重。
 
 [首轮实验与独立复验](FOLD_LOOP.md)中，双腕定位、受限轨迹和单手补抓支持当前平铺矩形的反馈恢复。直接策略未完成对折，换用逐次固定的张合建议仍能驱动同一视觉辅助。已保留无模型、无反馈、指令、首次抓空、外观错配和时间间隔对照。未将几何控制的成功算作 VLA 的独立能力。网格加密和降低弯曲约束会改变表面高度，未经材料标定暂不替换基准。下一步取决于训练来源外的双腕图像和物体状态能否同时标定。见[完整命令](evidence/FOLD_RUN.md)、[动作与轨迹回执](runs/fold_loop/verification.json)和[补充结果](runs/fold_loop/supplement.json)。
+
+## 2026-12-27 · 左爪首次张开与双腕闭合的时间对照
+
+洛杉矶 2023-12-27 至 2026-12-27。检索 `wrist camera joint swap`、`HandUMI calibration`、`VLA stale observation counterfactual`。检索起点是[直接控制没有抓住布且旧实验只查闭合](FOLD_LOOP.md)。[核查记录](evidence/WRIST_TIMING_SOURCES.md)列出作者实现、版本、标定公式、数据集与许可范围。
+
+- [UMI 2024](https://arxiv.org/abs/2402.10329)讨论延迟对齐。[DEFLECT 第三版图 4](https://arxiv.org/html/2605.19294v3)给出相同噪声下新旧观测比较的思路。这里把同一事件前 32 与 13 帧成对，保留原始采样时间。19 帧是主动选择的任务阶段差，不能当成摄像头延迟。未迁入外部训练代码。
+- 采用 [HandUMI 采集与手眼标定实现](https://github.com/murobotics-ai/handumi-sw/blob/55e1e6e1f2a490029dec2548d754a28bd7d2ba64/src/handumi/calibration/spatial.py#L399-L428)的坐标约定，按会话标定独立投影。另用未提供给策略的 [ZED Mini 左半幅](https://github.com/murobotics-ai/handumi-sw/blob/55e1e6e1f2a490029dec2548d754a28bd7d2ba64/src/handumi/cameras/zedmini.py#L23-L39)检查黄色投影的变化。单路顶视不能补出指尖接触与三维布形。
+- 保留原模型、渲染器、阈值与执行步数。加入分手、分区和提前窗口对照。补回真实右腕中心会同时提高左爪按时和过早张开的次数，因此不把这项干预交给控制器。新增 26 段仍来自训练来源。详见[实测与后续判据](WRIST_TIMING.md)。

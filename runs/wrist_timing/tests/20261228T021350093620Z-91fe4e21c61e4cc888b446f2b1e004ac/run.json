@@ -1,0 +1,16 @@
+{
+  "task": "pi1",
+  "phase": "regression",
+  "cwd": ".",
+  "command": [
+    "$HOME/miniconda3/envs/isaaclab/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-v"
+  ],
+  "started_utc": "2026-12-28T02:13:50.093620+00:00",
+  "finished_utc": "2026-12-28T02:14:23.069564+00:00",
+  "returncode": 0
+}

@@ -1,0 +1,14 @@
+test_wrist_interventions (tests.test_wrist_timing.TimingTest.test_wrist_interventions) ... FAIL
+
+======================================================================
+FAIL: test_wrist_interventions (tests.test_wrist_timing.TimingTest.test_wrist_interventions)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "./tests/test_wrist_timing.py", line 24, in test_wrist_interventions
+    self.assertEqual(out.shape, ref.shape)
+AssertionError: torch.Size([4, 2, 240, 320, 3]) != torch.Size([12, 2, 240, 320, 3])
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+FAILED (failures=1)

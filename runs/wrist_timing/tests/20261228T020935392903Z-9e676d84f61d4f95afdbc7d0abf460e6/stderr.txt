@@ -1,0 +1,6 @@
+test_paired_counts_by_episode_and_draw (tests.test_wrist_timing.TimingTest.test_paired_counts_by_episode_and_draw) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+OK

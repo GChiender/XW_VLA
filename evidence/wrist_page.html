@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>夹爪开度 · HandUMI 双腕时序复核</title>
+<style>
+:root{color-scheme:light dark;--paper:#faf9f6;--ink:#1e2b30;--line:#d7dddc;--dim:#54656a;--real:#006a74;--test:#b04521;--band:#deeee6;--tail:#eaece9}
+@media(prefers-color-scheme:dark){:root{--paper:#141c23;--ink:#eef2f3;--line:#425359;--dim:#b8c5cb;--real:#71d8dc;--test:#ff956c;--band:#223e37;--tail:#253138}}
+*{box-sizing:border-box}body{max-width:1000px;margin:auto;padding:4vh 4vw;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+h1{font-size:clamp(23px,4vw,33px);margin:4px 0 12px}
+p,small,label,footer{color:var(--dim);font-size:14px;margin:5px 0 14px}
+small{letter-spacing:.06em} strong{color:var(--ink)}
+form,.legend{display:flex;flex-wrap:wrap;gap:8px 16px}
+label{display:grid;gap:5px;margin:0;flex:1 1 115px}
+label:first-child{flex-basis:175px}label:nth-child(2){flex-basis:205px}
+select{color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:9px 7px;font:inherit;font-size:16px;border-radius:6px;width:100%;height:46px}
+#summary{margin:24px 0 12px;font-weight:500;font-size:clamp(16px,2vw,20px)}
+#graph{width:100%;display:block}
+text{font:12px system-ui,sans-serif;fill:var(--dim)}
+.legend span{font-size:14px;font-weight:500}
+.legend span:before{display:inline-block;content:"";width:19px;border-top:3px solid;vertical-align:middle;margin-right:6px}
+.legend .demo:before{border-top:2px dotted}
+.demo{color:var(--dim)}.real{color:var(--real)}.test{color:var(--test)}
+#details{margin:14px 0}footer{border-top:1px solid var(--line);padding-top:12px}
+</style>
+<main>
+<small>XW_VLA · HandUMI π₀.₅ · 4090</small>
+<h1>腕图与夹爪时机</h1>
+<p>离线配对预测 · 同一关节状态、指令与采样噪声 · 开度单位为毫米</p>
+<form>
+<label>观察时刻<select id="event">
+<option>左开前 13 帧</option><option>左开前 32 帧</option>
+<option>左合前 13 帧</option><option>右合前 13 帧</option>
+</select></label>
+<label>图像对照<select id="mode"></select></label>
+<label>录像编号<select id="episode"></select></label>
+<label>噪声序号<select id="draw"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+</form>
+<div aria-live="polite" id="summary"></div>
+<div class="legend"><span class="demo">示教前 25 帧</span><span class="real" id="base"></span><span class="test" id="variant"></span></div>
+<svg id="graph" role="img" aria-label="示教、原图和对照条件的开度走势"></svg>
+<p id="details"></p>
+<footer>每组汇总 36 段录像，每段 4 次采样。0–9 为原先的 10 段，10–35 为同一训练来源中的扩展段。图中开度取自原始预测，负值为未经限幅的模型输出，均未下发。按 30 Hz 换算时间，第 1 步对应下一帧。灰色区域为闭环规则会舍弃的第 26–50 步。曲线保留三位小数，判分使用原始精度。</footer>
+</main>
+<script>
+const data=__SERIES__;
+const $=id=>document.getElementById(id);
+const labels=["错时 · 目标腕","错时 · 另一腕","错时 · 双腕","错时 · 目标腕中心","错时 · 另一腕中心","合成 · 目标腕中心","合成 · 目标腕","合成 · 另一腕","合成 · 双腕","合成双腕补回目标腕中心","合成双腕补回另一腕中心"];
+labels.forEach(text=>$("mode").add(new Option(text)));
+$("mode").selectedIndex=10;
+for(let e=0;e<36;e++)$("episode").add(new Option(String(e).padStart(2,"0")));
+const idx=id=>$(id).selectedIndex;
+function render(){
+ const e=idx("episode"),c=idx("event"),k=idx("mode")+1,s=idx("draw"),d=data[4*e+c];
+ const early=c===1, open=c<2, limit=open?12:7;
+ const a=c===3?"右":"左", b=c===3?"左":"右";
+ const lab=labels[k-1].replace("目标",a).replace("另一",b);
+ const what=early?"提前张开":"按时"+(open?"张开":"闭合");
+ $("summary").textContent="全部 36 段 · "+what+"　原图 "+d.counts[0]+"/144　对照 "+d.counts[k]+"/144";
+ const step=x=>x?"第 "+x+" 步"+(x>25?"（后半段）":""):"50 步未达到";
+ $("base").textContent="原图 · "+step(d.first[0][s]);
+ $("variant").textContent=lab+" · "+step(d.first[k][s]);
+ const mode=k<=5?"换入第 "+d.donor+" 帧"+(early?"的未来图，仅作离线诊断。":"的较早画面。"):"合成场景假设布面平铺。";
+ $("details").textContent="本段第 "+d.t+" 帧 · 种子 "+d.seeds[s]+" · "+a+"爪"+(open?" ≥ 12":" ≤ 7")+" 毫米。"+(early?"示教事件在第 32 步，前 25 步触发均计提前。":"示教事件在第 13 步，首次达到阈值落在第 8–18 步计按时。")+mode;
+ const svg=$("graph"),w=svg.clientWidth,h=w<520?258:325,L=35,R=w-14,B=h-34,T=36;
+ const series=[d.target,d.curves[s][0],d.curves[s][k]];
+ const lo=Math.floor(Math.min(0,...series.flat())/10)*10,hi=Math.ceil(Math.max(20,...series.flat())/10)*10;
+ const X=i=>L+(i-1)*(R-L)/49,Y=v=>B-(v-lo)*(B-T)/(hi-lo);
+ svg.setAttribute("height",h);
+ const text=(x,y,value,anchor="middle")=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'">'+value+'</text>';
+ const area=(a,b,color)=>'<rect x="'+X(a)+'" y="'+T+'" width="'+(X(b)-X(a))+'" height="'+(B-T)+'" fill="var(--'+color+')"/>';
+ const line=(x,y,u,v,color,dash)=>'<path d="M'+x+' '+y+'L'+u+' '+v+'" stroke="var(--'+color+')" stroke-dasharray="'+dash+'"/>';
+ let html=area(25.5,50,"tail")+(early?"":area(7.5,18.5,"band"));
+ html+=text(L,20,"mm","start")+text(X(38),20,"未执行后半段")+text(X(13),20,early?"提前窗口":"按时窗口");
+ for(let v=lo;v<=hi;v+=hi-lo>60?20:10)html+=line(L,Y(v),R,Y(v),"line","none")+text(L-7,Y(v)+4,v,"end");
+ for(let i of [1,13,25,38,50])html+=text(X(i),B+21,i);
+ html+=text(X(19),B+21,w>500?"预测步":"")+line(L,Y(limit),R,Y(limit),"dim","5 5")+line(X(d.lead),T,X(d.lead),B,"dim","2 5");
+ series.forEach((ys,j)=>{html+='<polyline points="'+ys.map((v,i)=>X(i+1)+","+Y(v)).join(" ")+'" stroke="var(--'+["dim","real","test"][j]+')" stroke-dasharray="'+(j?"none":"3 4")+'" stroke-width="'+(j===1?3:2)+'" fill="none"/>'});
+ svg.innerHTML=html;
+}
+document.querySelector("form").addEventListener("change",render);
+new ResizeObserver(render).observe(document.querySelector("main"));
+render();
+</script>
+</html>

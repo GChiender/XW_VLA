@@ -1,0 +1,122 @@
+{
+  "extra": {
+    "repo": "datasets/murobotics/handumi-towel-openarm-562-640",
+    "revision": "3e3ba6d1ab3b3490e4a9ced946374e84797d9860",
+    "files": {
+      "data/chunk-000/file-010.parquet": {
+        "size": 77287,
+        "sha256": "470178032c904320356946bf8b3755398987815640d5d5ce14d2abaca19c9af5"
+      },
+      "data/chunk-000/file-011.parquet": {
+        "size": 81694,
+        "sha256": "9c05312399d55987dc5299e39abd8e3708b0cb2f471a9abc159b4de85c49cdaf"
+      },
+      "data/chunk-000/file-012.parquet": {
+        "size": 76777,
+        "sha256": "f97de7c1c86f4306ff3838b2cc3d4f0893b9aca9adedeb698bd37fb5ec2bf2ec"
+      },
+      "data/chunk-000/file-013.parquet": {
+        "size": 108760,
+        "sha256": "0415f95b25ced35cea16e791e96e3c7e82d66dee848fb6620ad2b69d3a7cd765"
+      },
+      "data/chunk-000/file-014.parquet": {
+        "size": 74343,
+        "sha256": "49cd8f75dfc2db7cd5eaa94c8a222c43cf436f0b454a7428093a1832559b3308"
+      },
+      "data/chunk-000/file-015.parquet": {
+        "size": 94661,
+        "sha256": "82d759165edd8269a116fca1a39d4212f9c1aa3ba5741f2d3c7ab278a6e083ac"
+      },
+      "data/chunk-000/file-016.parquet": {
+        "size": 109784,
+        "sha256": "189afb1d6315f579d8890ae80ce4c96dabf3c285036b0d83f4975422df271d56"
+      },
+      "data/chunk-000/file-017.parquet": {
+        "size": 79414,
+        "sha256": "2f034097b952fb56beb4eb63e8b0c107eeb9f5d2220e4296867a363c8171f23b"
+      },
+      "data/chunk-000/file-018.parquet": {
+        "size": 87108,
+        "sha256": "3151f7ba61ba4e152f9d48a02aed88d0e578437ccae1f65615ca9adcfd4324cd"
+      },
+      "data/chunk-000/file-019.parquet": {
+        "size": 82368,
+        "sha256": "452768564ffd1a94f754e976274933183beb659c49181239faa3edd11ed83afb"
+      },
+      "data/chunk-000/file-020.parquet": {
+        "size": 86768,
+        "sha256": "bc3eeb5c45a4eb92c0d37732b73b5f7077dae6a28f8edc6c583a52528e7bc6b6"
+      },
+      "data/chunk-000/file-021.parquet": {
+        "size": 74463,
+        "sha256": "783e84009e400b4bbc337b7dc5de050f5271be396725c20423c5bacb99494caa"
+      },
+      "data/chunk-000/file-022.parquet": {
+        "size": 80256,
+        "sha256": "c24dbe587b4c72a58f643b0e17dc91bab9767a1f0043bfdaf4ce9882a25cc349"
+      },
+      "data/chunk-000/file-023.parquet": {
+        "size": 76538,
+        "sha256": "9b59ae8beea8f762d32514dde4a4830f95b7499c8d034d0bff6ac61ee514b04b"
+      },
+      "data/chunk-000/file-024.parquet": {
+        "size": 102916,
+        "sha256": "0262b33705e4c06e31ff8ba277e5eeec9eb97ae207cd6f003271dcfab4c27c09"
+      },
+      "data/chunk-000/file-025.parquet": {
+        "size": 72944,
+        "sha256": "e59a98cf2e50225ffb0aacd0c4bafcedb941e05c9dfd39fd2d1c1e757aecb1e4"
+      },
+      "data/chunk-000/file-026.parquet": {
+        "size": 67978,
+        "sha256": "88805bbba25dfc1011905db50170404ea6dbcb5264da81c1947ff4c0f1cca4d4"
+      },
+      "data/chunk-000/file-027.parquet": {
+        "size": 80078,
+        "sha256": "4bde930d463e00fae9dd74c45baba4a66326c43db75325ce591c88159793e907"
+      },
+      "data/chunk-000/file-028.parquet": {
+        "size": 71763,
+        "sha256": "e3251fd8b8fa3d8bcf6a362d7fdbd4f5b84845d751fe4efa97159bdddcb2eea0"
+      },
+      "data/chunk-000/file-029.parquet": {
+        "size": 66812,
+        "sha256": "6b77e86185250d060edca6a8b13314f6ac0c4063fdada54bf2de90ff21d0a70c"
+      },
+      "data/chunk-000/file-030.parquet": {
+        "size": 64759,
+        "sha256": "359ce49c9e80d31863cf3233c4c0396c36c927691feab7aa3d709a8b8990c247"
+      },
+      "data/chunk-000/file-031.parquet": {
+        "size": 77628,
+        "sha256": "d33b285dc6f02ea31f2b874c03b5600311583e571ac05ca940b135c8ba084e60"
+      },
+      "data/chunk-000/file-032.parquet": {
+        "size": 76119,
+        "sha256": "33c866a90602d7da9599257f0a656dc00755e95552fc44df7dd72aa40c897804"
+      },
+      "data/chunk-000/file-033.parquet": {
+        "size": 75771,
+        "sha256": "623498ade63117ee5750f62e2d38cd49f2f25d7d3c33e86c815d63251b63b7b3"
+      },
+      "data/chunk-000/file-034.parquet": {
+        "size": 68544,
+        "sha256": "79dd5afaa88dae42f6abade62ba64c8cc277d3bec9605b8f28f9e424fc768b4f"
+      },
+      "data/chunk-000/file-035.parquet": {
+        "size": 67555,
+        "sha256": "d0ce2eaee09229bc9fdc05ee4f52cd9e8c30e25547bf20b771768438bf5616e8"
+      }
+    }
+  },
+  "raw": {
+    "repo": "datasets/murobotics/handumi-towel-raw-562",
+    "revision": "ece2ca011d2d59ae56f864cf91db8baeeaa847fd",
+    "files": {
+      "data/chunk-000/file-000.parquet": {
+        "size": 58503362,
+        "sha256": "fa782da327962a16253c0cac5eccae4503856a8b34a453aeae45e4f42f621157"
+      }
+    }
+  }
+}

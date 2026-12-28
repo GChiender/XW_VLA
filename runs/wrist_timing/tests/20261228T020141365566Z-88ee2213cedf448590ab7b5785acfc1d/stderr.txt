@@ -1,0 +1,21 @@
+test_first_event (tests.test_wrist_timing.TimingTest.test_first_event) ... FAIL
+
+======================================================================
+FAIL: test_first_event (tests.test_wrist_timing.TimingTest.test_first_event)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "./tests/test_wrist_timing.py", line 37, in test_first_event
+    self.assertEqual(first.tolist(), [7, 8, 18, 19, 25, 26, 0])
+AssertionError: Lists differ: [6, 7, 17, 18, 24, 25, 0] != [7, 8, 18, 19, 25, 26, 0]
+
+First differing element 0:
+6
+7
+
+- [6, 7, 17, 18, 24, 25, 0]
++ [7, 8, 18, 19, 25, 26, 0]
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)
