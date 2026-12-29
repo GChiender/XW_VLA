@@ -1,0 +1,488 @@
+{
+  "status": "COUNT_AUDIT_PASS",
+  "units": {
+    "trajectory_denominator": 16,
+    "observed_block_pair_denominator": 400,
+    "state_step_pair_denominator": 10880,
+    "action_step_denominator": 10400,
+    "cycle_denominator": 416
+  },
+  "conditions": [
+    {
+      "name": "prior_same_input_baseline",
+      "kind": "historical_frozen_policy",
+      "source": "previous_stage",
+      "trace_sha256": "4bd88cf2f1d26a9890b571add8e7434cd765e8d193cd4e65725e18dcf6c1b9b7",
+      "batch": 16,
+      "cycles": 26,
+      "frames": 681,
+      "observed_shape": [
+        16,
+        26
+      ],
+      "state_shape": [
+        16,
+        681,
+        16
+      ],
+      "observed_block_changed_trajectories": 16,
+      "observed_block_trajectory_denominator": 16,
+      "observed_block_changed_pairs": 400,
+      "observed_block_pair_denominator": 400,
+      "state_step_changed_trajectories": 16,
+      "state_step_trajectory_denominator": 16,
+      "state_step_changed_frame_pairs": 10400,
+      "state_step_pair_denominator": 10880,
+      "action_diff_steps": 0,
+      "action_step_denominator": 10400,
+      "action_diff_elements": 0,
+      "action_diff_dim_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_trigger_cycles": 0,
+      "width_swap_trigger_cycles": 0,
+      "cycle_denominator": 416,
+      "held_frames": [
+        0,
+        0
+      ],
+      "held_trajectory_count": [
+        0,
+        0
+      ],
+      "dual_hold_frames": 0,
+      "dual_hold_trajectory_count": 0,
+      "open_edges": [
+        0,
+        40
+      ],
+      "close_edges": [
+        0,
+        27
+      ]
+    },
+    {
+      "name": "independent_baseline",
+      "kind": "autonomous_frozen_policy",
+      "source": "previous_stage",
+      "trace_sha256": "16b27c3b963d6588f27475e801add43a8c34eb1c693413b7d285d6781d94b0e7",
+      "batch": 16,
+      "cycles": 26,
+      "frames": 681,
+      "observed_shape": [
+        16,
+        26
+      ],
+      "state_shape": [
+        16,
+        681,
+        16
+      ],
+      "observed_block_changed_trajectories": 16,
+      "observed_block_trajectory_denominator": 16,
+      "observed_block_changed_pairs": 400,
+      "observed_block_pair_denominator": 400,
+      "state_step_changed_trajectories": 16,
+      "state_step_trajectory_denominator": 16,
+      "state_step_changed_frame_pairs": 10400,
+      "state_step_pair_denominator": 10880,
+      "action_diff_steps": 0,
+      "action_step_denominator": 10400,
+      "action_diff_elements": 0,
+      "action_diff_dim_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_trigger_cycles": 0,
+      "width_swap_trigger_cycles": 0,
+      "cycle_denominator": 416,
+      "held_frames": [
+        0,
+        0
+      ],
+      "held_trajectory_count": [
+        0,
+        0
+      ],
+      "dual_hold_frames": 0,
+      "dual_hold_trajectory_count": 0,
+      "open_edges": [
+        0,
+        43
+      ],
+      "close_edges": [
+        0,
+        29
+      ]
+    },
+    {
+      "name": "width_swap_diagnostic",
+      "kind": "diagnostic_fixed_channel_adapter",
+      "source": "previous_stage",
+      "trace_sha256": "519aee959341494e490c11020be53939195785a44efd0e28aefab483bc7e968f",
+      "batch": 16,
+      "cycles": 26,
+      "frames": 681,
+      "observed_shape": [
+        16,
+        26
+      ],
+      "state_shape": [
+        16,
+        681,
+        16
+      ],
+      "observed_block_changed_trajectories": 16,
+      "observed_block_trajectory_denominator": 16,
+      "observed_block_changed_pairs": 400,
+      "observed_block_pair_denominator": 400,
+      "state_step_changed_trajectories": 16,
+      "state_step_trajectory_denominator": 16,
+      "state_step_changed_frame_pairs": 10400,
+      "state_step_pair_denominator": 10880,
+      "action_diff_steps": 10400,
+      "action_step_denominator": 10400,
+      "action_diff_elements": 20800,
+      "action_diff_dim_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10400,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10400
+      ],
+      "repair_trigger_cycles": 0,
+      "width_swap_trigger_cycles": 416,
+      "cycle_denominator": 416,
+      "held_frames": [
+        0,
+        0
+      ],
+      "held_trajectory_count": [
+        0,
+        0
+      ],
+      "dual_hold_frames": 0,
+      "dual_hold_trajectory_count": 0,
+      "open_edges": [
+        155,
+        77
+      ],
+      "close_edges": [
+        148,
+        75
+      ]
+    },
+    {
+      "name": "assist_corner",
+      "kind": "assisted_geometry_controller",
+      "source": "previous_stage",
+      "trace_sha256": "be8802b56f22deb4a0570f7584cdd15eca98be8eccb5cdb528876e9a3b7d0271",
+      "batch": 16,
+      "cycles": 26,
+      "frames": 681,
+      "observed_shape": [
+        16,
+        26
+      ],
+      "state_shape": [
+        16,
+        681,
+        16
+      ],
+      "observed_block_changed_trajectories": 16,
+      "observed_block_trajectory_denominator": 16,
+      "observed_block_changed_pairs": 357,
+      "observed_block_pair_denominator": 400,
+      "state_step_changed_trajectories": 16,
+      "state_step_trajectory_denominator": 16,
+      "state_step_changed_frame_pairs": 6875,
+      "state_step_pair_denominator": 10880,
+      "action_diff_steps": 10400,
+      "action_step_denominator": 10400,
+      "action_diff_elements": 163640,
+      "action_diff_dim_counts": [
+        10400,
+        10400,
+        10400,
+        10400,
+        10400,
+        10400,
+        10400,
+        8693,
+        10400,
+        10400,
+        10400,
+        10400,
+        10400,
+        10400,
+        10400,
+        9347
+      ],
+      "repair_trigger_cycles": 0,
+      "width_swap_trigger_cycles": 0,
+      "cycle_denominator": 416,
+      "held_frames": [
+        2548,
+        5223
+      ],
+      "held_trajectory_count": [
+        16,
+        16
+      ],
+      "dual_hold_frames": 2548,
+      "dual_hold_trajectory_count": 16,
+      "open_edges": [
+        32,
+        32
+      ],
+      "close_edges": [
+        16,
+        16
+      ]
+    },
+    {
+      "name": "independent_baseline_same_seed",
+      "kind": "autonomous_frozen_policy",
+      "source": "current_stage",
+      "trace_sha256": "643f112a4522aee657462d134093023cc9836537c6f2c6b1e4ab00abb0244071",
+      "batch": 16,
+      "cycles": 26,
+      "frames": 681,
+      "observed_shape": [
+        16,
+        26
+      ],
+      "state_shape": [
+        16,
+        681,
+        16
+      ],
+      "observed_block_changed_trajectories": 16,
+      "observed_block_trajectory_denominator": 16,
+      "observed_block_changed_pairs": 400,
+      "observed_block_pair_denominator": 400,
+      "state_step_changed_trajectories": 16,
+      "state_step_trajectory_denominator": 16,
+      "state_step_changed_frame_pairs": 10400,
+      "state_step_pair_denominator": 10880,
+      "action_diff_steps": 0,
+      "action_step_denominator": 10400,
+      "action_diff_elements": 0,
+      "action_diff_dim_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "repair_trigger_cycles": 0,
+      "width_swap_trigger_cycles": 0,
+      "cycle_denominator": 416,
+      "held_frames": [
+        0,
+        0
+      ],
+      "held_trajectory_count": [
+        0,
+        0
+      ],
+      "dual_hold_frames": 0,
+      "dual_hold_trajectory_count": 0,
+      "open_edges": [
+        0,
+        45
+      ],
+      "close_edges": [
+        0,
+        34
+      ]
+    },
+    {
+      "name": "model_width_repair_independent_retry",
+      "kind": "diagnostic_model_output_adapter",
+      "source": "current_stage",
+      "trace_sha256": "307f2f19522f9373f5c79a67bf8aa88e514b1cf5761bf84e8437165622e1514b",
+      "batch": 16,
+      "cycles": 26,
+      "frames": 681,
+      "observed_shape": [
+        16,
+        26
+      ],
+      "state_shape": [
+        16,
+        681,
+        16
+      ],
+      "observed_block_changed_trajectories": 16,
+      "observed_block_trajectory_denominator": 16,
+      "observed_block_changed_pairs": 400,
+      "observed_block_pair_denominator": 400,
+      "state_step_changed_trajectories": 16,
+      "state_step_trajectory_denominator": 16,
+      "state_step_changed_frame_pairs": 10400,
+      "state_step_pair_denominator": 10880,
+      "action_diff_steps": 4900,
+      "action_step_denominator": 10400,
+      "action_diff_elements": 9800,
+      "action_diff_dim_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4900,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4900
+      ],
+      "repair_trigger_cycles": 196,
+      "width_swap_trigger_cycles": 0,
+      "cycle_denominator": 416,
+      "held_frames": [
+        0,
+        82
+      ],
+      "held_trajectory_count": [
+        0,
+        1
+      ],
+      "dual_hold_frames": 0,
+      "dual_hold_trajectory_count": 0,
+      "open_edges": [
+        155,
+        59
+      ],
+      "close_edges": [
+        146,
+        58
+      ]
+    },
+    {
+      "name": "model_width_repair_same_input",
+      "kind": "diagnostic_model_output_adapter",
+      "source": "current_stage",
+      "trace_sha256": "b4aedcbe28e652eb041766fe2cec302ef19d3fcd6b1c43e5ceaf6bc3846fec63",
+      "batch": 16,
+      "cycles": 26,
+      "frames": 681,
+      "observed_shape": [
+        16,
+        26
+      ],
+      "state_shape": [
+        16,
+        681,
+        16
+      ],
+      "observed_block_changed_trajectories": 16,
+      "observed_block_trajectory_denominator": 16,
+      "observed_block_changed_pairs": 400,
+      "observed_block_pair_denominator": 400,
+      "state_step_changed_trajectories": 16,
+      "state_step_trajectory_denominator": 16,
+      "state_step_changed_frame_pairs": 10400,
+      "state_step_pair_denominator": 10880,
+      "action_diff_steps": 4700,
+      "action_step_denominator": 10400,
+      "action_diff_elements": 9400,
+      "action_diff_dim_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4700,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4700
+      ],
+      "repair_trigger_cycles": 188,
+      "width_swap_trigger_cycles": 0,
+      "cycle_denominator": 416,
+      "held_frames": [
+        0,
+        0
+      ],
+      "held_trajectory_count": [
+        0,
+        0
+      ],
+      "dual_hold_frames": 0,
+      "dual_hold_trajectory_count": 0,
+      "open_edges": [
+        149,
+        54
+      ],
+      "close_edges": [
+        141,
+        52
+      ]
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "status": "PAIR_AUDIT_PASS",
+  "conditions": [
+    {
+      "condition": "independent_baseline_same_seed",
+      "kind": "autonomous_frozen_policy",
+      "scene_seed": 764983,
+      "noise_base": 68300000,
+      "trace_sha256": "643f112a4522aee657462d134093023cc9836537c6f2c6b1e4ab00abb0244071",
+      "batch": 16,
+      "cycles": 26,
+      "frames": 681,
+      "initial_state_sha256": "40199896bd5295b40160c077261c216205bade2dd391dcd873f8c7f4110fd763",
+      "initial_observation_sha256": "3f1e07850cab4aa98575b402190ea1183f4378e28ebabb2a98d0c237b2aed15d",
+      "first_policy_output_sha256": "edb92701abc3bc0e0755b70b9e7c4329cf4bd9f8981d88403012dc4de9646f2c",
+      "noise_sha256": "932dec1af90521051f66794cb0fa51332abfccb190dfbf1b06ed280de51c29e6",
+      "provided_equals_observed": true,
+      "applied_equals_policy_prefix": true,
+      "repair_applied_true": 0,
+      "repair_trigger_rate": "0/416",
+      "open_edges": [
+        0,
+        45
+      ],
+      "close_edges": [
+        0,
+        34
+      ],
+      "held_true_frames": [
+        0,
+        0
+      ],
+      "held_trajectory_count": [
+        0,
+        0
+      ],
+      "dual_hold_frames": 0,
+      "dual_hold_trajectory_count": 0,
+      "score": {
+        "both": 0,
+        "released": 0,
+        "screen": 0
+      },
+      "applied_policy_prefix_difference_steps": 0
+    },
+    {
+      "condition": "model_width_repair_independent_retry",
+      "kind": "diagnostic_model_output_adapter",
+      "scene_seed": 764983,
+      "noise_base": 68300000,
+      "trace_sha256": "307f2f19522f9373f5c79a67bf8aa88e514b1cf5761bf84e8437165622e1514b",
+      "batch": 16,
+      "cycles": 26,
+      "frames": 681,
+      "initial_state_sha256": "40199896bd5295b40160c077261c216205bade2dd391dcd873f8c7f4110fd763",
+      "initial_observation_sha256": "3f1e07850cab4aa98575b402190ea1183f4378e28ebabb2a98d0c237b2aed15d",
+      "first_policy_output_sha256": "edb92701abc3bc0e0755b70b9e7c4329cf4bd9f8981d88403012dc4de9646f2c",
+      "noise_sha256": "932dec1af90521051f66794cb0fa51332abfccb190dfbf1b06ed280de51c29e6",
+      "provided_equals_observed": true,
+      "applied_equals_policy_prefix": false,
+      "repair_applied_true": 196,
+      "repair_trigger_rate": "196/416",
+      "open_edges": [
+        155,
+        59
+      ],
+      "close_edges": [
+        146,
+        58
+      ],
+      "held_true_frames": [
+        0,
+        82
+      ],
+      "held_trajectory_count": [
+        0,
+        1
+      ],
+      "dual_hold_frames": 0,
+      "dual_hold_trajectory_count": 0,
+      "score": {
+        "both": 0,
+        "released": 0,
+        "screen": 0
+      },
+      "applied_policy_prefix_difference_steps": 4900
+    },
+    {
+      "condition": "prior_same_input_baseline",
+      "kind": "historical_frozen_policy",
+      "scene_seed": 762983,
+      "noise_base": 66300000,
+      "trace_sha256": "4bd88cf2f1d26a9890b571add8e7434cd765e8d193cd4e65725e18dcf6c1b9b7",
+      "batch": 16,
+      "cycles": 26,
+      "frames": 681,
+      "initial_state_sha256": "40199896bd5295b40160c077261c216205bade2dd391dcd873f8c7f4110fd763",
+      "initial_observation_sha256": "4f27c1055f76426c42b9844748134b23f3f6e0d8c3494296ecd2b7c0d9eae66a",
+      "first_policy_output_sha256": "9dbf9bc6171ebd091f00dc947c540e81c4c8e391a4c283c598053a5f47cca543",
+      "noise_sha256": "235c9fda552c5a2baf6e8391d81ce3ee6acc7e916d66c34f570a6cfead41cd1d",
+      "provided_equals_observed": true,
+      "applied_equals_policy_prefix": true,
+      "repair_applied_true": 0,
+      "repair_trigger_rate": "0/416",
+      "open_edges": [
+        0,
+        40
+      ],
+      "close_edges": [
+        0,
+        27
+      ],
+      "held_true_frames": [
+        0,
+        0
+      ],
+      "held_trajectory_count": [
+        0,
+        0
+      ],
+      "dual_hold_frames": 0,
+      "dual_hold_trajectory_count": 0,
+      "score": {
+        "both": 0,
+        "released": 0,
+        "screen": 0
+      },
+      "applied_policy_prefix_difference_steps": 0
+    },
+    {
+      "condition": "model_width_repair_same_input",
+      "kind": "diagnostic_model_output_adapter",
+      "scene_seed": 762983,
+      "noise_base": 66300000,
+      "trace_sha256": "b4aedcbe28e652eb041766fe2cec302ef19d3fcd6b1c43e5ceaf6bc3846fec63",
+      "batch": 16,
+      "cycles": 26,
+      "frames": 681,
+      "initial_state_sha256": "40199896bd5295b40160c077261c216205bade2dd391dcd873f8c7f4110fd763",
+      "initial_observation_sha256": "4f27c1055f76426c42b9844748134b23f3f6e0d8c3494296ecd2b7c0d9eae66a",
+      "first_policy_output_sha256": "9dbf9bc6171ebd091f00dc947c540e81c4c8e391a4c283c598053a5f47cca543",
+      "noise_sha256": "235c9fda552c5a2baf6e8391d81ce3ee6acc7e916d66c34f570a6cfead41cd1d",
+      "provided_equals_observed": true,
+      "applied_equals_policy_prefix": false,
+      "repair_applied_true": 188,
+      "repair_trigger_rate": "188/416",
+      "open_edges": [
+        149,
+        54
+      ],
+      "close_edges": [
+        141,
+        52
+      ],
+      "held_true_frames": [
+        0,
+        0
+      ],
+      "held_trajectory_count": [
+        0,
+        0
+      ],
+      "dual_hold_frames": 0,
+      "dual_hold_trajectory_count": 0,
+      "score": {
+        "both": 0,
+        "released": 0,
+        "screen": 0
+      },
+      "applied_policy_prefix_difference_steps": 4700
+    }
+  ],
+  "pairs": [
+    {
+      "pair": "new_seed_direct_vs_repair",
+      "left": "independent_baseline_same_seed",
+      "right": "model_width_repair_independent_retry",
+      "same_scene_seed": true,
+      "same_noise_base": true,
+      "initial_state_equal": true,
+      "initial_observation_equal": true,
+      "first_policy_output_equal": true,
+      "noise_equal": true,
+      "initial_state_sha256_left": "40199896bd5295b40160c077261c216205bade2dd391dcd873f8c7f4110fd763",
+      "initial_state_sha256_right": "40199896bd5295b40160c077261c216205bade2dd391dcd873f8c7f4110fd763",
+      "initial_observation_sha256_left": "3f1e07850cab4aa98575b402190ea1183f4378e28ebabb2a98d0c237b2aed15d",
+      "initial_observation_sha256_right": "3f1e07850cab4aa98575b402190ea1183f4378e28ebabb2a98d0c237b2aed15d",
+      "first_policy_output_sha256_left": "edb92701abc3bc0e0755b70b9e7c4329cf4bd9f8981d88403012dc4de9646f2c",
+      "first_policy_output_sha256_right": "edb92701abc3bc0e0755b70b9e7c4329cf4bd9f8981d88403012dc4de9646f2c",
+      "later_state_equal": false,
+      "later_observation_equal": false,
+      "later_policy_output_equal": false,
+      "later_state_difference_trajectories": 16,
+      "later_state_difference_frame_pairs": 10848,
+      "later_state_frame_pair_denominator": 10880,
+      "later_observation_difference_trajectories": 16,
+      "later_observation_difference_blocks": 400,
+      "later_observation_block_denominator": 400
+    },
+    {
+      "pair": "prior_same_input_baseline_vs_repair",
+      "left": "prior_same_input_baseline",
+      "right": "model_width_repair_same_input",
+      "same_scene_seed": true,
+      "same_noise_base": true,
+      "initial_state_equal": true,
+      "initial_observation_equal": true,
+      "first_policy_output_equal": true,
+      "noise_equal": true,
+      "initial_state_sha256_left": "40199896bd5295b40160c077261c216205bade2dd391dcd873f8c7f4110fd763",
+      "initial_state_sha256_right": "40199896bd5295b40160c077261c216205bade2dd391dcd873f8c7f4110fd763",
+      "initial_observation_sha256_left": "4f27c1055f76426c42b9844748134b23f3f6e0d8c3494296ecd2b7c0d9eae66a",
+      "initial_observation_sha256_right": "4f27c1055f76426c42b9844748134b23f3f6e0d8c3494296ecd2b7c0d9eae66a",
+      "first_policy_output_sha256_left": "9dbf9bc6171ebd091f00dc947c540e81c4c8e391a4c283c598053a5f47cca543",
+      "first_policy_output_sha256_right": "9dbf9bc6171ebd091f00dc947c540e81c4c8e391a4c283c598053a5f47cca543",
+      "later_state_equal": false,
+      "later_observation_equal": false,
+      "later_policy_output_equal": false,
+      "later_state_difference_trajectories": 16,
+      "later_state_difference_frame_pairs": 10841,
+      "later_state_frame_pair_denominator": 10880,
+      "later_observation_difference_trajectories": 16,
+      "later_observation_difference_blocks": 400,
+      "later_observation_block_denominator": 400
+    }
+  ],
+  "interpretation": "initial state, observation, noise and first policy block match within each pair, then feedback and later policy outputs diverge"
+}

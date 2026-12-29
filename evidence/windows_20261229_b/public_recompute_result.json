@@ -1,0 +1,18 @@
+{
+  "status": "PUBLIC_RECOMPUTE_PASS",
+  "groups_checked": 7,
+  "count_conditions_checked": 7,
+  "strict_conditions_checked": 3,
+  "strict_rows_checked": 48,
+  "pairs_checked": 2,
+  "checks": [
+    "unique group names, types and denominators",
+    "trajectory, block, step, action and cycle units",
+    "exact booleans, finite numeric quality inputs and non-finite rejection",
+    "three conditions row-level eight-input strict sums",
+    "count, pair, strict and summary cross-checks",
+    "held frames and held trajectory cross-checks",
+    "initial input and first policy output pairing",
+    "later feedback divergence and action provenance"
+  ]
+}
