@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>双腕折布 · 轨迹与时序核验</title>
+<style>
+:root{color-scheme:light;--paper:#f4f5f1;--panel:#fff;--ink:#192e32;--dim:#4d6567;--line:#cdd8d4;--soft:#e9eeeb;--accent:#00655d;--selected:#e0f3ec;--left:#125eaf;--right:#ad461c;--cloth:#e7af23;--edge:#805600;--trail:#889e9a;--grid:#e5ebe8;--focus:#3f63da}
+@media(prefers-color-scheme:dark){
+:root{color-scheme:dark;--paper:#101c1f;--panel:#18282d;--ink:#e8f2ed;--dim:#afc4c4;--line:#3b5256;--soft:#21363b;--accent:#77e2c1;--selected:#1b413f;--left:#76bfff;--right:#ff9f74;--cloth:#eab734;--edge:#f1cf77;--trail:#9bb0af;--grid:#263b3f;--focus:#98c3ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 system-ui,"Noto Sans CJK SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1220px;margin:auto;padding:26px clamp(12px,3vw,36px) 44px}
+h1,h2,h3,p,figure{margin:0}
+h1{font-size:clamp(22px,3vw,31px);line-height:1.35;letter-spacing:.015em;font-weight:680}
+h2{font-size:18px;font-weight:650}
+header,.bar,.foot,.controls,.legend,.row,.timeline,.keyframes{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+header,.bar,.foot{justify-content:space-between}
+header{padding-bottom:18px}
+small,.note,.key,.legend,label,footer{font-size:13px;color:var(--dim)}
+.key{color:var(--accent);font-weight:650;letter-spacing:.14em;margin-bottom:5px}
+nav,.pair{display:flex;gap:3px;background:var(--soft);border-radius:9px;padding:4px}
+button,select,input{font:inherit;accent-color:var(--accent);color:inherit}
+button,select{max-width:100%;font-size:14px;min-height:37px;padding:6px 11px;background:var(--panel);border:1px solid var(--line);border-radius:6px}
+button:enabled,select,input[type=range]{cursor:pointer}
+button:disabled{opacity:.55}
+button:hover:enabled,select:hover{border-color:var(--accent)}
+nav button,.pair button{background:transparent;border-color:transparent;color:var(--dim)}
+button[aria-pressed=true]{background:var(--panel);color:var(--accent);font-weight:650;box-shadow:0 1px 4px #122d3018}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.controls{align-items:flex-end;padding:14px 0;gap:12px}
+label{display:grid;gap:5px;min-width:0}
+label select{color:var(--ink);width:100%}
+.controls label:last-child,.controls label.grow{flex:1 1 192px}
+.controls label:not(.grow){flex:1 1 116px}
+.controls label.wide{flex:1 1 165px}
+.plate,.plot{background:var(--panel);border:1px solid var(--line);border-radius:12px;min-width:0}
+.plate{padding:16px 18px}
+.plot{overflow:hidden}
+.pairgrid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:14px 0}
+figure .bar,figure .foot{padding:11px 14px}
+figure .bar{border-bottom:1px solid var(--line)}
+figcaption{font-size:13px}
+canvas{width:100%;display:block}
+#dotA,#dotB{height:clamp(225px,24vw,295px)}
+#widthA,#widthB{height:108px}
+#curves{height:clamp(244px,26vw,320px)}
+.l{color:var(--left)}.r{color:var(--right)}.tag{color:var(--accent);font-weight:600}.fail{color:var(--dim)}
+.legend span{display:inline-block;white-space:nowrap}
+.timeline{background:var(--soft);border-radius:8px;padding:9px}
+.timeline input{flex:2 1 250px;min-width:0;margin:0}
+#time{min-width:130px;font-size:14px;font-weight:600;text-align:center}
+.keyframes{margin-top:9px;gap:6px}
+.keyframes button{font-size:13px;min-height:32px;padding:4px 8px}
+table{width:100%;border-collapse:collapse;margin-top:9px;font-size:14px}
+th,td{padding:8px 7px;border-bottom:1px solid var(--line);text-align:right}
+th{color:var(--dim);font-size:13px;font-weight:500;white-space:nowrap}
+td:first-child,th:first-child{text-align:left}
+tr[data-pick]{background:var(--selected)}
+.tablebox{overflow-x:auto}
+.report{margin-top:15px}
+.report .bar{align-items:baseline}
+#warning{color:var(--right)}
+#offline .plot{padding:15px 12px}
+.note,footer{margin-top:12px;line-height:1.75}
+.banner{border-left:3px solid var(--accent);padding:3px 12px;font-size:14px;color:var(--dim);margin-bottom:5px}
+footer{border-top:1px solid var(--line);padding-top:13px;margin-top:18px}
+[hidden]{display:none!important}
+@media(max-width:760px){
+.pairgrid{grid-template-columns:1fr}
+main{padding-top:15px}
+.plate{padding:12px}
+.controls{gap:8px}
+nav{width:100%}
+nav button{flex:1}
+.timeline{justify-content:center}
+.timeline input{order:2;flex-basis:100%}
+.controls label.grow{flex:1 1 180px}
+th,td{padding:7px 5px;font-size:12px}
+#dotA,#dotB{height:249px}
+}
+@media(pointer:coarse){button,select,.keyframes button{min-height:44px}select{font-size:16px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><div class="key">XW VLA　/　OPENARM　·　π₀.₅</div><h1>双腕折布 · 轨迹与时序核验</h1></div>
+<nav aria-label="证据层级"><button id="toSim" aria-pressed="true">闭环仿真</button><button id="toData" aria-pressed="false">离线预测</button></nav>
+</header>
+<p id="warning" role="alert" hidden></p>
+<p id="progress" role="status">正在读取本地数值记录…</p>
+<section id="simulation" hidden>
+<p class="banner" id="simBanner">同一布面、同一初始关节和噪声。几何对照单独运行，不使用模型预测。横移只在第 25 帧执行后生效。</p>
+<div class="controls">
+<label class="wide">场景批次<select id="group"><option value="M">M · 低分辨率</option><option value="N">N · 低分辨率</option><option value="O">O · 分辨率对照</option><option value="P">P · 分辨率对照</option><option value="HO">O · 几何后接管</option><option value="HP">P · 几何后接管</option></select></label>
+<label class="wide">布面尺寸<select id="layout"><option value="vary">34 × 22 cm</option><option value="large">36 × 48 cm</option></select></label>
+<label>轨迹序号<select id="row"></select></label>
+<label class="grow">A 方案<select id="a"></select></label>
+<label class="grow">B 对照<select id="b"></select></label>
+</div>
+<div class="bar">
+<div class="legend"><span class="l">● 左爪</span><span class="r">◆ 右爪</span><span>◎ 已抓住</span><span>┄ 初始边界</span><span>黄线为布面</span></div>
+<div class="pair"><button id="top" aria-pressed="true">俯视 XY</button><button id="side" aria-pressed="false">侧视 YZ</button></div>
+</div>
+<div class="pairgrid">
+<figure class="plot">
+<div class="bar"><h2 id="titleA">A</h2><small id="verdictA"></small></div>
+<canvas id="dotA" aria-label="A 布面与左右指尖"></canvas><canvas id="widthA" aria-label="A 左右爪开度随时间变化"></canvas>
+<figcaption><div class="foot" id="labelA"></div><div class="foot" id="detailA"></div></figcaption>
+</figure>
+<figure class="plot">
+<div class="bar"><h2 id="titleB">B</h2><small id="verdictB"></small></div>
+<canvas id="dotB" aria-label="B 布面与左右指尖"></canvas><canvas id="widthB" aria-label="B 左右爪开度随时间变化"></canvas>
+<figcaption><div class="foot" id="labelB"></div><div class="foot" id="detailB"></div></figcaption>
+</figure>
+</div>
+<div class="timeline">
+<div class="row"><button id="prev" aria-label="前一采样点">‹</button><button id="play">播放</button><button id="next" aria-label="后一采样点">›</button></div>
+<input id="frame" type="range" aria-label="采样点" min="0" value="0" step="1"><output id="time" for="frame"></output>
+</div>
+<div class="keyframes" id="jumps"></div>
+<p class="note">两图时间和比例同步。网格按 5 × 5 抽取，指尖为投影到桌面前的位置。每 5 帧和选中场景的开闭、抓放变化点保留原帧，显示精度为 0.1 毫米。末尾 30 帧保持姿态。图上方的判定取自全轨迹。</p>
+<div class="plate report"><div class="bar"><h2 id="layoutLabel">同尺寸配对统计</h2><small>每行 32 条，重复试验不计入</small></div>
+<div class="tablebox" id="simTable"></div></div>
+</section>
+<section id="offline" hidden>
+<p class="banner">每个窗口固定姿态和任务，四次噪声逐一配对。选同一示教时，A 和 B 只换腕图。所有片段来自训练来源。</p>
+<div class="controls">
+<label class="grow">样本组<select id="cohort"><option value="regions-extra">区域替换 · 36–67</option><option value="regions-original">区域替换 · 0–35</option><option value="camera-extra">成像校准 · 36–67</option><option value="camera-original">成像校准 · 0–35</option><option value="contact-fresh">清晰度与阴影 · 68–99</option><option value="contact-dev">清晰度对照 · 0–9</option></select></label>
+<label>示教编号<select id="episode"></select></label>
+<label class="wide">事件和观察时间<select id="event"></select></label>
+<label>配对噪声<select id="draw"></select></label>
+</div>
+<div class="controls"><label class="grow">A 腕图<select id="oa"></select></label><label class="grow">B 腕图<select id="ob"></select></label></div>
+<div class="plot">
+<div class="bar"><h2 id="curveTitle">开度 · 毫米</h2><small id="start"></small></div>
+<div class="legend"><span class="l">━ A</span><span class="r">┄ B</span><span>··· 示教后 25 步</span><span id="threshold"></span></div>
+<canvas id="curves" aria-label="预测和示教开度随未来步数变化"></canvas>
+<div class="foot" id="marks" aria-live="polite"></div>
+</div>
+<p class="note" id="offlineNote"></p>
+<div class="plate report"><div class="bar"><h2>各条件触发次数</h2><small id="drawCount"></small></div><div class="tablebox" id="offTable"></div></div>
+</section>
+<footer>公开 HandUMI π₀.₅ · RTX 4090 · 本地简化布料求解器 · 30 Hz。仅含数值轨迹，无原始录像。通过条件只适用于本次仿真，未向实机下发指令。</footer>
+<noscript>本页需要在本地浏览器启用 JavaScript 才能读取压缩的测量数据。</noscript>
+</main>
+<!-- PAYLOAD -->
+<script>
+'use strict'
+const $=id=>document.getElementById(id), val=id=>$(id).value, num=id=>Number(val(id))
+const put=(id,s)=>{$(id).textContent=s}
+const colors=k=>getComputedStyle(document.documentElement).getPropertyValue('--'+k).trim()
+const baseNote=$('simBanner').textContent
+const labels={
+ 'ready.live':'接近后 · 实时','right.live':'右抓后 · 实时','right.flat':'右抓后 · 平布','right.blank':'右抓后 · 无文字',
+ 'carry.live':'双抓后 · 实时','carry.flat':'双抓后 · 平布','release.live':'释放前 · 实时','release.flat':'释放前 · 平布',
+ 'release.blank':'释放前 · 无文字','release.hold':'释放前 · 保持',
+ 'base.live.0':'旧相机', 'full.live.0':'新相机', 'clock.live.0':'纯几何', 'full.frozen.0':'冻结首帧',
+ 'full.live.30':'实时 · 右移 30 mm', 'full.frozen.30':'冻结 · 右移 30 mm', 'full.black.0':'全黑画面',
+ 'full.swap.0':'交换双腕', 'full.blank.0':'空任务', 'distance.live.0':'仅改距离', 'lens.live.0':'换成像流程',
+ 'fingers.live.0':'增加夹指与阴影', 'cloth.live.0':'增加布料细节', 'table.live.0':'增加桌面细节','mean.live.0':'平均安装姿态',
+ 'base.240.live':'旧相机 320', 'base.480.live':'旧相机 640', 'full.240.live':'新相机 320', 'full.480.live':'新相机 640',
+ 'outline.480.live':'夹指轮廓 640','shade.480.live':'近场暗化 640','neither.480.live':'两项关闭 640',
+ 'full.480.frozen':'冻结首帧 640','clock.240.live':'纯几何 320',
+ recorded:'实录双腕',restore_left:'合成补左腕中心',sim_right:'实录换合成右腕',sim_right_center:'实录换右腕中心',
+ base:'旧相机 320',distance:'仅改距离',lens:'换成像流程',fingers:'增加夹指与阴影',cloth:'增加布料细节',table:'增加桌面细节',full:'新相机',mean:'平均安装姿态',
+ recorded320:'实录 320',recorded640:'实录 640',neither:'两项关闭 640',outline:'夹指轮廓 640',shade:'近场暗化 640',
+ restore_target:'补目标腕中心',restore_other:'补另一腕中心',replace_target:'实录换目标腕中心',base640:'旧相机 640',mean640:'平均安装 640',
+ repeat_recorded:'实录 320 放大',repeat_full:'新相机 320 放大',base320:'旧相机 320',full320:'新相机 320',down_full:'新相机 640 缩小'
+}
+function nameOf(key){
+ if(!key.startsWith('right_'))return labels[key]||key
+ const bits=key.slice(-4)
+ const parts=['指旁','黄边','布内','其余'].filter((_,i)=>bits[3-i]==='1')
+ return bits+' · '+(parts.join('＋')||'合成双腕')
+}
+function options(id,arr,label,def){
+ const el=$(id)
+ el.replaceChildren(...arr.map((key,i)=>new Option(label(key,i),key)))
+ if(arr.includes(def))el.value=def
+}
+function pair(ids,first){
+ ids.forEach((id,i)=>$(id).setAttribute('aria-pressed',String(i===Number(!first))))
+}
+function table(id,headers,entries){
+ const el=document.createElement('table')
+ const tr=el.createTHead().insertRow()
+ for(const v of headers){
+  const th=document.createElement('th')
+  th.scope='col'
+  th.textContent=v
+  tr.append(th)
+ }
+ const body=el.createTBody()
+ for(const [mark,label,counts] of entries){
+  const row=body.insertRow()
+  if(mark)row.dataset.pick=mark
+  row.insertCell().textContent=(mark?mark+' · ':'')+label
+  for(const count of counts)row.insertCell().textContent=String(count)
+ }
+ $(id).replaceChildren(el)
+}
+let generation=0,sim,off,isSim=true,topView=true,playing=false,raf
+async function loadPack(name){
+ const encoded=$('pack-'+name)
+ if(!encoded)throw Error('找不到数据组 '+name)
+ const bytes=Uint8Array.from(atob(encoded.textContent.trim()),v=>v.charCodeAt(0))
+ const plain=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate'))
+ return JSON.parse(await new Response(plain).text())
+}
+function chart(id){
+ const canvas=$(id),w=canvas.clientWidth,h=canvas.clientHeight
+ const scale=Math.min(2,window.devicePixelRatio||1)
+ canvas.width=Math.round(w*scale)
+ canvas.height=Math.round(h*scale)
+ const c=canvas.getContext('2d')
+ c.scale(scale,scale)
+ c.font='12px system-ui, sans-serif'
+ c.lineJoin='round'
+ c.lineCap='round'
+ function text(s,x,y,align='left',color='dim'){
+  c.textAlign=align
+  c.fillStyle=colors(color)
+  c.fillText(s,x,y)
+ }
+ function line(pts,color,width=1,dash=[],alpha=1,fill=0){
+  c.beginPath()
+  for(let i=0;i<pts.length;i++){
+   const [x,y]=pts[i]
+   if(i)c.lineTo(x,y)
+   else c.moveTo(x,y)
+  }
+  if(fill){
+   c.globalAlpha=fill
+   c.fillStyle=colors('cloth')
+   c.fill()
+  }
+  c.globalAlpha=alpha
+  c.strokeStyle=colors(color)
+  c.lineWidth=width
+  c.setLineDash(dash)
+  c.stroke()
+  c.globalAlpha=1
+  c.setLineDash([])
+ }
+ function point(x,y,color,diamond,held,r=4){
+  c.beginPath()
+  if(diamond){
+   c.moveTo(x,y-r*1.25)
+   c.lineTo(x+r*1.25,y)
+   c.lineTo(x,y+r*1.25)
+   c.lineTo(x-r*1.25,y)
+   c.closePath()
+  }else c.arc(x,y,r,0,Math.PI*2)
+  c.fillStyle=colors(color)
+  c.fill()
+  if(held){
+   c.beginPath()
+   c.arc(x,y,r+3,0,Math.PI*2)
+   c.lineWidth=1.7
+   c.strokeStyle=colors('ink')
+   c.stroke()
+  }
+ }
+ return {w,h,c,text,line,point}
+}
+function ranges(left,right){
+ let xmin=Infinity,xmax=-Infinity,ymin=Infinity,ymax=-Infinity,peak=300
+ const off=topView?0:1
+ for(const run of [left,right]){
+  for(const arr of run.data){
+   peak=Math.max(peak,arr[2],arr[3])
+   for(let j=4;j<arr.length;j+=3){
+    const x=arr[j+off],y=arr[j+off+1]
+    xmin=Math.min(xmin,x)
+    xmax=Math.max(xmax,x)
+    ymin=Math.min(ymin,y)
+    ymax=Math.max(ymax,y)
+   }
+  }
+ }
+ return {xmin,xmax,ymin,ymax,peak:Math.ceil(peak/100)*100}
+}
+function spatial(id,data,index,bounds){
+ const {w,h,line,point,text}=chart('dot'+id)
+ const {xmin,xmax,ymin,ymax}=bounds
+ const scale=Math.min((w-38)/(xmax-xmin),(h-49)/(ymax-ymin))
+ const offset=topView?0:1
+ const x=v=>w/2+(v-(xmin+xmax)/2)*scale
+ const y=v=>(h-14)/2-(v-(ymin+ymax)/2)*scale
+ const pos=(a,k)=>[x(a[k+offset]),y(a[k+offset+1])]
+ const cur=data[index],init=data[0]
+ const node=(a,i,j)=>pos(a,10+3*(5*i+j))
+ const seq=[0,1,2,3,4]
+ for(let i=Math.floor(xmin/1000);i<=Math.ceil(xmax/1000);i++)line([[x(i*1000),0],[x(i*1000),h-26]],'grid')
+ for(let i=Math.floor(ymin/1000);i<=Math.ceil(ymax/1000);i++)line([[0,y(i*1000)],[w,y(i*1000)]],i===0&&!topView?'trail':'grid')
+ const contour=a=>[node(a,0,0),node(a,0,4),node(a,4,4),node(a,4,0),node(a,0,0)]
+ line(contour(init),'trail',1.5,[4,4])
+ for(let i=0;i<4;i++) for(let j=0;j<4;j++){
+  const path=[node(cur,i,j),node(cur,i,j+1),node(cur,i+1,j+1),node(cur,i+1,j),node(cur,i,j)]
+  line(path,'cloth',1,[],.76,.23)
+ }
+ line(seq.map(i=>node(cur,0,i)),'edge',2.2)
+ for(let k=0;k<2;k++){
+  const color=k?'right':'left'
+  const tip=a=>pos(a,4+3*k)
+  const next=data.slice(0,index+1).map(tip)
+  line(next,color,1.6,k?[4,3]:[],.83)
+  const [a,b]=node(cur,0,k*4)
+  point(a,b,'edge',false,false,2.5)
+  point(...tip(cur),color,k===1,cur[1]&(1<<k),5)
+ }
+ const bar=1000*scale
+ line([[15,h-15],[15+bar,h-15]],'dim',2)
+ text('100 mm',23+bar,h-11)
+ text(topView?'X →   Y ↑':'Y →   Z ↑',w-14,h-11,'right')
+}
+function opening(id,values,steps,idx,peak,at){
+ const {w,h,line,text,point}=chart('width'+id)
+ const x=t=>38+t/680*(w-55)
+ const y=q=>h-22-q/peak*(h-48)
+ if(at!=null){
+  line([[x(at),20],[x(at),y(0)]],'accent',1.7,[2,3])
+  text(String(at),x(at),14,'center','accent')
+ }
+ text('开度  mm',9,14)
+ for(const v of [0,120,peak]){
+  line([[x(0),y(v)],[x(680),y(v)]],v===120?'trail':'grid',1,v===120?[3,3]:[])
+  text(v/10,30,y(v)+4,'right')
+ }
+ for(const f of [0,170,340,510,680])text(f,x(f),h-5,'center')
+ line([[x(steps[idx]),18],[x(steps[idx]),y(0)]],'dim',1.2)
+ for(const side of [0,1]){
+  const pts=steps.map((t,j)=>[x(t),y(values[j][2+side])])
+  const color=side?'right':'left'
+  line(pts,color,1.65,side?[4,2]:[])
+  point(...pts[idx],color,side,false,3)
+ }
+}
+function current(){
+ const row=sim.trials[num('row')]
+ const a=row.v[val('a')],b=row.v[val('b')]
+ return [row,a,b]
+}
+function drawSim(){
+ if(!isSim||!sim||$('simulation').hidden)return
+ const [row,a,b]=current()
+ const i=num('frame'),t=row.steps[i]
+ for(const [id,v] of [['A',a],['B',b]]){
+  spatial(id,v.data,i,sim.bounds)
+  opening(id,v.data,row.steps,i,sim.bounds.peak,v.at)
+  const frame=v.data[i]
+  const tags=[0,1].map(side=>{
+   const state=frame[1]&(1<<side)?'夹持':frame[0]&(1<<side)?'合':'开'
+   const el=document.createElement('strong')
+   el.className=side?'r':'l'
+   el.textContent=(side?'右':'左')+' '+state+' · '+(frame[2+side]/10).toFixed(1)+' mm'
+   return el
+  })
+  if(v.at!=null){
+   const current=document.createElement('span')
+   current.textContent=t<v.at?'几何前段':t===v.at?'交接帧':val(id.toLowerCase()).endsWith('.hold')?'保持':'模型接管'
+   current.className='tag'
+   tags.splice(1,0,current)
+  }
+  $('label'+id).replaceChildren(...tags)
+ }
+ put('time',t+' 帧 · '+(t/30).toFixed(2)+' 秒')
+ $('prev').disabled=i===0
+ $('next').disabled=i===row.steps.length-1
+ $('frame').setAttribute('aria-valuetext',t+' 帧')
+}
+function jump(step){
+ const [row]=current()
+ let i=row.steps.findIndex(f=>f>=step)
+ $('frame').value=i<0?row.steps.length-1:i
+ drawSim()
+}
+function stop(){
+ playing=false
+ cancelAnimationFrame(raf)
+ put('play','播放')
+}
+function play(){
+ if(playing){stop();return}
+ const [row]=current()
+ if(num('frame')===row.steps.length-1)jump(0)
+ const initial=row.steps[num('frame')],start=performance.now()
+ playing=true
+ put('play','暂停')
+ function now(stamp){
+  if(!playing)return
+  let n=num('frame')
+  const goal=initial+30*(stamp-start)/1000
+  while(n+1<row.steps.length&&row.steps[n+1]<=goal)n++
+  if(n!==num('frame')){
+   $('frame').value=n
+   drawSim()
+  }
+  if(n===row.steps.length-1)stop()
+  else raf=requestAnimationFrame(now)
+ }
+ raf=requestAnimationFrame(now)
+}
+function pickLabel(a,b){
+ return a?(b?'A/B':'A'):(b?'B':'')
+}
+function pickSim(position){
+ stop()
+ const [row,a,b]=current()
+ const s=sim.cases
+ const assisted=val('group').startsWith('H')
+ put('simBanner',assisted?'所有轨迹都由几何控制起步。平布组只替换成像用的布面，物理继续演化。保持组不调用模型。已有抓取和接管后首次双抓分列，整条轨迹的判定包含几何阶段。':baseNote)
+ const jumps=new Map()
+ const add=(v,text)=>{
+  if(v!=null)jumps.set(v,[...(jumps.get(v)||[]),text])
+ }
+ add(0,'起点')
+ if(!assisted){
+  add(25,'第二次观察')
+  add(50,'第二段结束')
+ }
+ sim.bounds=ranges(a,b)
+ for(const [id,info] of [['A',a],['B',b]]){
+  const k=val(id.toLowerCase())
+  const verdict=info.strict?'严格通过':info.screen?'仅初筛通过':info.both_at!=null?'有双抓，初筛未过':'未双抓'
+  put('title'+id,id+' · '+nameOf(k))
+  put('verdict'+id,verdict)
+  $('verdict'+id).className=info.strict?'tag':'fail'
+  put('detail'+id,'最终两半平均间距 '+info.pair_mm.toFixed(1)+' mm　最大穿桌 '+info.worst_below_mm.toFixed(1)+' mm')
+  if(info.at!=null)add(info.at,id+' 交接')
+  const milestones=[[info.left_open,'左开'],[info.right_close,'右合'],[info.both_at,'双抓'],[info.release_at,'释放']]
+  if(info.both_at===null) for(const [j,side] of ['左抓','右抓'].entries())milestones.push([info.first_pin[j],side])
+  for(const [step,event] of milestones)add(step,id+' '+(step!=null&&step<=info.at&&assisted?'前段':'')+event)
+ }
+ add(680,'终点')
+ const nodes=[]
+ for(const [step,items] of [...jumps.entries()].sort((x,y)=>x[0]-y[0])){
+  const b=document.createElement('button')
+  b.textContent=items.join(' / ')+' · '+step
+  b.onclick=()=>{stop();jump(step)}
+  nodes.push(b)
+ }
+ $('jumps').replaceChildren(...nodes)
+ $('frame').max=row.steps.length-1
+ const group=val('group')
+ const combined='MN'.includes(group)?'M + N':'O + P'
+ put('layoutLabel',combined+' · '+$('layout').selectedOptions[0].textContent)
+ table('simTable',assisted?['条件','交接单右','交接双抓','新双抓','释放','初筛','严格']:['条件','左开','右合','双抓','释放','初筛','严格'],s.map(k=>[pickLabel(k===val('a'),k===val('b')),nameOf(k),sim.counts[k]]))
+ jump(position)
+}
+function useSim(value,position){
+ const oldA=val('a'),oldB=val('b')
+ sim=value
+ const c=sim.cases,small='MN'.includes(sim.group),handover=val('group').startsWith('H')
+ options('a',c,nameOf,c.includes(oldA)?oldA:handover?'right.live':small?'full.live.0':'full.480.live')
+ options('b',c,nameOf,c.includes(oldB)?oldB:handover?'right.flat':small?'clock.live.0':'clock.240.live')
+ pickSim(handover&&!c.includes(oldA)?150:position)
+}
+function offName(key){
+ if(key==='full')return nameOf(key)+(val('cohort').startsWith('contact')?' 640':' 320')
+ return nameOf(key)
+}
+const eventNames=['左开 · 前 13 帧','左开 · 前 32 帧','左合 · 前 13 帧','右合 · 前 13 帧']
+function useOff(value){
+ off=value
+ const episode=val('episode'),event=val('event')
+ const kind=val('cohort').split('-')[0]
+ options('episode',Object.keys(off.selected),v=>'第 '+v+' 段',episode)
+ options('event',off.flags,(_,i)=>eventNames[i],event)
+ const presets={regions:['right_0001','right_0000'],camera:['full','base'],contact:['full','full320']}
+ options('oa',off.modes,offName,presets[kind][0])
+ options('ob',off.modes,offName,presets[kind][1])
+ put('drawCount',Object.keys(off.selected).length+' 段 × 4 个噪声，分母 '+(Object.keys(off.selected).length*4))
+ const details={
+  regions:'右腕中心按位替换，二进制从右到左依次为指旁深色区、黄色边界、黄色内部和其余区域。选中的区域来自实录，全部未选为旧合成双腕。该划分近似指旁外观。',
+  camera:'成像流程对照同时改变相机位置、投影、纹理与渐晕。320 和 640 分别表示 320 × 240 与 640 × 480。',
+  contact:'夹指轮廓、近场暗化的开关独立控制。320 和 640 表示输入宽度。补图条件仅在离线实验使用实录中心。'
+ }
+ put('offlineNote',details[kind]+' 预测按首个达到开度阈值的步数计分。前 13 帧窗口的第 8–18 步计为按时，前 32 帧窗口的前 25 步触发计为过早。第 26–50 步仅供查看。阈值用未舍入值比较。')
+ drawOff()
+}
+function drawOff(){
+ if(isSim||!off||$('offline').hidden)return
+ const {modes,flags,selected}=off
+ const ev=flags.indexOf(val('event')),entry=selected[val('episode')][ev]
+ const open=ev<2,early=ev===1,draw=num('draw')
+ const a=modes.indexOf(val('oa')),b=modes.indexOf(val('ob'))
+ const left=entry.lines[a][draw],right=entry.lines[b][draw]
+ const peakData=[...left.slice(1),...right.slice(1),...entry.target.slice(1)]
+ const low=Math.min(0,Math.floor(Math.min(...peakData)/100)*100)
+ const hi=Math.max(300,Math.ceil(Math.max(...peakData)/100)*100)
+ const {w,h,c,line,text,point}=chart('curves')
+ const x=i=>36+(w-56)*i/50
+ const y=v=>h-28-(h-63)*(v-low)/(hi-low)
+ const threshold=open?120:70
+ c.fillStyle=colors('soft')
+ c.fillRect(x(25.5),23,x(50)-x(25.5),h-51)
+ c.fillStyle=colors('selected')
+ const range=early?[.5,25.5]:[7.5,18.5]
+ c.fillRect(x(range[0]),23,x(range[1])-x(range[0]),h-51)
+ text(early?'过早区':'按时区',x((range[0]+range[1])/2),16,'center','accent')
+ text('后 25 步',x(37.5),16,'center')
+ for(const i of [1,8,13,18,25,35,45,50]){
+  line([[x(i),24],[x(i),h-28]],'line',.8,[],.7)
+  text(i,x(i),h-9,'center')
+ }
+ const step=Math.max(100,Math.ceil((hi-low)/600)*100)
+ for(let v=low;v<=hi;v+=step){
+  line([[x(0),y(v)],[x(50),y(v)]],'line',.9)
+  text(v/10,28,y(v)+4,'right')
+ }
+ line([[x(0),y(threshold)],[x(50),y(threshold)]],'dim',1.2,[5,3])
+ for(const [v,col,dash,weight] of [[entry.target,'ink',[2,4],2],[left,'left',[],2.3],[right,'right',[7,3],2.1]]){
+  const pts=v.slice(1).map((num,i)=>[x(i+1),y(num)])
+  line(pts,col,weight,dash)
+  if(v[0])point(...pts[v[0]-1],col,col==='right',false,3.8)
+ }
+ const mark=(id,s)=>{
+  if(s===0)return id+' 未触发'
+  const status=s>25?'后半段':early?'过早':s<8?'偏早':s>18?'偏晚':'按时'
+  return id+' 第 '+s+' 步 · '+status
+ }
+ put('curveTitle',eventNames[ev].slice(0,2)+' · 开度 mm')
+ put('start','观察帧 '+entry.at+'　初始 '+entry.start.toFixed(2)+' mm　噪声 '+entry.seeds[draw])
+ put('threshold',open?'张开 ≥ 12 mm':'闭合 ≤ 7 mm')
+ const marks=[['A',left,'l'],['B',right,'r']].map(([id,s,col])=>{
+  const label=document.createElement('strong')
+  label.className=col
+  label.textContent=mark(id,s[0])
+  return label
+ })
+ $('marks').replaceChildren(...marks)
+ const cols=['腕图','左开按时','过早左开','左合按时','右合按时'].slice(0,1+flags.length)
+ table('offTable',cols,modes.map((m,i)=>[pickLabel(i===a,i===b),offName(m),off.counts[i]]))
+}
+function position(){
+ return sim?.trials[num('row')]?.steps[num('frame')]??125
+}
+async function show(which){
+ const oldPosition=position(),serial=++generation
+ stop()
+ isSim=which
+ pair(['toSim','toData'],isSim)
+ $('warning').hidden=true
+ $('progress').hidden=false
+ $('simulation').hidden=true
+ $('offline').hidden=true
+ try{
+  const key=which?val('group')+'-'+val('layout'):val('cohort')
+  const payload=await loadPack(key)
+  if(serial!==generation)return
+  $('progress').hidden=true
+  if(which){
+   $('simulation').hidden=false
+   useSim(payload,oldPosition)
+  }else{
+   $('offline').hidden=false
+   useOff(payload)
+  }
+ }catch(err){
+  if(serial!==generation)return
+  $('progress').hidden=true
+  $('warning').hidden=false
+  put('warning','无法读取此组。请使用支持本地解压的现代浏览器打开完整复核页。'+err.message)
+  console.error(err)
+ }
+}
+options('row',Array.from({length:16},(_,i)=>i),v=>'#'+String(v).padStart(2,'0'),0)
+options('draw',[0,1,2,3],v=>'第 '+(v+1)+' 次',0)
+$('toSim').onclick=()=>show(true)
+$('toData').onclick=()=>show(false)
+for(const id of ['layout','group'])$(id).onchange=()=>show(true)
+for(const id of ['a','b','row'])$(id).onchange=()=>pickSim(Number($('time').textContent.split(' ')[0]))
+for(const id of ['top','side'])$(id).onclick=()=>{
+ topView=id==='top'
+ pair(['top','side'],topView)
+ drawSim()
+}
+$('frame').oninput=()=>{stop();drawSim()}
+$('play').onclick=play
+for(const id of ['prev','next'])$(id).onclick=()=>{
+ stop()
+ $('frame').value=num('frame')+(id==='next'?1:-1)
+ drawSim()
+}
+$('cohort').onchange=()=>show(false)
+for(const id of ['event','draw','episode','oa','ob'])$(id).onchange=drawOff
+let resizeId
+function refresh(){
+ cancelAnimationFrame(resizeId)
+ resizeId=requestAnimationFrame(()=>isSim?drawSim():drawOff())
+}
+window.addEventListener('resize',refresh)
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',refresh)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()})
+show(true)
+</script>
+</body>
+</html>

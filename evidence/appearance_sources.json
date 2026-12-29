@@ -1,0 +1,154 @@
+{
+  "repo": "datasets/murobotics/handumi-towel-openarm-562-640",
+  "revision": "3e3ba6d1ab3b3490e4a9ced946374e84797d9860",
+  "files": {
+    "data/chunk-000/file-036.parquet": {
+      "size": 67835,
+      "sha256": "d2d9230345a35b6a6e8ffbf40b320c27177b2080f3ca02ff36da9d9ff591dd88"
+    },
+    "data/chunk-000/file-037.parquet": {
+      "size": 76138,
+      "sha256": "51abfd28d4e2d3a19255c558609980f0534432e3110c5af1a8f05347d3f4689b"
+    },
+    "data/chunk-000/file-038.parquet": {
+      "size": 73233,
+      "sha256": "f41abb76f737dd07954fd376f26ceacf5645d7fc7b459a9d2c48068ee143e9d7"
+    },
+    "data/chunk-000/file-039.parquet": {
+      "size": 66336,
+      "sha256": "a4ce8efd0de0266eae236ce8cc9aed1f5c9ad1a8fe9c97b732524cffd7d7b37c"
+    },
+    "data/chunk-000/file-040.parquet": {
+      "size": 67331,
+      "sha256": "13b25fb7a8e2aae993ddf885d7eac6e0347bb288853bfc9f3e30c5897a627f0e"
+    },
+    "data/chunk-000/file-041.parquet": {
+      "size": 73461,
+      "sha256": "ec882fa382fe20a1c6ddf4fff1029200554b1c7572426f4f36e86c1afa1f4214"
+    },
+    "data/chunk-000/file-042.parquet": {
+      "size": 69617,
+      "sha256": "fe93a73f64cd4c92db7e398900266a5eb8edf701f145ff2d860ae747798539fe"
+    },
+    "data/chunk-000/file-043.parquet": {
+      "size": 61510,
+      "sha256": "efef069d0cd089ebed909691a45b2ba7ead74af0dc4627afb0f4e781e388c3f9"
+    },
+    "data/chunk-000/file-044.parquet": {
+      "size": 71949,
+      "sha256": "71187e3160e0a9e98f2c8646740ceedc175e3144d23253889b006a4a8b4f41f2"
+    },
+    "data/chunk-000/file-045.parquet": {
+      "size": 63498,
+      "sha256": "183495d3fdf8789a281823ba0290163dad023f54ab70bf0ec24b279e32e51456"
+    },
+    "data/chunk-000/file-046.parquet": {
+      "size": 60128,
+      "sha256": "fb5db021b92f28314319e213543e7ccb5fa5e32aa6b079f983b67f851bd2a298"
+    },
+    "data/chunk-000/file-047.parquet": {
+      "size": 65030,
+      "sha256": "1b4b2e4efc4f794f777f62bca1fe9474e130c99dc5123a3a75a54288ea5f9212"
+    },
+    "data/chunk-000/file-048.parquet": {
+      "size": 80709,
+      "sha256": "35f58cac038ce4aa4e96405d0012b67f8abf5e4cf504ae1776500f0bc281658c"
+    },
+    "data/chunk-000/file-049.parquet": {
+      "size": 66443,
+      "sha256": "57b5fd159eec31755efa6da76b99b656492e260aaf4db18f4fef706696c6c632"
+    },
+    "data/chunk-000/file-050.parquet": {
+      "size": 60100,
+      "sha256": "b6e48ca82c3f51f124760fb9c745d76eb77b5606a114eb3a1354b22e69a8bca7"
+    },
+    "data/chunk-000/file-051.parquet": {
+      "size": 63789,
+      "sha256": "15451950f2783964e0258a37267aafe3885090b656d135e077f81a6d6d7a9ad2"
+    },
+    "data/chunk-000/file-052.parquet": {
+      "size": 69679,
+      "sha256": "37f3bb222ba1fe7e190c18585ccceba4efdc64b38469d15ea9a95ce63839501c"
+    },
+    "data/chunk-000/file-053.parquet": {
+      "size": 66915,
+      "sha256": "9466db2b13627678800cc7062febf6f62bbe36041285e6c69278a3b4fdca7c13"
+    },
+    "data/chunk-000/file-054.parquet": {
+      "size": 70553,
+      "sha256": "aeee05ea52f4d99bf8e299585ba97ca90696adb72031b4fe82a6a73f9e2aee6d"
+    },
+    "data/chunk-000/file-055.parquet": {
+      "size": 66749,
+      "sha256": "0e2a66b4a8a86563bbf069614cf4efe7c5e5ee1ce8077b3580c7fd43b47e46fc"
+    },
+    "data/chunk-000/file-056.parquet": {
+      "size": 64815,
+      "sha256": "22c1e1c5c44b452d9a0d1445277394cafbb2bd1204c543bc11af774a71e059d3"
+    },
+    "data/chunk-000/file-057.parquet": {
+      "size": 65784,
+      "sha256": "86abee921f98193adca239dc4b9ffc20f060a4d5c4d90f4645daa2c2a08dcf19"
+    },
+    "data/chunk-000/file-058.parquet": {
+      "size": 74294,
+      "sha256": "f6d4b15bd43e65a1dd6c343a4dd2d8d9bffb097c13b47046762de2517b055abd"
+    },
+    "data/chunk-000/file-059.parquet": {
+      "size": 56417,
+      "sha256": "6e067c8a3ec0f0b6d630362cc1e3481786ddf2ccb882fcd8b48a81d7ab8c3c36"
+    },
+    "data/chunk-000/file-060.parquet": {
+      "size": 64559,
+      "sha256": "4c326f2c80fade4d78cf54d9e2920bddd86bf7ac365d1a6431f8c54cb681fbed"
+    },
+    "data/chunk-000/file-061.parquet": {
+      "size": 61439,
+      "sha256": "6f0171d339570b47c29ef43136ca939fe5aa79e6bcf2edf95961e9e3daf48f1d"
+    },
+    "data/chunk-000/file-062.parquet": {
+      "size": 56190,
+      "sha256": "dedbd7e8af3877ef7bced03854538bcee0b88a2dbe50bfa30b8932890a7205c1"
+    },
+    "data/chunk-000/file-063.parquet": {
+      "size": 51496,
+      "sha256": "f467ec6307cd1b96f268b7b4e8342470bdae8755d8bede7a6f7711b23c351253"
+    },
+    "data/chunk-000/file-064.parquet": {
+      "size": 56198,
+      "sha256": "179d402fd1f32aad202a4cb98f4f79bf7e5826c1691a2725f89654042c65657b"
+    },
+    "data/chunk-000/file-065.parquet": {
+      "size": 53030,
+      "sha256": "aa98dd229d188c7e6ba40c209151b7bfdfcf1ad590f8a2db298994a1dda01510"
+    },
+    "data/chunk-000/file-066.parquet": {
+      "size": 70936,
+      "sha256": "9d92fd315e09ba0526d7f72f72d16449a66d5b313f7e6a6b35d345d03cc2c066"
+    },
+    "data/chunk-000/file-067.parquet": {
+      "size": 61910,
+      "sha256": "cfdf818c9c73220ad1cc886a2123a09d689b7fe7aefc99abd06337c101d1a6a9"
+    },
+    "videos/observation.images.left/chunk-000/file-001.mp4": {
+      "size": 10795087,
+      "sha256": "31ec0ab72bad76f61f64bba0649655ba6af0fe808a7b74c1ac4d8bc7f92869ed"
+    },
+    "videos/observation.images.left/chunk-000/file-002.mp4": {
+      "size": 39882234,
+      "sha256": "df320bc832c8a76224d9878eaf4fd25d8c28d9ea1874b1777cc2925a8a575a11"
+    },
+    "videos/observation.images.right/chunk-000/file-001.mp4": {
+      "size": 3882385,
+      "sha256": "14ba3b94cc8e23d34af8ec0816adbcb3a5f48c21a130cdd4a276ec6418c75448"
+    },
+    "videos/observation.images.right/chunk-000/file-002.mp4": {
+      "size": 43367788,
+      "sha256": "0089cfe8e83796fbf9333a5aa2ba68a34ca8dbbcfe64d476820a9d382a44cc64"
+    },
+    "videos/observation.images.top/chunk-000/file-001.mp4": {
+      "size": 121093357,
+      "sha256": "b75a2e8b17f9ca2284b33e9c435ce7e46f35cc336ce9fe49966d3e8d78cabb86"
+    }
+  }
+}

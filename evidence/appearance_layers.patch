@@ -1,0 +1,11 @@
+--- appearance_camera.py
++++ contact_projection.py
+@@ -114,7 +114,7 @@
+                 color = wp.vec3(0.91, 0.91, 0.88) * exposure
+                 if xx > 0.022 and xx < 0.073 and yy > 0.211 and yy < 0.243:
+                     color = wp.vec3(0.83, 0.50, 0.40)
+-    if finger:
++    if (finger and (features & 8) == 0) or (features & 16) != 0:
+         # Smooth near-field shadow follows the tip, independent of a grasp flag.
+         dist = wp.length(eye + t * ray - tip[cam])
+         color *= 1.0 - 0.51 * wp.exp(-dist * dist / 0.00125)
