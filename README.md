@@ -4,6 +4,12 @@
 
 本工程用 PyTorch 从随机初始化训练了 **321,677 个参数**的缩小版。附带的权重只适用于这里的红蓝目标任务。没有取得 π₁ 权重、私有训练数据或 API 轨迹，无法检验与官方模型逐输入一致，也未做真实机器人测试。官方 [OpenPI](https://github.com/Physical-Intelligence/openpi) 目前列出的公开模型到 π₀.₅。
 
+## 双角越过折线、对齐和双爪释放
+
+双臂暂停 75 帧后，在同一批 16 个场景中，固定时刻允许松手完整通过 11/16，等两爪到位并收到双侧开爪请求后同步释放为 16/16。全程有几何预抓与翻折辅助。原随动策略持续双持越线仍为 0/64。
+
+[验证报告](CREASE_RELEASE.md) · [数据和复算说明](evidence/crease_release_20261229/README.md) · [联动控制代码](evidence/crease_release_20261229/controller.py) · [两张配对图（HTML）](evidence/crease_release_20261229/charts.html)
+
 ## 双抓后左臂接管与双臂随动
 
 在 48 个预置双抓的配对场景中，固定三维爪距、按模型幅度上抬左爪，首帧 0/48 超过拉伸上限。固定高度、按模型幅度拉开两爪，48/48 超限。随动控制让这批仿真全程超限降到 0/48，但最终对齐误差增大，严格折布仍为 0/48。
@@ -131,7 +137,8 @@ cd XW_VLA
 python3.11 -m venv .venv
 source .venv/bin/activate
 python -m pip install --index-url https://download.pytorch.org/whl/cpu "torch==2.7.0+cpu"
-python -m pip install -r requirements.txt numpy==1.26.0 warp-lang==1.17.0 opencv-python-headless==4.11.0.86 safetensors==0.8.0
+OPENCV_BUILD=86
+python -m pip install -r requirements.txt numpy==1.26.0 warp-lang==1.17.0 "opencv-python-headless==4.11.0.$OPENCV_BUILD" safetensors==0.8.0
 ```
 
 基础小模型需要 Python 3.11、PyTorch 2.7 CPU 和 NumPy。上述命令还安装了折布测试所用的 Warp、OpenCV 和 safetensors。单元测试和小模型推理可离线执行。复算公开示教和单卡折布另见 [OpenArm 离线回放](OPENARM_REPLAY.md) 与 [折布复核环境](evidence/FOLD_RUN.md)。
@@ -151,7 +158,7 @@ awk '$1 == "OK" {print $3 "  " $2}' evidence/multiview_legacy.txt evidence/multi
 
 [模型权重](runs/gqa/model.pt) · [评估原始记录](runs/gqa/evaluation.json) · [逐步轨迹](runs/gqa/demo.txt) · [训练日志](runs/gqa/training.jsonl) · [REA 静态分析与复核](evidence/REA.md)
 
-示例采用同一张桌面、起点与随机噪声，只交换目标顺序。中文是两个指令编号的显示名称，模型接收离散编号。生成下图需另装 Matplotlib 和中文字体，可运行 `python -m pi1.demo --plot /tmp/pi1.png`。
+示例采用同一张桌面、起点与随机噪声，只交换目标顺序。中文是两个指令编号的显示名称，模型接收离散编号。生成下图需另装 Matplotlib 和中文字体，可运行 `python -m pi1.demo --plot pi1-trajectory.png`。
 
 ![先红后蓝和先蓝后红的两次闭环轨迹](runs/gqa/trajectory.png)
 
