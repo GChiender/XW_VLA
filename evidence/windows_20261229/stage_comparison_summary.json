@@ -1,0 +1,169 @@
+{
+  "status": "STAGE_COMPARISON_SUMMARY",
+  "items": [
+    {
+      "name": "prior_same_input_baseline",
+      "trace_sha256": "4bd88cf2f1d26a9890b571add8e7434cd765e8d193cd4e65725e18dcf6c1b9b7",
+      "batch": 16,
+      "frames": 681,
+      "cycles": 26,
+      "provided_equals_observed": true,
+      "adjacent_observation_changes": 400,
+      "width_state_max_m": [
+        0.0015983424382284284,
+        0.041431523859500885
+      ],
+      "open_edges": [
+        0,
+        40
+      ],
+      "close_edges": [
+        0,
+        27
+      ],
+      "held_true_frames": [
+        0,
+        0
+      ],
+      "score": {
+        "both": 0,
+        "released": 0,
+        "screen": 0
+      },
+      "strict_recomputed": {
+        "strict": 0,
+        "strict_true_rows": 0,
+        "strict_false_rows": 16,
+        "strict_applicability": "computed from saved arrays because all conservative inputs were present",
+        "missing_fields_in_saved_base_rows": [
+          "strict"
+        ]
+      },
+      "trace_evidence": "evidence/prior_same_input_trace.raw.npz"
+    },
+    {
+      "name": "independent_baseline",
+      "trace_sha256": "16b27c3b963d6588f27475e801add43a8c34eb1c693413b7d285d6781d94b0e7",
+      "batch": 16,
+      "frames": 681,
+      "cycles": 26,
+      "provided_equals_observed": true,
+      "adjacent_observation_changes": 400,
+      "width_state_max_m": [
+        0.0016711897915229201,
+        0.04311152920126915
+      ],
+      "open_edges": [
+        0,
+        43
+      ],
+      "close_edges": [
+        0,
+        29
+      ],
+      "held_true_frames": [
+        0,
+        0
+      ],
+      "score": {
+        "both": 0,
+        "released": 0,
+        "screen": 0
+      },
+      "strict_recomputed": {
+        "strict": 0,
+        "strict_true_rows": 0,
+        "strict_false_rows": 16,
+        "strict_applicability": "computed from saved arrays because all conservative inputs were present",
+        "missing_fields_in_saved_base_rows": [
+          "strict"
+        ]
+      },
+      "trace_evidence": "evidence/independent_baseline.trace.raw.npz"
+    },
+    {
+      "name": "width_swap_diagnostic",
+      "trace_sha256": "519aee959341494e490c11020be53939195785a44efd0e28aefab483bc7e968f",
+      "batch": 16,
+      "frames": 681,
+      "cycles": 26,
+      "provided_equals_observed": true,
+      "adjacent_observation_changes": 400,
+      "width_state_max_m": [
+        0.03737500309944153,
+        0.03647932410240173
+      ],
+      "open_edges": [
+        155,
+        77
+      ],
+      "close_edges": [
+        148,
+        75
+      ],
+      "held_true_frames": [
+        0,
+        0
+      ],
+      "score": {
+        "both": 0,
+        "released": 0,
+        "screen": 0
+      },
+      "strict_recomputed": {
+        "strict": 0,
+        "strict_true_rows": 0,
+        "strict_false_rows": 16,
+        "strict_applicability": "computed from saved arrays because all conservative inputs were present",
+        "missing_fields_in_saved_base_rows": [
+          "strict"
+        ]
+      },
+      "trace_evidence": "evidence/width_swap_diagnostic.trace.raw.npz"
+    },
+    {
+      "name": "assist_corner",
+      "trace_sha256": "be8802b56f22deb4a0570f7584cdd15eca98be8eccb5cdb528876e9a3b7d0271",
+      "batch": 16,
+      "frames": 681,
+      "cycles": 26,
+      "provided_equals_observed": true,
+      "adjacent_observation_changes": 357,
+      "width_state_max_m": [
+        0.03784087300300598,
+        0.03642918914556503
+      ],
+      "open_edges": [
+        32,
+        32
+      ],
+      "close_edges": [
+        16,
+        16
+      ],
+      "held_true_frames": [
+        2548,
+        5223
+      ],
+      "score": {
+        "both": 16,
+        "released": 16,
+        "screen": 16
+      },
+      "strict_recomputed": {
+        "strict": 16,
+        "strict_true_rows": 16,
+        "strict_false_rows": 0,
+        "strict_applicability": "computed from saved arrays because all conservative inputs were present",
+        "missing_fields_in_saved_base_rows": [
+          "strict"
+        ]
+      },
+      "trace_evidence": "evidence/assist_corner.trace.raw.npz"
+    }
+  ],
+  "score_semantics": {
+    "base": "both/released/screen from pi1.fold_env.fold_scores",
+    "strict": "quality()->conservative() from evidence/fold_quality.py; separate field; not screen"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "FIRST_CYCLE_POLICY_EQUIVALENCE",
+  "reference_trace": "evidence/prior_same_input_trace.raw.npz",
+  "stage_trace": "evidence/width_swap_diagnostic.trace.raw.npz",
+  "same_initial_observed_digest": true,
+  "same_first_cycle_sample": true,
+  "first_cycle_sample_max_abs_delta": 0.0,
+  "first_cycle_sample_difference_count": 0,
+  "checkpoint_sha256": "51c6df0d011b41ab0ae766a67846403ac8aa4cef102f1bba6a326aa2b94aa39e",
+  "loader": "safetensors.safe_open_streaming",
+  "reference_loader": "safetensors.load_file"
+}

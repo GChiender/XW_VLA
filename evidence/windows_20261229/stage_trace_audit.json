@@ -1,0 +1,485 @@
+{
+  "status": "STAGE_TRACE_AUDIT_PASS",
+  "conditions": [
+    {
+      "condition": "independent_baseline",
+      "kind": "autonomous_frozen_policy",
+      "raw_trace_sha256": "16b27c3b963d6588f27475e801add43a8c34eb1c693413b7d285d6781d94b0e7",
+      "report_raw_trace_sha256_matches": true,
+      "shape": {
+        "state": [
+          16,
+          681,
+          16
+        ],
+        "command": [
+          16,
+          681,
+          16
+        ],
+        "tip": [
+          16,
+          681,
+          2,
+          3
+        ],
+        "jaw": [
+          16,
+          681,
+          2,
+          3
+        ],
+        "closed": [
+          16,
+          681,
+          2
+        ],
+        "mesh": [
+          16,
+          681,
+          13,
+          13,
+          3
+        ],
+        "held": [
+          16,
+          681,
+          2
+        ],
+        "invalid": [
+          16,
+          681
+        ],
+        "range": [
+          16,
+          681
+        ],
+        "slew": [
+          16,
+          681
+        ],
+        "provided": [
+          16,
+          26
+        ],
+        "observed": [
+          16,
+          26
+        ],
+        "sample": [
+          16,
+          26,
+          50,
+          16
+        ],
+        "noise": [
+          16,
+          26
+        ],
+        "tokens": [
+          16,
+          26,
+          200
+        ],
+        "ms": [
+          16,
+          26
+        ],
+        "peak_bytes": [
+          16,
+          26
+        ],
+        "friction": [
+          16
+        ],
+        "reference": [
+          16
+        ]
+      },
+      "batch": 16,
+      "cycles": 26,
+      "frames": 681,
+      "provided_equals_observed": true,
+      "adjacent_observation_changes": 400,
+      "adjacent_observation_total": 400,
+      "applied_equals_policy_prefix": true,
+      "applied_policy_prefix_difference_count": 0,
+      "width_state_min_m": [
+        0.0,
+        0.0
+      ],
+      "width_state_max_m": [
+        0.0016711897915229201,
+        0.04311152920126915
+      ],
+      "open_edges": [
+        0,
+        43
+      ],
+      "close_edges": [
+        0,
+        29
+      ],
+      "held_true_frames": [
+        0,
+        0
+      ],
+      "score_summary_recomputed": {
+        "both": 0,
+        "released": 0,
+        "screen": 0
+      },
+      "score_summary_report": {
+        "both": 0,
+        "released": 0,
+        "screen": 0
+      },
+      "score_matches_report": true,
+      "experiment_success_under_original_score": false
+    },
+    {
+      "condition": "width_swap_diagnostic",
+      "kind": "diagnostic_fixed_channel_adapter",
+      "raw_trace_sha256": "519aee959341494e490c11020be53939195785a44efd0e28aefab483bc7e968f",
+      "report_raw_trace_sha256_matches": true,
+      "shape": {
+        "state": [
+          16,
+          681,
+          16
+        ],
+        "command": [
+          16,
+          681,
+          16
+        ],
+        "tip": [
+          16,
+          681,
+          2,
+          3
+        ],
+        "jaw": [
+          16,
+          681,
+          2,
+          3
+        ],
+        "closed": [
+          16,
+          681,
+          2
+        ],
+        "mesh": [
+          16,
+          681,
+          13,
+          13,
+          3
+        ],
+        "held": [
+          16,
+          681,
+          2
+        ],
+        "invalid": [
+          16,
+          681
+        ],
+        "range": [
+          16,
+          681
+        ],
+        "slew": [
+          16,
+          681
+        ],
+        "provided": [
+          16,
+          26
+        ],
+        "observed": [
+          16,
+          26
+        ],
+        "sample": [
+          16,
+          26,
+          50,
+          16
+        ],
+        "noise": [
+          16,
+          26
+        ],
+        "tokens": [
+          16,
+          26,
+          200
+        ],
+        "ms": [
+          16,
+          26
+        ],
+        "peak_bytes": [
+          16,
+          26
+        ],
+        "body_seen": [
+          16,
+          26
+        ],
+        "body_input": [
+          16,
+          26
+        ],
+        "adapter": [
+          1,
+          26
+        ],
+        "width_swap_applied": [
+          16,
+          26
+        ],
+        "friction": [
+          16
+        ],
+        "reference": [
+          16
+        ]
+      },
+      "batch": 16,
+      "cycles": 26,
+      "frames": 681,
+      "provided_equals_observed": true,
+      "adjacent_observation_changes": 400,
+      "adjacent_observation_total": 400,
+      "applied_equals_policy_prefix": false,
+      "applied_policy_prefix_difference_count": 10400,
+      "width_state_min_m": [
+        0.0,
+        0.0
+      ],
+      "width_state_max_m": [
+        0.03737500309944153,
+        0.03647932410240173
+      ],
+      "open_edges": [
+        155,
+        77
+      ],
+      "close_edges": [
+        148,
+        75
+      ],
+      "held_true_frames": [
+        0,
+        0
+      ],
+      "score_summary_recomputed": {
+        "both": 0,
+        "released": 0,
+        "screen": 0
+      },
+      "score_summary_report": {
+        "both": 0,
+        "released": 0,
+        "screen": 0
+      },
+      "score_matches_report": true,
+      "experiment_success_under_original_score": false
+    },
+    {
+      "condition": "assist_corner",
+      "kind": "assisted_geometry_controller",
+      "raw_trace_sha256": "be8802b56f22deb4a0570f7584cdd15eca98be8eccb5cdb528876e9a3b7d0271",
+      "report_raw_trace_sha256_matches": true,
+      "shape": {
+        "state": [
+          16,
+          681,
+          16
+        ],
+        "command": [
+          16,
+          681,
+          16
+        ],
+        "tip": [
+          16,
+          681,
+          2,
+          3
+        ],
+        "jaw": [
+          16,
+          681,
+          2,
+          3
+        ],
+        "closed": [
+          16,
+          681,
+          2
+        ],
+        "mesh": [
+          16,
+          681,
+          13,
+          13,
+          3
+        ],
+        "held": [
+          16,
+          681,
+          2
+        ],
+        "invalid": [
+          16,
+          681
+        ],
+        "range": [
+          16,
+          681
+        ],
+        "slew": [
+          16,
+          681
+        ],
+        "provided": [
+          16,
+          26
+        ],
+        "observed": [
+          16,
+          26
+        ],
+        "sample": [
+          16,
+          26,
+          50,
+          16
+        ],
+        "noise": [
+          16,
+          26
+        ],
+        "tokens": [
+          16,
+          26,
+          200
+        ],
+        "ms": [
+          16,
+          26
+        ],
+        "peak_bytes": [
+          16,
+          26
+        ],
+        "body_seen": [
+          16,
+          26
+        ],
+        "body_input": [
+          16,
+          26
+        ],
+        "detected": [
+          16,
+          26
+        ],
+        "estimate": [
+          16,
+          26,
+          2,
+          2,
+          2
+        ],
+        "seek": [
+          16,
+          26,
+          2
+        ],
+        "grasp": [
+          16,
+          26,
+          2
+        ],
+        "angle": [
+          16,
+          26
+        ],
+        "placed": [
+          16,
+          26
+        ],
+        "toward": [
+          16,
+          26,
+          2
+        ],
+        "advance": [
+          16,
+          26
+        ],
+        "ik_error": [
+          16,
+          26,
+          2
+        ],
+        "reach_adjust": [
+          16,
+          26,
+          2
+        ],
+        "friction": [
+          16
+        ],
+        "reference": [
+          16
+        ]
+      },
+      "batch": 16,
+      "cycles": 26,
+      "frames": 681,
+      "provided_equals_observed": true,
+      "adjacent_observation_changes": 357,
+      "adjacent_observation_total": 400,
+      "applied_equals_policy_prefix": false,
+      "applied_policy_prefix_difference_count": 10400,
+      "width_state_min_m": [
+        0.0,
+        0.0
+      ],
+      "width_state_max_m": [
+        0.03784087300300598,
+        0.03642918914556503
+      ],
+      "open_edges": [
+        32,
+        32
+      ],
+      "close_edges": [
+        16,
+        16
+      ],
+      "held_true_frames": [
+        2548,
+        5223
+      ],
+      "score_summary_recomputed": {
+        "both": 16,
+        "released": 16,
+        "screen": 16
+      },
+      "score_summary_report": {
+        "both": 16,
+        "released": 16,
+        "screen": 16
+      },
+      "score_matches_report": true,
+      "experiment_success_under_original_score": true
+    }
+  ]
+}

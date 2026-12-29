@@ -1,0 +1,42 @@
+{
+  "status": "CPU_ONLY_DIAGNOSIS",
+  "trace_evidence": "prior_same_input_trace.raw.npz",
+  "trace_sha256": "4bd88cf2f1d26a9890b571add8e7434cd765e8d193cd4e65725e18dcf6c1b9b7",
+  "batch": 16,
+  "frames": 681,
+  "cycles": 26,
+  "initial_width_m": [
+    0.0,
+    0.0
+  ],
+  "initial_jaw_to_corner_range_m": [
+    0.3300672769546509,
+    0.47081875801086426
+  ],
+  "state_width_max_m": [
+    0.0015983424382284284,
+    0.041431523859500885
+  ],
+  "state_open_frames_gt_7mm": [
+    0,
+    9425
+  ],
+  "events": {
+    "left_open_edges": 0,
+    "left_close_edges": 0,
+    "right_open_edges": 40,
+    "right_close_edges": 27
+  },
+  "closed_rising_edges": [
+    0,
+    27
+  ],
+  "capture_eligible_at_rising_edges": [
+    0,
+    0
+  ],
+  "held_true_frames": [
+    0,
+    0
+  ]
+}

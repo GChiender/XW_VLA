@@ -4,6 +4,14 @@
 
 本工程用 PyTorch 从随机初始化训练了 **321,677 个参数**的缩小版。附带的权重只适用于这里的红蓝目标任务。没有取得 π₁ 权重、私有训练数据或 API 轨迹，无法检验与官方模型逐输入一致，也未做真实机器人测试。官方 [OpenPI](https://github.com/Physical-Intelligence/openpi) 目前列出的公开模型到 π₀.₅。
 
+## Windows 双腕折布验证 · RTX 5060 Ti
+
+冻结的 HandUMI π₀.₅ 策略在新种子的 16 条仿真轨迹中严格通过 **0/16**。左爪最大开度仅 1.67 毫米。用历史基线的种子交换两路夹爪开度指令后，左爪能开合，双抓仍为 0/16。加入顶视 RGB 布角定位和几何控制后，辅助组严格通过 **16/16**。这组结果只说明辅助控制在这些仿真条件下有效。
+
+[实验报告](evidence/windows_20261229/README.md) · [四组逐行评分](evidence/windows_20261229/strict_score_recompute.json) · [评分复算说明](evidence/windows_20261229/REPRODUCTION.md)
+
+本次新增 3 组共 48 条记录，另有历史基线 16 条。可在仓库根目录用 `python -I -B evidence/windows_20261229/public_recompute.py` 复核 64 条记录。公开包仅含复算所需的摘要和脚本，完整推理和仿真仍需另备环境、原始输入和权重。
+
 ## 双腕成像、抓取与分段接管
 
 [实验报告](WRIST_APPEARANCE.md) · [复算步骤](evidence/APPEARANCE_RUN.md) · [抓取后的拉伸](evidence/WRIST_LOAD.md) · [松爪与重新闭合](evidence/WRIST_RELEASE.md)

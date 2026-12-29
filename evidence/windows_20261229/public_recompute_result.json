@@ -1,0 +1,46 @@
+{
+  "status": "PUBLIC_RECOMPUTE_PASS",
+  "groups": 4,
+  "rows": 64,
+  "strict_counts": {
+    "prior_same_input_baseline": 0,
+    "condition_independent_baseline_warpcache": 0,
+    "condition_width_swap_diagnostic_run1": 0,
+    "condition_assist_corner_run1": 16
+  },
+  "base_counts": {
+    "prior_same_input_baseline": {
+      "both": 0,
+      "released": 0,
+      "screen": 0
+    },
+    "condition_independent_baseline_warpcache": {
+      "both": 0,
+      "released": 0,
+      "screen": 0
+    },
+    "condition_width_swap_diagnostic_run1": {
+      "both": 0,
+      "released": 0,
+      "screen": 0
+    },
+    "condition_assist_corner_run1": {
+      "both": 16,
+      "released": 16,
+      "screen": 16
+    }
+  },
+  "checks": [
+    "unique complete group names",
+    "4 x 16 denominators",
+    "row indexes 0..15",
+    "screen/open_end exact booleans",
+    "six finite numeric conservative inputs",
+    "row-level strict recomputation",
+    "base both/released/screen cross-check",
+    "strict summaries",
+    "three stage audit digests and scores",
+    "scorer source hashes",
+    "relative trace evidence paths"
+  ]
+}
